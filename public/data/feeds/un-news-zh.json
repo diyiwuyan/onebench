@@ -5,6 +5,20 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143275",
+      "title": "【子午播报】2026年11月28日",
+      "meta": "联合国新闻 · 2026/11/28",
+      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143275",
+      "publishedAt": "2026-11-28T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143277",
+      "title": "【世界进行时】2026年11月27日",
+      "meta": "联合国新闻 · 2026/11/27",
+      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143277",
+      "publishedAt": "2026-11-27T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143274",
       "title": "全球麻疹死亡人数降至历史新低 但疫苗接种缺口威胁防控进展",
       "meta": "联合国新闻 · 2026/11/27",
@@ -199,22 +213,8 @@
       "meta": "联合国新闻 · 2026/11/21",
       "url": "https://news.un.org/feed/view/zh/story/2026/11/1143247",
       "publishedAt": "2026-11-21T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143245",
-      "title": "【世界进行时】2026年11月20日",
-      "meta": "联合国新闻 · 2026/11/20",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143245",
-      "publishedAt": "2026-11-20T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143242",
-      "title": "【前方视野】1.5摄氏度临界点逼近：中国如何回答气候变化时代的转型之问",
-      "meta": "联合国新闻 · 2026/11/20",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143242",
-      "publishedAt": "2026-11-20T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-11-28T16:53:11.549Z",
+  "updatedAt": "2026-11-28T23:40:35.078Z",
   "provider": "OneBench 公共资讯快照"
 }

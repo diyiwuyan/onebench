@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T16:53:11.549Z",
-  "expiresAt": "2026-11-28T22:53:11.549Z",
+  "generatedAt": "2026-11-28T23:40:35.078Z",
+  "expiresAt": "2026-11-29T05:40:35.078Z",
   "provider": "OneBench 公共资讯快照",
   "sources": [
     {
@@ -31,6 +31,112 @@
     }
   ],
   "items": [
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/iframe/2026/11-29/10739471.shtml",
+      "title": "11月29日新闻早报",
+      "category": "综合",
+      "summary": "",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/iframe/2026/11-29/10739471.shtml",
+      "publishedAt": "2026-11-28T22:49:26.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/11-29/10739470.shtml",
+      "title": "埃森科特回应“轮值总理”提议 邀内塔尼亚胡面谈",
+      "category": "综合",
+      "summary": "当地时间11月28日晚，获以色列总统授权组阁的正直党领导人埃森科特回应看守政府总理内塔尼亚胡的轮值提议，邀请内塔尼亚胡及其团队于当晚会面，就内塔尼亚胡此前未回应的问题进行谈判。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739470.shtml",
+      "publishedAt": "2026-11-28T22:38:28.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/11-29/10739469.shtml",
+      "title": "纽约举行感恩节大游行 100个大型充气装置创纪录",
+      "category": "综合",
+      "summary": "中新社纽约11月28日电 (记者 王帆)因恶劣天气延期的第100届梅西百货感恩节大游行28日在美国纽约曼哈顿举行。今年的游行规模创下历史纪录，涉及100个大型充气装置、28辆花车、31组小丑队伍以及多支行进乐队和表演团体。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739469.shtml",
+      "publishedAt": "2026-11-28T22:38:04.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/11-29/10739468.shtml",
+      "title": "WCBA：山西队再胜上海队 以不败战绩领跑联赛",
+      "category": "综合",
+      "summary": "中新社太原11月28日电 (记者 胡健)2026-2027赛季中国女子篮球联赛(WCBA)常规赛第六轮，山西竹叶青酒女篮在主场以80比58大胜上海浦发银行女篮，将开季连胜场次扩大到六场，是本赛季唯一未尝败绩的球队。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739468.shtml",
+      "publishedAt": "2026-11-28T22:37:50.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cwkgry00vk48o/trad#1",
+      "title": "台灣「九合一」選舉BBC視像直播：蔣萬安台北連任 藍綠六都市長平分秋色",
+      "category": "国际",
+      "summary": "台灣2026年「九合一」地方選舉與核電政策公投案投票結束，BBC中文邀請專家學者點評，並連線選後集會現場，與你緊貼開票過程。",
+      "source": "BBC 中文",
+      "sourceId": "bbc-zh",
+      "url": "https://www.bbc.com/zhongwen/articles/cwkgry00vk48o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T20:44:05.000Z",
+      "tags": [
+        "国际",
+        "商业",
+        "科技",
+        "社会"
+      ],
+      "hot": false
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/trad#4",
+      "title": "台灣「九合一」地方選舉順利落幕：沈伯洋承認敗選 蔣萬安連任台北市長",
+      "category": "国际",
+      "summary": "台灣「九合一」地方選舉順利落幕，全台選民投票選出11,051名地方公職人員，並同步針對全國性公民投票第22案「廢除非核家園」進行投票。",
+      "source": "BBC 中文",
+      "sourceId": "bbc-zh",
+      "url": "https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T18:21:05.000Z",
+      "tags": [
+        "国际",
+        "商业",
+        "科技",
+        "社会"
+      ],
+      "hot": false
+    },
     {
       "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/11-29/10739467.shtml",
       "title": "2027国考今日开考：345万人报名过审，报录比97：1",
@@ -500,91 +606,20 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/11-28/10739439.shtml",
-      "title": "“蓝湾十年”国家级典型案例出炉 湾区央企打造生态修复样本",
-      "category": "综合",
-      "summary": "中新网广州11月28日电 (郭军 肖开)今年是我国蓝色海湾建设行动实施十周年。记者28日从中交广州航道局有限公司(下简称“广航局”)了解到，自然资源部本月公布2026年全国13个海洋生态保护修复典型案例，广航局设计并承建的福建漳州东山湾海洋生态保护修复项目成功入选。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/dwq/2026/11-28/10739439.shtml",
-      "publishedAt": "2026-11-28T13:22:31.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/hr/2026/11-28/10739434.shtml",
-      "title": "锦旗为卷，侨心为家：中山侨联把“家”建在离乡愁最近的地方",
-      "category": "综合",
-      "summary": "中新网中山11月28日电 题：锦旗为卷，侨心为家：中山侨联把“家”建在离乡愁最近的地方",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/hr/2026/11-28/10739434.shtml",
-      "publishedAt": "2026-11-28T13:22:03.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/11-28/10739431.shtml",
-      "title": "2026年海南自贸港世界动力艇大赛暨中国摩托艇超级联赛开幕",
-      "category": "综合",
-      "summary": "中新网三亚11月28日电 (刘嘉鹏)2026年海南自贸港世界动力艇大赛暨中国摩托艇超级联赛(简称“海南动力艇大赛”)28日在三亚市三亚湾开幕。来自国内外24支队伍、101名选手齐聚南海之滨，在碧海蓝天间展开速度与技巧的较量。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739431.shtml",
-      "publishedAt": "2026-11-28T13:20:41.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/11-28/10739433.shtml",
-      "title": "助力海洋文化产业培育 第三届新时代海洋文化建设论坛举行",
-      "category": "综合",
-      "summary": "中新网天津11月28日电 第三届新时代海洋文化建设论坛日前在天津举行。论坛以“赋能海洋强国 传承蓝色文明”为主题，聚焦海洋强国建设中的文化命题，围绕海洋文化的传承创新、价值挖掘与传播推广开展研讨交流。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739433.shtml",
-      "publishedAt": "2026-11-28T13:20:25.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cwkgry00vk48o/trad#1",
-      "title": "台灣「九合一」選舉BBC視像直播",
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143275",
+      "title": "【子午播报】2026年11月28日",
       "category": "国际",
-      "summary": "BBC中文在台灣「九合一」選舉投票結束後進行視像直播，除了專家分析選舉結果，亦會在投票站和競選總部進行現場報道。",
-      "source": "BBC 中文",
-      "sourceId": "bbc-zh",
-      "url": "https://www.bbc.com/zhongwen/articles/cwkgry00vk48o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T09:20:11.000Z",
+      "summary": "纽约时间零点，北京时间13点，欢迎收看《联合国子午播报》。本期节目您将看到，联合国气候谈判无果而终，古特雷斯警告科学不容置疑；地球正在变热，饥饿正在蔓延，联合国警告：16个地区面临严重粮食危机；声援巴勒斯坦人民国际日，秘书长呼吁落实合法自决权、推进两国方案。",
+      "source": "联合国新闻",
+      "sourceId": "un-news-zh",
+      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143275",
+      "publishedAt": "2026-11-28T12:00:00.000Z",
       "tags": [
         "国际",
-        "商业",
-        "科技",
-        "社会"
+        "公共政策",
+        "教育",
+        "健康",
+        "环境"
       ],
       "hot": false
     },
@@ -689,6 +724,24 @@
         "商业",
         "科技",
         "社会"
+      ],
+      "hot": false
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143277",
+      "title": "【世界进行时】2026年11月27日",
+      "category": "国际",
+      "summary": "本期要点：COP31气候谈判无果而终：古特雷斯警告“科学不容置疑”；古特雷斯呼吁就全球人工智能安全框架展开磋商，警告将出现历史性的权力转移；安理会讨论乌克兰局势；世卫组织总干事谭德塞访问古巴，宣布提供200万美元疫苗支持及医疗设备。",
+      "source": "联合国新闻",
+      "sourceId": "un-news-zh",
+      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143277",
+      "publishedAt": "2026-11-27T12:00:00.000Z",
+      "tags": [
+        "国际",
+        "公共政策",
+        "教育",
+        "健康",
+        "环境"
       ],
       "hot": false
     },
@@ -1637,59 +1690,6 @@
       "sourceId": "un-news-zh",
       "url": "https://news.un.org/feed/view/zh/story/2026/11/1143247",
       "publishedAt": "2026-11-21T12:00:00.000Z",
-      "tags": [
-        "国际",
-        "公共政策",
-        "教育",
-        "健康",
-        "环境"
-      ],
-      "hot": false
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmn0d4pnrj31o/trad#4",
-      "title": "中美俄「三巨頭」會晤的台前幕後",
-      "category": "国际",
-      "summary": "BBC記者從深圳帶你回顧這場中美俄「三巨頭」峰會的台前幕後。",
-      "source": "BBC 中文",
-      "sourceId": "bbc-zh",
-      "url": "https://www.bbc.com/zhongwen/articles/cmn0d4pnrj31o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-20T16:16:46.000Z",
-      "tags": [
-        "国际",
-        "商业",
-        "科技",
-        "社会"
-      ],
-      "hot": false
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143245",
-      "title": "【世界进行时】2026年11月20日",
-      "category": "国际",
-      "summary": "本期要点：国际法院裁定缅甸对罗兴亚人实施种族灭绝；古特雷斯呼吁就“杀人机器人”制定具有法律约束力的文书；苏丹：无人机袭击激增对平民造成的致命影响；儿基会：全球每四分钟就有一名儿童死于暴力；联合国报告：干扰内分泌化学物质可能在出生前影响人体健康；经巴拿马北上人流减少九成，拉美移民转向新路线。",
-      "source": "联合国新闻",
-      "sourceId": "un-news-zh",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143245",
-      "publishedAt": "2026-11-20T12:00:00.000Z",
-      "tags": [
-        "国际",
-        "公共政策",
-        "教育",
-        "健康",
-        "环境"
-      ],
-      "hot": false
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143242",
-      "title": "【前方视野】1.5摄氏度临界点逼近：中国如何回答气候变化时代的转型之问",
-      "category": "国际",
-      "summary": "从工业革命以来，人类从未像今天这样清晰地感受到自身活动与地球系统之间的关联。持续刷新的高温纪录、愈发频繁的极端天气，都在提醒国际社会，应对气候变化的窗口正在收窄。在土耳其举行的第31届联合国气候变化框架公约缔约方大会（COP31）上，各国围绕减排目标、能源转型、气候融资和绿色贸易展开激烈讨论。面对全球升温可能在未来十年内跨越1.5摄氏度关键门槛的警示，中国国",
-      "source": "联合国新闻",
-      "sourceId": "un-news-zh",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143242",
-      "publishedAt": "2026-11-20T12:00:00.000Z",
       "tags": [
         "国际",
         "公共政策",
