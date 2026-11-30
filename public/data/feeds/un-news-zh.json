@@ -5,6 +5,13 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143278",
+      "title": "以色列空袭加沙诊所致两名无国界医生组织工作人员死亡 联合国予以谴责",
+      "meta": "联合国新闻 · 2026/11/29",
+      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143278",
+      "publishedAt": "2026-11-29T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143275",
       "title": "【子午播报】2026年11月28日",
       "meta": "联合国新闻 · 2026/11/28",
@@ -206,15 +213,8 @@
       "meta": "联合国新闻 · 2026/11/22",
       "url": "https://news.un.org/feed/view/zh/story/2026/11/1143246",
       "publishedAt": "2026-11-22T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143247",
-      "title": "联合国有关管制“杀人机器人”谈判达成最低限度共识",
-      "meta": "联合国新闻 · 2026/11/21",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143247",
-      "publishedAt": "2026-11-21T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-11-30T08:38:33.861Z",
+  "updatedAt": "2026-11-30T23:24:24.095Z",
   "provider": "OneBench 公共资讯快照"
 }
