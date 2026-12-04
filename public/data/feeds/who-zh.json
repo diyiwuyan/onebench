@@ -5,6 +5,20 @@
   "title": "世界卫生组织",
   "items": [
     {
+      "id": "who-zh-urn:uuid:3c604539-c35c-488b-9f15-23e2baa0dc2a",
+      "title": "纳米比亚消除了沙眼这一公共卫生问题",
+      "meta": "世界卫生组织 · 2026/12/1",
+      "url": "https://www.who.int/zh/news-room/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem",
+      "publishedAt": "2026-12-01T17:59:52.000Z"
+    },
+    {
+      "id": "who-zh-urn:uuid:6a14dff1-c653-4f1b-b9c8-ba4d7e66add9",
+      "title": "圭亚那的创新方法有助于消除艾滋病毒和梅毒母婴传播",
+      "meta": "世界卫生组织 · 2026/12/1",
+      "url": "https://www.who.int/zh/news-room/01-12-2026-guyana-s-innovative-approach-helps-eliminate-mother-to-child-transmission-of-hiv-and-syphilis",
+      "publishedAt": "2026-12-01T17:18:08.000Z"
+    },
+    {
       "id": "who-zh-urn:uuid:34fe9bf9-0ee2-4c7f-a773-03aa71c7b847",
       "title": "麻疹死亡人数已降至历史最低水平，但免疫差距威胁到进一步取得进展",
       "meta": "世界卫生组织 · 2026/11/27",
@@ -129,22 +143,8 @@
       "meta": "世界卫生组织 · 2026/11/4",
       "url": "https://www.who.int/zh/news-room/04-11-2026-six-climate-and-health-actions-could-save-1.6-million-lives-and-deliver-trillions-in-benefits-each-year",
       "publishedAt": "2026-11-04T07:50:12.000Z"
-    },
-    {
-      "id": "who-zh-urn:uuid:3b5fb3c9-b4dd-4379-a37c-017ccfcde48e",
-      "title": "巴巴多斯消除了艾滋病毒母婴传播",
-      "meta": "世界卫生组织 · 2026/10/30",
-      "url": "https://www.who.int/zh/news-room/30-10-2026-barbados-eliminates-mother-to-child-transmission-of-hiv",
-      "publishedAt": "2026-10-30T14:52:48.000Z"
-    },
-    {
-      "id": "who-zh-urn:uuid:e712e838-4689-4e57-b54c-200eb19a2578",
-      "title": "世卫组织总干事谭德塞博士就西班牙列车事故发表的声明",
-      "meta": "世界卫生组织 · 2026/10/29",
-      "url": "https://www.who.int/zh/news-room/28-10-2026-statement-by-who-director-general-dr-tedros-adhanom-ghebreyesus-concerning-the-train-accident-in-spain",
-      "publishedAt": "2026-10-29T16:04:20.000Z"
     }
   ],
-  "updatedAt": "2026-12-04T09:40:39.539Z",
+  "updatedAt": "2026-12-04T19:03:20.432Z",
   "provider": "OneBench 公共资讯快照"
 }
