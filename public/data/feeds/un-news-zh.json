@@ -5,6 +5,55 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143313",
+      "title": "【世界进行时】2026年12月4日",
+      "meta": "联合国新闻 · 2026/12/4",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143313",
+      "publishedAt": "2026-12-04T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143311",
+      "title": "世卫组织警告加沙疑似脑膜炎病例激增 婴儿占七成",
+      "meta": "联合国新闻 · 2026/12/4",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143311",
+      "publishedAt": "2026-12-04T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143310",
+      "title": "联合国难民署确认发生网络安全事件 约66万人个人数据可能泄露",
+      "meta": "联合国新闻 · 2026/12/4",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143310",
+      "publishedAt": "2026-12-04T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143309",
+      "title": "国际癌症研究机构将吸食大麻列为“可能对人类致癌”",
+      "meta": "联合国新闻 · 2026/12/4",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143309",
+      "publishedAt": "2026-12-04T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143308",
+      "title": "利比亚人权捍卫者拉姆卢姆获联合国难民署南森难民奖",
+      "meta": "联合国新闻 · 2026/12/4",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143308",
+      "publishedAt": "2026-12-04T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143307",
+      "title": "粮农组织食品价格指数11月下跌 玉米和糖价大幅下降",
+      "meta": "联合国新闻 · 2026/12/4",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143307",
+      "publishedAt": "2026-12-04T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143306",
+      "title": "全球贸易总额2026年预计再创历史新高 但增长集中在特定经济体和行业",
+      "meta": "联合国新闻 · 2026/12/4",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143306",
+      "publishedAt": "2026-12-04T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143286",
       "title": "【子午播报】2026年12月4日",
       "meta": "联合国新闻 · 2026/12/4",
@@ -164,57 +213,8 @@
       "meta": "联合国新闻 · 2026/11/30",
       "url": "https://news.un.org/feed/view/zh/story/2026/11/1143280",
       "publishedAt": "2026-11-30T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143279",
-      "title": "联合国报告：科技正在改变人口贩运方式 以诈骗活动为目的的人口贩运日益加剧",
-      "meta": "联合国新闻 · 2026/11/30",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143279",
-      "publishedAt": "2026-11-30T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143278",
-      "title": "以色列空袭加沙诊所致两名无国界医生组织工作人员死亡 联合国予以谴责",
-      "meta": "联合国新闻 · 2026/11/29",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143278",
-      "publishedAt": "2026-11-29T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143275",
-      "title": "【子午播报】2026年11月28日",
-      "meta": "联合国新闻 · 2026/11/28",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143275",
-      "publishedAt": "2026-11-28T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143277",
-      "title": "【世界进行时】2026年11月27日",
-      "meta": "联合国新闻 · 2026/11/27",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143277",
-      "publishedAt": "2026-11-27T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143274",
-      "title": "全球麻疹死亡人数降至历史新低 但疫苗接种缺口威胁防控进展",
-      "meta": "联合国新闻 · 2026/11/27",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143274",
-      "publishedAt": "2026-11-27T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143273",
-      "title": "世卫组织更新埃博拉疫情应对建议 呼吁加强安全措施并加快疫苗和治疗研究",
-      "meta": "联合国新闻 · 2026/11/27",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143273",
-      "publishedAt": "2026-11-27T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143271",
-      "title": "厄尔尼诺加剧全球饥饿风险 南部非洲和中美洲新增热点地区",
-      "meta": "联合国新闻 · 2026/11/27",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143271",
-      "publishedAt": "2026-11-27T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-04T19:03:20.432Z",
+  "updatedAt": "2026-12-05T02:26:27.562Z",
   "provider": "OneBench 公共资讯快照"
 }

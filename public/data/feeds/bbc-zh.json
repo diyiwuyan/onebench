@@ -5,6 +5,13 @@
   "title": "BBC 中文",
   "items": [
     {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad#0",
+      "title": "調查：越來越多非洲年輕人欲赴中國留學就業",
+      "meta": "BBC 中文 · 2026/12/5",
+      "url": "https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T00:14:03.000Z"
+    },
+    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c64gnw4pm4d0o/trad#2",
       "title": "黃仁勳在美國聽證會上說了什麼？",
       "meta": "BBC 中文 · 2026/12/4",
@@ -12,7 +19,7 @@
       "publishedAt": "2026-12-04T11:27:05.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad#1",
       "title": "今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高",
       "meta": "BBC 中文 · 2026/12/4",
       "url": "https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad?at_medium=RSS&at_campaign=rss",
@@ -80,13 +87,6 @@
       "meta": "BBC 中文 · 2026/12/3",
       "url": "https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-03T04:41:13.000Z"
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c83vg1v73ergo/trad#1",
-      "title": "黃仁勳將公開作證 美國議員稱其證詞與英偉達首席律師不一致",
-      "meta": "BBC 中文 · 2026/12/3",
-      "url": "https://www.bbc.com/zhongwen/articles/c83vg1v73ergo/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T04:13:37.000Z"
     },
     {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmjwjyw14vyeo/trad#1",
@@ -215,6 +215,6 @@
       "publishedAt": "2026-11-12T01:45:18.000Z"
     }
   ],
-  "updatedAt": "2026-12-04T19:03:20.432Z",
+  "updatedAt": "2026-12-05T02:26:27.562Z",
   "provider": "OneBench 公共资讯快照"
 }
