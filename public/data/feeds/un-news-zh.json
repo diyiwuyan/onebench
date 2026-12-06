@@ -5,6 +5,13 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143315",
+      "title": "古特雷斯：“瘫痪”的安理会拖延联合国秘书长的选举",
+      "meta": "联合国新闻 · 2026/12/5",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143315",
+      "publishedAt": "2026-12-05T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143313",
       "title": "【世界进行时】2026年12月4日",
       "meta": "联合国新闻 · 2026/12/4",
@@ -206,15 +213,8 @@
       "meta": "联合国新闻 · 2026/11/30",
       "url": "https://news.un.org/feed/view/zh/story/2026/11/1143281",
       "publishedAt": "2026-11-30T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143280",
-      "title": "安理会讨论加沙局势 各方呼吁落实停火安排、推进政治过渡并扩大人道主义援助",
-      "meta": "联合国新闻 · 2026/11/30",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143280",
-      "publishedAt": "2026-11-30T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-06T03:15:05.513Z",
+  "updatedAt": "2026-12-06T13:29:54.540Z",
   "provider": "OneBench 公共资讯快照"
 }
