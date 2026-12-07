@@ -5,11 +5,25 @@
   "title": "BBC 中文",
   "items": [
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c6j9m8xl782yo/trad#0",
-      "title": "日本獨自用餐的藝術 為何值得一個人細細品味？",
-      "meta": "BBC 中文 · 2026/12/6",
-      "url": "https://www.bbc.com/zhongwen/articles/c6j9m8xl782yo/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T08:38:09.000Z"
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cqp83dyz36mko/trad#0",
+      "title": "馬航MH370搜索重啟，家屬表示「仍抱希望」",
+      "meta": "BBC 中文 · 2026/12/7",
+      "url": "https://www.bbc.com/zhongwen/articles/cqp83dyz36mko/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T03:16:17.000Z"
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cq98xk4y9dpro/trad#0",
+      "title": "「星球大戰」：太空競賽若演變成軍備競賽，對人類意味著什麼？",
+      "meta": "BBC 中文 · 2026/12/7",
+      "url": "https://www.bbc.com/zhongwen/articles/cq98xk4y9dpro/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T01:43:48.000Z"
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cqr7g3dxy3kyo/trad#0",
+      "title": "黃仁勳遭參議院嚴厲質詢 美國科技巨頭的考驗或才剛開始",
+      "meta": "BBC 中文 · 2026/12/7",
+      "url": "https://www.bbc.com/zhongwen/articles/cqr7g3dxy3kyo/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T00:24:29.000Z"
     },
     {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c6j9m8d9gmk0o/trad#0",
@@ -26,7 +40,7 @@
       "publishedAt": "2026-12-06T04:35:43.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c5n4e8rjner8o/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c5n4e8rjner8o/trad#1",
       "title": "巴基斯坦礦井遭武裝份子攻擊 八人死亡，包括三名外國人",
       "meta": "BBC 中文 · 2026/12/6",
       "url": "https://www.bbc.com/zhongwen/articles/c5n4e8rjner8o/trad?at_medium=RSS&at_campaign=rss",
@@ -40,7 +54,7 @@
       "publishedAt": "2026-12-06T02:18:53.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad#1",
       "title": "調查：越來越多非洲年輕人欲赴中國留學就業",
       "meta": "BBC 中文 · 2026/12/5",
       "url": "https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&at_campaign=rss",
@@ -52,13 +66,6 @@
       "meta": "BBC 中文 · 2026/12/4",
       "url": "https://www.bbc.com/zhongwen/articles/c64gnw4pm4d0o/trad?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-04T11:27:05.000Z"
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad#1",
-      "title": "今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高",
-      "meta": "BBC 中文 · 2026/12/4",
-      "url": "https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T09:57:17.000Z"
     },
     {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmgj3wzwwj6vo/trad#1",
@@ -80,13 +87,6 @@
       "meta": "BBC 中文 · 2026/12/4",
       "url": "https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/trad?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-04T03:19:01.000Z"
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/ckr5g7z3dmljo/trad#1",
-      "title": "黃仁勳在聽證會承認「晶片被走私到中國」",
-      "meta": "BBC 中文 · 2026/12/4",
-      "url": "https://www.bbc.com/zhongwen/articles/ckr5g7z3dmljo/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T02:35:44.000Z"
     },
     {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad#3",
@@ -215,6 +215,6 @@
       "publishedAt": "2026-11-12T01:45:18.000Z"
     }
   ],
-  "updatedAt": "2026-12-06T21:53:05.825Z",
+  "updatedAt": "2026-12-07T03:29:54.890Z",
   "provider": "OneBench 公共资讯快照"
 }

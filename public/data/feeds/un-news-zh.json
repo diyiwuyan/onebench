@@ -5,8 +5,15 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143316",
+      "title": "刚果（金）东部冲突升级，两名援助人员遇害冲击埃博拉防控",
+      "meta": "联合国新闻 · 2026/12/6",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143316",
+      "publishedAt": "2026-12-06T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143315",
-      "title": "古特雷斯：“瘫痪”的安理会拖延联合国秘书长的选举",
+      "title": "古特雷斯：安理会陷于“瘫痪”，联合国新秘书长人选久拖未决",
       "meta": "联合国新闻 · 2026/12/5",
       "url": "https://news.un.org/feed/view/zh/story/2026/12/1143315",
       "publishedAt": "2026-12-05T12:00:00.000Z"
@@ -206,15 +213,8 @@
       "meta": "联合国新闻 · 2026/11/30",
       "url": "https://news.un.org/feed/view/zh/story/2026/11/1143282",
       "publishedAt": "2026-11-30T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143281",
-      "title": "国际刑事法院开庭审理菲律宾前总统杜特尔特案",
-      "meta": "联合国新闻 · 2026/11/30",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143281",
-      "publishedAt": "2026-11-30T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-06T21:53:05.825Z",
+  "updatedAt": "2026-12-07T03:29:54.890Z",
   "provider": "OneBench 公共资讯快照"
 }
