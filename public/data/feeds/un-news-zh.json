@@ -5,6 +5,13 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143299",
+      "title": "【专题报道】气候安全与社区韧性：让地方行动守护社区安全",
+      "meta": "联合国新闻 · 2026/12/7",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143299",
+      "publishedAt": "2026-12-07T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143316",
       "title": "刚果（金）东部冲突升级，两名援助人员遇害冲击埃博拉防控",
       "meta": "联合国新闻 · 2026/12/6",
@@ -206,15 +213,8 @@
       "meta": "联合国新闻 · 2026/11/30",
       "url": "https://news.un.org/feed/view/zh/story/2026/11/1143283",
       "publishedAt": "2026-11-30T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143282",
-      "title": "联合国：被占领土上超过5.64万户乌克兰家庭面临房产被俄罗斯没收的风险",
-      "meta": "联合国新闻 · 2026/11/30",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143282",
-      "publishedAt": "2026-11-30T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-07T15:21:23.926Z",
+  "updatedAt": "2026-12-08T05:01:10.330Z",
   "provider": "OneBench 公共资讯快照"
 }
