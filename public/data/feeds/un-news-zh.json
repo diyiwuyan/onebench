@@ -5,6 +5,27 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143328",
+      "title": "难民署启动“志在更高”计划 承诺到2035年提供逾14万个高等教育名额",
+      "meta": "联合国新闻 · 2026/12/8",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143328",
+      "publishedAt": "2026-12-08T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143327",
+      "title": "伊朗抗议活动一周年：人权高专对镇压加剧、死刑激增和经济困境表示关切",
+      "meta": "联合国新闻 · 2026/12/8",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143327",
+      "publishedAt": "2026-12-08T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143326",
+      "title": "联合国警告非洲毒品贩运威胁和平与安全 呼吁加强预防和区域合作",
+      "meta": "联合国新闻 · 2026/12/8",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143326",
+      "publishedAt": "2026-12-08T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143325",
       "title": "水就是生命：阿布扎比联合国水事会议拉开帷幕",
       "meta": "联合国新闻 · 2026/12/8",
@@ -192,29 +213,8 @@
       "meta": "联合国新闻 · 2026/12/2",
       "url": "https://news.un.org/feed/view/zh/story/2026/12/1143294",
       "publishedAt": "2026-12-02T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143293",
-      "title": "古特雷斯警告非洲之角饥饿威胁加剧 呼吁国际社会紧急采取行动",
-      "meta": "联合国新闻 · 2026/12/2",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143293",
-      "publishedAt": "2026-12-02T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143292",
-      "title": "过去25年全球农业产量增长62% 但生产率增速降至60年来最低水平",
-      "meta": "联合国新闻 · 2026/12/2",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143292",
-      "publishedAt": "2026-12-02T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143290",
-      "title": "【专题报道】从美食节到世界非遗：联合国体味“舌尖上的中国”",
-      "meta": "联合国新闻 · 2026/12/1",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143290",
-      "publishedAt": "2026-12-01T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-08T18:26:15.163Z",
+  "updatedAt": "2026-12-09T04:47:04.881Z",
   "provider": "OneBench 公共资讯快照"
 }
