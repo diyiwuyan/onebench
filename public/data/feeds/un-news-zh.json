@@ -5,6 +5,13 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143342",
+      "title": "【子午播报】2026年12月11日",
+      "meta": "联合国新闻 · 2026/12/11",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143342",
+      "publishedAt": "2026-12-11T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143341",
       "title": "印度打击人口贩运先驱荣获国际移民组织首届“十字路口”奖",
       "meta": "联合国新闻 · 2026/12/10",
@@ -206,15 +213,8 @@
       "meta": "联合国新闻 · 2026/12/4",
       "url": "https://news.un.org/feed/view/zh/story/2026/12/1143310",
       "publishedAt": "2026-12-04T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143309",
-      "title": "国际癌症研究机构将吸食大麻列为“可能对人类致癌”",
-      "meta": "联合国新闻 · 2026/12/4",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143309",
-      "publishedAt": "2026-12-04T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-11T05:52:34.965Z",
+  "updatedAt": "2026-12-11T23:30:35.083Z",
   "provider": "OneBench 公共资讯快照"
 }
