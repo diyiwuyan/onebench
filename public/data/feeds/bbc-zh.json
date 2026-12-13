@@ -5,6 +5,20 @@
   "title": "BBC 中文",
   "items": [
     {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmz6q44729exo/trad#0",
+      "title": "投了500份求職申請仍沒回音：中國頂尖大學優異生的求職之戰",
+      "meta": "BBC 中文 · 2026/12/13",
+      "url": "https://www.bbc.com/zhongwen/articles/cmz6q44729exo/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T10:23:03.000Z"
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c920xj07mp13o/trad#0",
+      "title": "為何擁抱獨處有助改善心理健康",
+      "meta": "BBC 中文 · 2026/12/13",
+      "url": "https://www.bbc.com/zhongwen/articles/c920xj07mp13o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T10:07:17.000Z"
+    },
+    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cvn0d7n64djwo/trad#0",
       "title": "中國汽車正在全球取代日本車嗎？相似的劇本，迥異的時代",
       "meta": "BBC 中文 · 2026/12/13",
@@ -24,13 +38,6 @@
       "meta": "BBC 中文 · 2026/12/13",
       "url": "https://www.bbc.com/zhongwen/articles/cqevrm89mlyro/trad?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-13T03:08:13.000Z"
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cq1k9y90we1ro/trad#1",
-      "title": "加迪·艾森科特：成功取代內塔尼亞胡的以色列新總理",
-      "meta": "BBC 中文 · 2026/12/11",
-      "url": "https://www.bbc.com/zhongwen/articles/cq1k9y90we1ro/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T15:35:19.000Z"
     },
     {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad#1",
@@ -54,7 +61,7 @@
       "publishedAt": "2026-12-11T13:34:06.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad#1",
       "title": "中央經濟工作會議定調2027：就業躍升為最大關切",
       "meta": "BBC 中文 · 2026/12/11",
       "url": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS&at_campaign=rss",
@@ -68,18 +75,11 @@
       "publishedAt": "2026-12-11T10:07:58.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cvy0e62kd857o/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cvy0e62kd857o/trad#1",
       "title": "「在街上不要說中文」：東京推人落軌案後，在日華人夾在悲傷與敵意之間",
       "meta": "BBC 中文 · 2026/12/11",
       "url": "https://www.bbc.com/zhongwen/articles/cvy0e62kd857o/trad?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-11T09:01:26.000Z"
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cwp83ldeym1xo/trad#1",
-      "title": "艾森科特成為以色列新總理 將如何改變這個國家？",
-      "meta": "BBC 中文 · 2026/12/11",
-      "url": "https://www.bbc.com/zhongwen/articles/cwp83ldeym1xo/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T06:50:50.000Z"
     },
     {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad#1",
@@ -215,6 +215,6 @@
       "publishedAt": "2026-11-12T01:45:18.000Z"
     }
   ],
-  "updatedAt": "2026-12-13T06:25:17.426Z",
+  "updatedAt": "2026-12-13T23:47:36.903Z",
   "provider": "OneBench 公共资讯快照"
 }

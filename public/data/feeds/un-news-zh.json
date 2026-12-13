@@ -5,6 +5,13 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143352",
+      "title": "古特雷斯对塞尔维亚军工厂爆炸事故造成人员伤亡表示哀悼",
+      "meta": "联合国新闻 · 2026/12/13",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143352",
+      "publishedAt": "2026-12-13T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143351",
       "title": "【专题报道 | 前方视野】人工智能介入核武器决策：人类能否守住核战争的最后防线？",
       "meta": "联合国新闻 · 2026/12/12",
@@ -206,15 +213,8 @@
       "meta": "联合国新闻 · 2026/12/7",
       "url": "https://news.un.org/feed/view/zh/story/2026/12/1143320",
       "publishedAt": "2026-12-07T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143319",
-      "title": "古特雷斯：必须捍卫国际人道法 反对以强凌弱",
-      "meta": "联合国新闻 · 2026/12/7",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143319",
-      "publishedAt": "2026-12-07T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-13T06:25:17.426Z",
+  "updatedAt": "2026-12-13T23:47:36.903Z",
   "provider": "OneBench 公共资讯快照"
 }
