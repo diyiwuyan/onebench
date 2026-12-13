@@ -5,6 +5,13 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143351",
+      "title": "【专题报道 | 前方视野】人工智能介入核武器决策：人类能否守住核战争的最后防线？",
+      "meta": "联合国新闻 · 2026/12/12",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143351",
+      "publishedAt": "2026-12-12T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143349",
       "title": "【世界进行时】2026年12月11日",
       "meta": "联合国新闻 · 2026/12/11",
@@ -206,15 +213,8 @@
       "meta": "联合国新闻 · 2026/12/7",
       "url": "https://news.un.org/feed/view/zh/story/2026/12/1143319",
       "publishedAt": "2026-12-07T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143318",
-      "title": "联合国发起370亿美元2027年人道主义援助募捐呼吁",
-      "meta": "联合国新闻 · 2026/12/7",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143318",
-      "publishedAt": "2026-12-07T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-12T14:47:56.785Z",
+  "updatedAt": "2026-12-13T06:25:17.426Z",
   "provider": "OneBench 公共资讯快照"
 }

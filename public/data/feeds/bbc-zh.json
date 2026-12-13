@@ -5,6 +5,27 @@
   "title": "BBC 中文",
   "items": [
     {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cvn0d7n64djwo/trad#0",
+      "title": "中國汽車正在全球取代日本車嗎？相似的劇本，迥異的時代",
+      "meta": "BBC 中文 · 2026/12/13",
+      "url": "https://www.bbc.com/zhongwen/articles/cvn0d7n64djwo/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T05:02:29.000Z"
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c60md77jgkwlo/trad#0",
+      "title": "美國多地舉行悼念集會，遇害廚師梁傑財的家人呼籲團結",
+      "meta": "BBC 中文 · 2026/12/13",
+      "url": "https://www.bbc.com/zhongwen/articles/c60md77jgkwlo/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T03:35:22.000Z"
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cqevrm89mlyro/trad#0",
+      "title": "習近平赴美出席G20峰會：接機規格、貿易、AI、能源等四大看點",
+      "meta": "BBC 中文 · 2026/12/13",
+      "url": "https://www.bbc.com/zhongwen/articles/cqevrm89mlyro/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T03:08:13.000Z"
+    },
+    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cq1k9y90we1ro/trad#1",
       "title": "加迪·艾森科特：成功取代內塔尼亞胡的以色列新總理",
       "meta": "BBC 中文 · 2026/12/11",
@@ -12,7 +33,7 @@
       "publishedAt": "2026-12-11T15:35:19.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad#1",
       "title": "特朗普稱曾就梁傑財案致電習近平 市長曼達尼就回應遲緩致歉",
       "meta": "BBC 中文 · 2026/12/11",
       "url": "https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad?at_medium=RSS&at_campaign=rss",
@@ -26,7 +47,7 @@
       "publishedAt": "2026-12-11T13:49:05.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c5gm3d0gx9kko/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c5gm3d0gx9kko/trad#1",
       "title": "哈里、梅根、馬克龍全遭殃 道德黑客曝光護照資料外洩事件",
       "meta": "BBC 中文 · 2026/12/11",
       "url": "https://www.bbc.com/zhongwen/articles/c5gm3d0gx9kko/trad?at_medium=RSS&at_campaign=rss",
@@ -40,7 +61,7 @@
       "publishedAt": "2026-12-11T11:19:33.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cq702yd3896yo/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cq702yd3896yo/trad#1",
       "title": "Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？",
       "meta": "BBC 中文 · 2026/12/11",
       "url": "https://www.bbc.com/zhongwen/articles/cq702yd3896yo/trad?at_medium=RSS&at_campaign=rss",
@@ -54,25 +75,11 @@
       "publishedAt": "2026-12-11T09:01:26.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c51k9yyzg7yjo/trad#1",
-      "title": "奧斯威辛倖存者吉內特·科林卡逝世 終年101歲",
-      "meta": "BBC 中文 · 2026/12/11",
-      "url": "https://www.bbc.com/zhongwen/articles/c51k9yyzg7yjo/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T07:32:21.000Z"
-    },
-    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cwp83ldeym1xo/trad#1",
       "title": "艾森科特成為以色列新總理 將如何改變這個國家？",
       "meta": "BBC 中文 · 2026/12/11",
       "url": "https://www.bbc.com/zhongwen/articles/cwp83ldeym1xo/trad?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-11T06:50:50.000Z"
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cm8682p0xw7vo/trad#1",
-      "title": "從所羅門群島條約到針對港人間諜案 當前中澳關係的六大看點",
-      "meta": "BBC 中文 · 2026/12/11",
-      "url": "https://www.bbc.com/zhongwen/articles/cm8682p0xw7vo/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T00:11:56.000Z"
     },
     {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad#1",
@@ -94,13 +101,6 @@
       "meta": "BBC 中文 · 2026/12/10",
       "url": "https://www.bbc.com/zhongwen/articles/cx62p1z336rjo/trad?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-10T09:57:25.000Z"
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c6kg74r21pxpo/trad#1",
-      "title": "「人類動物園」：種族歧視如何被包裝成娛樂與教育",
-      "meta": "BBC 中文 · 2026/12/10",
-      "url": "https://www.bbc.com/zhongwen/articles/c6kg74r21pxpo/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T09:52:43.000Z"
     },
     {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cwz0kj427yvzo/trad#4",
@@ -215,6 +215,6 @@
       "publishedAt": "2026-11-12T01:45:18.000Z"
     }
   ],
-  "updatedAt": "2026-12-12T14:47:56.785Z",
+  "updatedAt": "2026-12-13T06:25:17.426Z",
   "provider": "OneBench 公共资讯快照"
 }
