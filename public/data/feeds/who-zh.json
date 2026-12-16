@@ -5,6 +5,27 @@
   "title": "世界卫生组织",
   "items": [
     {
+      "id": "who-zh-urn:uuid:ebccf35e-c890-49e3-97be-79d16ea2899f",
+      "title": "高收入国家人均卫生支出是低收入国家的300多倍——世卫组织最新报告",
+      "meta": "世界卫生组织 · 2026/12/10",
+      "url": "https://www.who.int/zh/news-room/11-12-2026-high-income-countries-spend-over-300-times-more-on-health-per-person-than-low-income-countries-new-who-report",
+      "publishedAt": "2026-12-10T18:09:33.000Z"
+    },
+    {
+      "id": "who-zh-urn:uuid:2e9ff56b-007e-4bbc-ba04-fe115fdbdfa6",
+      "title": "随着疾病变化和进展放缓，疟疾防控成果承压",
+      "meta": "世界卫生组织 · 2026/12/9",
+      "url": "https://www.who.int/zh/news-room/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows",
+      "publishedAt": "2026-12-09T09:05:33.000Z"
+    },
+    {
+      "id": "who-zh-urn:uuid:2500b72a-626f-4244-b0e3-fbe7834025e0",
+      "title": "自2000年以来，通过改善供水、环境卫生和个人卫生，挽救了380万人的生命；但最脆弱人群仍承受着最沉重的负担",
+      "meta": "世界卫生组织 · 2026/12/7",
+      "url": "https://www.who.int/zh/news-room/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3.8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden",
+      "publishedAt": "2026-12-07T16:40:37.000Z"
+    },
+    {
       "id": "who-zh-urn:uuid:3c604539-c35c-488b-9f15-23e2baa0dc2a",
       "title": "纳米比亚消除了沙眼这一公共卫生问题",
       "meta": "世界卫生组织 · 2026/12/1",
@@ -122,29 +143,8 @@
       "meta": "世界卫生组织 · 2026/11/4",
       "url": "https://www.who.int/zh/news-room/04-11-2026-two-new-candidate-vaccines-to-join-ebola-trial-as-treatment-research-advances",
       "publishedAt": "2026-11-04T15:25:48.000Z"
-    },
-    {
-      "id": "who-zh-urn:uuid:bab0bcf5-9b5d-46be-a8b1-db0fea34b121",
-      "title": "全球有四分之一的青少年报告在过去一周里没有身体活动",
-      "meta": "世界卫生组织 · 2026/11/4",
-      "url": "https://www.who.int/zh/news-room/04-11-2026-one-in-four-adolescents-worldwide-reported-no-active-days-in-the-previous-week",
-      "publishedAt": "2026-11-04T14:55:22.000Z"
-    },
-    {
-      "id": "who-zh-urn:uuid:29d859de-38a1-448e-90cf-864e47a3651d",
-      "title": "在防治被忽视的热带病领域取得进展，但仍需持续行动",
-      "meta": "世界卫生组织 · 2026/11/4",
-      "url": "https://www.who.int/zh/news-room/04-11-2026-progress-against-neglected-tropical-diseases-requires-sustained-action",
-      "publishedAt": "2026-11-04T12:56:19.000Z"
-    },
-    {
-      "id": "who-zh-urn:uuid:d19bec54-aa62-4f8c-9c65-f136a1c1fc3b",
-      "title": "六项气候和健康行动每年可以拯救160万人的生命并带来数万亿美元的收益",
-      "meta": "世界卫生组织 · 2026/11/4",
-      "url": "https://www.who.int/zh/news-room/04-11-2026-six-climate-and-health-actions-could-save-1.6-million-lives-and-deliver-trillions-in-benefits-each-year",
-      "publishedAt": "2026-11-04T07:50:12.000Z"
     }
   ],
-  "updatedAt": "2026-12-15T11:26:27.070Z",
+  "updatedAt": "2026-12-16T05:56:59.921Z",
   "provider": "OneBench 公共资讯快照"
 }
