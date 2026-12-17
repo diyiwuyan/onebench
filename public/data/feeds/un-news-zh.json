@@ -5,6 +5,20 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143377",
+      "title": "安理会聚焦巴以局势：定居点扩张与加沙人道危机引发各方关切",
+      "meta": "联合国新闻 · 2026/12/17",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143377",
+      "publishedAt": "2026-12-17T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143376",
+      "title": "戈兰联合国阵地遭炮击致四名尼泊尔维和人员遇难 安理会及秘书长要求彻查",
+      "meta": "联合国新闻 · 2026/12/17",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143376",
+      "publishedAt": "2026-12-17T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143375",
       "title": "也门：人权高专警告塔伊兹被围困平民面临灾难性困境",
       "meta": "联合国新闻 · 2026/12/17",
@@ -199,22 +213,8 @@
       "meta": "联合国新闻 · 2026/12/11",
       "url": "https://news.un.org/feed/view/zh/story/2026/12/1143343",
       "publishedAt": "2026-12-11T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143342",
-      "title": "【子午播报】2026年12月11日",
-      "meta": "联合国新闻 · 2026/12/11",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143342",
-      "publishedAt": "2026-12-11T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143341",
-      "title": "印度打击人口贩运先驱荣获国际移民组织首届“十字路口”奖",
-      "meta": "联合国新闻 · 2026/12/10",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143341",
-      "publishedAt": "2026-12-10T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-17T19:00:10.172Z",
+  "updatedAt": "2026-12-17T23:38:19.759Z",
   "provider": "OneBench 公共资讯快照"
 }
