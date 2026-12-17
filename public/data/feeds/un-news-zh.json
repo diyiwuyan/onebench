@@ -5,6 +5,13 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143375",
+      "title": "也门：人权高专警告塔伊兹被围困平民面临灾难性困境",
+      "meta": "联合国新闻 · 2026/12/17",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143375",
+      "publishedAt": "2026-12-17T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143374",
       "title": "蒂尔克敦促加纳总统不要签署反同性恋等性少数群体法案",
       "meta": "联合国新闻 · 2026/12/16",
@@ -206,15 +213,8 @@
       "meta": "联合国新闻 · 2026/12/10",
       "url": "https://news.un.org/feed/view/zh/story/2026/12/1143341",
       "publishedAt": "2026-12-10T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143340",
-      "title": "联合国警告：随着新风险的出现，预防种族灭绝需要加大投入",
-      "meta": "联合国新闻 · 2026/12/10",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143340",
-      "publishedAt": "2026-12-10T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-17T13:04:41.767Z",
+  "updatedAt": "2026-12-17T19:00:10.172Z",
   "provider": "OneBench 公共资讯快照"
 }
