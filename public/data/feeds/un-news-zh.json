@@ -5,6 +5,41 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143374",
+      "title": "蒂尔克敦促加纳总统不要签署反同性恋等性少数群体法案",
+      "meta": "联合国新闻 · 2026/12/16",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143374",
+      "publishedAt": "2026-12-16T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143373",
+      "title": "以色列军方袭击戈兰高地联合国阵地，两名尼泊尔维和人员遇难",
+      "meta": "联合国新闻 · 2026/12/16",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143373",
+      "publishedAt": "2026-12-16T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143372",
+      "title": "人权高专：必须加强人工智能监管 确保人权和人类控制",
+      "meta": "联合国新闻 · 2026/12/16",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143372",
+      "publishedAt": "2026-12-16T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143371",
+      "title": "联合国：持久和平需要政治领导、全社会参与和国际合作",
+      "meta": "联合国新闻 · 2026/12/16",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143371",
+      "publishedAt": "2026-12-16T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143370",
+      "title": "卸任记者会古特雷斯强调：战争不能成为常态，《联合国宪章》永不过期",
+      "meta": "联合国新闻 · 2026/12/16",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143370",
+      "publishedAt": "2026-12-16T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143369",
       "title": "【专题报道】“安全不能等待”：聚焦人工智能安全 三大科技巨头在联合国发声",
       "meta": "联合国新闻 · 2026/12/15",
@@ -178,43 +213,8 @@
       "meta": "联合国新闻 · 2026/12/10",
       "url": "https://news.un.org/feed/view/zh/story/2026/12/1143340",
       "publishedAt": "2026-12-10T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143339",
-      "title": "联合国机构警告：南苏丹870万人面临严重粮食不安全",
-      "meta": "联合国新闻 · 2026/12/10",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143339",
-      "publishedAt": "2026-12-10T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143338",
-      "title": "联合国水事会议闭幕，呼吁付诸行动而非空谈",
-      "meta": "联合国新闻 · 2026/12/10",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143338",
-      "publishedAt": "2026-12-10T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143337",
-      "title": "安理会审议阿富汗问题：妇女权利受限，人道主义需求持续加剧",
-      "meta": "联合国新闻 · 2026/12/10",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143337",
-      "publishedAt": "2026-12-10T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143336",
-      "title": "缅甸罂粟种植面积创21年来新高",
-      "meta": "联合国新闻 · 2026/12/10",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143336",
-      "publishedAt": "2026-12-10T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143335",
-      "title": "【专题报道】“她已离去”，生前衣物仍在替她发声——联合国特别展览呼吁关注针对妇女的暴力",
-      "meta": "联合国新闻 · 2026/12/10",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143335",
-      "publishedAt": "2026-12-10T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-17T00:04:41.748Z",
+  "updatedAt": "2026-12-17T05:52:16.450Z",
   "provider": "OneBench 公共资讯快照"
 }
