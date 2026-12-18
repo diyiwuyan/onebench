@@ -5,6 +5,13 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143381",
+      "title": "【子午播报】2026年12月18日",
+      "meta": "联合国新闻 · 2026/12/18",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143381",
+      "publishedAt": "2026-12-18T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143380",
       "title": "安理会呼吁加强追究侵害维和人员罪行责任",
       "meta": "联合国新闻 · 2026/12/17",
@@ -206,15 +213,8 @@
       "meta": "联合国新闻 · 2026/12/11",
       "url": "https://news.un.org/feed/view/zh/story/2026/12/1143346",
       "publishedAt": "2026-12-11T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143345",
-      "title": "世卫组织：高收入国家人均公共卫生支出是低收入国家的300多倍",
-      "meta": "联合国新闻 · 2026/12/11",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143345",
-      "publishedAt": "2026-12-11T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-18T12:45:28.242Z",
+  "updatedAt": "2026-12-18T18:54:39.692Z",
   "provider": "OneBench 公共资讯快照"
 }
