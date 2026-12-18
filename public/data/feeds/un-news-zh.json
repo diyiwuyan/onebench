@@ -5,6 +5,20 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143380",
+      "title": "安理会呼吁加强追究侵害维和人员罪行责任",
+      "meta": "联合国新闻 · 2026/12/17",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143380",
+      "publishedAt": "2026-12-17T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143379",
+      "title": "安理会向即将离任的古特雷斯致敬",
+      "meta": "联合国新闻 · 2026/12/17",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143379",
+      "publishedAt": "2026-12-17T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143377",
       "title": "安理会聚焦巴以局势：定居点扩张与加沙人道危机引发各方关切",
       "meta": "联合国新闻 · 2026/12/17",
@@ -199,22 +213,8 @@
       "meta": "联合国新闻 · 2026/12/11",
       "url": "https://news.un.org/feed/view/zh/story/2026/12/1143345",
       "publishedAt": "2026-12-11T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143344",
-      "title": "联合国警告：苏丹冲突外溢加剧中非地区安全风险",
-      "meta": "联合国新闻 · 2026/12/11",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143344",
-      "publishedAt": "2026-12-11T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143343",
-      "title": "古特雷斯：塞浦路斯问题谈判进程取得进展 希土双方同意增设新过境点",
-      "meta": "联合国新闻 · 2026/12/11",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143343",
-      "publishedAt": "2026-12-11T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-17T23:38:19.759Z",
+  "updatedAt": "2026-12-18T05:23:34.873Z",
   "provider": "OneBench 公共资讯快照"
 }
