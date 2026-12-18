@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T18:54:39.692Z",
-  "expiresAt": "2026-12-19T00:54:39.692Z",
+  "generatedAt": "2026-12-18T23:42:28.430Z",
+  "expiresAt": "2026-12-19T05:42:28.430Z",
   "provider": "OneBench 公共资讯快照",
   "sources": [
     {
@@ -31,6 +31,150 @@
     }
   ],
   "items": [
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-19/10751450.shtml",
+      "title": "菲律宾前副总统莎拉：尚未考虑2028年总统选举",
+      "category": "综合",
+      "summary": "中新社马尼拉12月19日电 (记者 周璟)菲律宾前副总统莎拉·杜特尔特18日表示，已接受参议院弹劾法庭的裁决，目前尚未考虑2028年总统选举，杜特尔特家族也尚未讨论届时的参选人选。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751450.shtml",
+      "publishedAt": "2026-12-18T23:28:22.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-19/10751451.shtml",
+      "title": "美参议院通过约1.4万亿美元农业法案",
+      "category": "综合",
+      "summary": "中新社华盛顿12月18日电 (记者 沙晗汀)美国国会参议院当地时间18日通过一项总计约1.4万亿美元农业法案。该法案此前已在众议院获得通过。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751451.shtml",
+      "publishedAt": "2026-12-18T23:27:56.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-19/10751452.shtml",
+      "title": "欧盟追加340万欧元援助应对非洲埃博拉疫情",
+      "category": "综合",
+      "summary": "中新社布鲁塞尔12月18日电 (记者 德永健)欧盟18日宣布向世界卫生组织追加340万欧元援助，应对正在非洲刚果(金)等国肆虐的埃博拉疫情。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751452.shtml",
+      "publishedAt": "2026-12-18T23:27:12.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/iframe/2026/12-19/10751449.shtml",
+      "title": "12月19日新闻早报",
+      "category": "综合",
+      "summary": "",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/iframe/2026/12-19/10751449.shtml",
+      "publishedAt": "2026-12-18T23:22:16.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-19/10751448.shtml",
+      "title": "流水线炮制虚假人设牟利，如何追责主播背后的MCN机构？",
+      "category": "综合",
+      "summary": "“离异独自带娃”、生活困顿、情感失意……直播间里，不少主播靠悲情身世博取粉丝同情。粉丝打赏、私下转账之后才发现，这些坎坷经历全是剧本。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751448.shtml",
+      "publishedAt": "2026-12-18T23:13:47.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-19/10751447.shtml",
+      "title": "俄外交部：日本开展新一轮军事化 将全面评估其新版安保文件",
+      "category": "综合",
+      "summary": "中新社莫斯科12月18日电 俄罗斯外交部发言人扎哈罗娃18日在例行记者会上表示，俄方将对日本新版“安保三文件”进行仔细研究并作出全面评估，并在构建俄国防与安全体系时将其纳入考量。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751447.shtml",
+      "publishedAt": "2026-12-18T23:04:51.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/edu/2026/12-19/10751446.shtml",
+      "title": "今日考研！这份提示出门前必看",
+      "category": "综合",
+      "summary": "今天起",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-19/10751446.shtml",
+      "publishedAt": "2026-12-18T23:00:46.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-19/10751445.shtml",
+      "title": "首艘、首次、首台！本周多领域硬核成果上新",
+      "category": "综合",
+      "summary": "本周",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751445.shtml",
+      "publishedAt": "2026-12-18T22:55:40.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
     {
       "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-19/10751444.shtml",
       "title": "我国成功发射遥感五十号05星",
@@ -435,150 +579,6 @@
       "sourceId": "chinanews-scroll",
       "url": "https://www.chinanews.com.cn/dwq/2026/12-18/10751420.shtml",
       "publishedAt": "2026-12-18T13:59:54.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-18/10751408.shtml",
-      "title": "山西长治能源转型嵌入产业升级 瞄准传统、新兴和未来",
-      "category": "综合",
-      "summary": "中新网太原12月18日电 (记者 李庭耀)记者18日从中共山西省委宣传部、山西省人民政府新闻办公室举办的开局起步“十五五”系列主题新闻发布会获悉，作为全国首批老工业城市和资源型城市产业转型升级示范区，长治市将坚持智能化、绿色化、融合化发展方向，依托现有产业基础，因地制宜发展新质生产力，着力构建具有长治特色“46221”的现代化产业体系。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751408.shtml",
-      "publishedAt": "2026-12-18T13:59:28.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-18/10751421.shtml",
-      "title": "美国一AI染上“大厂病”，一天请示61435次，还招了11个智能体当“文员”走流程，马斯克吐槽：纯属添乱",
-      "category": "综合",
-      "summary": "中新网12月18日电(冯小妍)美国企业家马斯克近日在社交平台X上转发了一则有关美国人工智能公司Anthropic的帖子。这则帖子讲述了一个颇具黑色幽默的故事：Anthropic一组内部AI智能体在协作过程中，竟然形成了一套繁琐的工作规程，出现了类似人类官僚主义体系的工作模式。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751421.shtml",
-      "publishedAt": "2026-12-18T13:58:56.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-18/10751409.shtml",
-      "title": "女子中巡锦标赛：陈恩慧夺首胜 任怡嘉获封年度积分王",
-      "category": "综合",
-      "summary": "中新网广东珠海12月18日电 2026女子中巡锦标赛18日在广东珠海落幕。马来西亚华裔球员陈恩慧决赛轮打出71杆，以三轮208杆、低于标准杆5杆，1杆优势夺得女子中巡首胜。大连17岁选手任怡嘉获季军，并以明显优势加冕赛季积分王。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-18/10751409.shtml",
-      "publishedAt": "2026-12-18T13:57:14.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-18/10751413.shtml",
-      "title": "四川省磷产业高质量发展供需对接活动在犍为举行",
-      "category": "综合",
-      "summary": "中新网乐山12月18日电 (记者 刘忠俊)四川省磷产业高质量发展供需对接活动18日在乐山市犍为县举行。四川省、市相关部门，化工园区、企业、高校科研院所和金融机构代表参加了活动。活动依次进行了产业推介、政策解读、技术成果发布、供需清单对接和集中签约。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751413.shtml",
-      "publishedAt": "2026-12-18T13:56:06.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-18/10751412.shtml",
-      "title": "杭州临安警方打掉一非法持枪团伙 共起获气枪5支",
-      "category": "综合",
-      "summary": "中新网杭州12月18日电 (钱晨菲)18日，杭州市公安局召开新闻发布会，该局临安区分局成功打掉一个涉案6人的非法持枪团伙，在现场及后续搜查中，共起获气枪5支、铅弹200余发。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751412.shtml",
-      "publishedAt": "2026-12-18T13:56:04.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/12-18/10751401.shtml",
-      "title": "（粤港澳大湾区）港科大百万奖金创业大赛广州收官",
-      "category": "综合",
-      "summary": "中新社广州12月18日电 (记者 方伟彬)“香港科大-越秀集团”百万奖金国际创业大赛(下称“港科百创”)2026年度总决赛18日在香港科技大学(广州)落幕。经过现场路演、专家评审及激烈角逐，“泽孚光年”项目从1414个参赛项目中脱颖而出，斩获“2026年度·百万总冠军”，获得100万元人民币奖金。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-18/10751401.shtml",
-      "publishedAt": "2026-12-18T13:55:28.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/hr/2026/12-18/10751402.shtml",
-      "title": "海外华裔青少年艺术作品展分享会举行 覆盖21国",
-      "category": "综合",
-      "summary": "中新社长沙12月18日电 (记者 鲁毅)“今后，我也要把更多好听的中国音乐分享给我的美国朋友，让他们了解并喜欢上中华文化。”18日，“百家姓·你我他”长沙市第五届海外华裔青少年艺术作品展分享会在长沙举行，来自美国新泽西州的华裔青少年高一扬通过视频分享学习中华传统文化的体会。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/hr/2026/12-18/10751402.shtml",
-      "publishedAt": "2026-12-18T13:54:22.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-18/10751403.shtml",
-      "title": "“冰雪绘丹青”哈尔滨优秀美术作品展开幕",
-      "category": "综合",
-      "summary": "中新网哈尔滨12月18日电 (记者 田德雨)12月18日，由哈尔滨市文学艺术界联合会主办的“美术里的新时代——‘冰雪绘丹青’哈尔滨优秀美术作品展”在哈尔滨美术馆开幕。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751403.shtml",
-      "publishedAt": "2026-12-18T13:54:20.000Z",
       "tags": [
         "国内",
         "社会",
