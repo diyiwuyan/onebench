@@ -5,14 +5,28 @@
   "title": "BBC 中文",
   "items": [
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad#0",
+      "title": "《沙丘3》中國首映禮取消，發行方就達賴喇嘛言論風波道歉",
+      "meta": "BBC 中文 · 2026/12/19",
+      "url": "https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T11:52:35.000Z"
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad#0",
+      "title": "梁傑財紐約舉殯，數百人出席悼念",
+      "meta": "BBC 中文 · 2026/12/19",
+      "url": "https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T09:25:34.000Z"
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad#1",
       "title": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
       "meta": "BBC 中文 · 2026/12/18",
       "url": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-18T14:11:09.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad#1",
       "title": "美國人口成長率創有紀錄以來最低 遷出移民首次超過遷入",
       "meta": "BBC 中文 · 2026/12/18",
       "url": "https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad?at_medium=RSS&at_campaign=rss",
@@ -68,13 +82,6 @@
       "publishedAt": "2026-12-17T06:51:36.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c5m2ll9xx4rlo/trad#1",
-      "title": "Meta支付180億美元和解金後 推出首波青少年保護措施",
-      "meta": "BBC 中文 · 2026/12/17",
-      "url": "https://www.bbc.com/zhongwen/articles/c5m2ll9xx4rlo/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T06:45:47.000Z"
-    },
-    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/ckge339501dvo/trad#1",
       "title": "「身體在說不」：減肥針如何改變聖誕節",
       "meta": "BBC 中文 · 2026/12/17",
@@ -103,7 +110,7 @@
       "publishedAt": "2026-12-16T06:17:12.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad#1",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad#4",
       "title": "Anthropic：人類無法再跟上AI發展的時代已經來臨",
       "meta": "BBC 中文 · 2026/12/16",
       "url": "https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad?at_medium=RSS&at_campaign=rss",
@@ -143,13 +150,6 @@
       "meta": "BBC 中文 · 2026/12/14",
       "url": "https://www.bbc.com/zhongwen/articles/cjy5xzqy2039o/trad?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-14T07:16:12.000Z"
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmly7rj5k085o/trad#4",
-      "title": "G20峰會：特朗普如何將邁阿密變成全球政治中心",
-      "meta": "BBC 中文 · 2026/12/14",
-      "url": "https://www.bbc.com/zhongwen/articles/cmly7rj5k085o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T04:34:53.000Z"
     },
     {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad#4",
@@ -215,6 +215,6 @@
       "publishedAt": "2026-12-05T00:14:03.000Z"
     }
   ],
-  "updatedAt": "2026-12-19T05:12:28.299Z",
+  "updatedAt": "2026-12-19T12:07:31.340Z",
   "provider": "OneBench 公共资讯快照"
 }
