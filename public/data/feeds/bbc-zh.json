@@ -5,6 +5,20 @@
   "title": "BBC 中文",
   "items": [
     {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad#0",
+      "title": "日本批准大幅增加防衛開支 稱面臨「強烈危機感」",
+      "meta": "BBC 中文 · 2026/12/20",
+      "url": "https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T08:30:36.000Z"
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad#0",
+      "title": "美國擴大出口管制清單 台灣實體罕見入列",
+      "meta": "BBC 中文 · 2026/12/20",
+      "url": "https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T08:14:52.000Z"
+    },
+    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/trad#0",
       "title": "以色列反政府示威演變成暴力衝突 數十人受傷",
       "meta": "BBC 中文 · 2026/12/20",
@@ -26,14 +40,7 @@
       "publishedAt": "2026-12-20T04:02:13.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cklyey56xq86o/trad#0",
-      "title": "預訂假期時你的個人資料有多安全？我們請教了專家",
-      "meta": "BBC 中文 · 2026/12/20",
-      "url": "https://www.bbc.com/zhongwen/articles/cklyey56xq86o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T03:24:45.000Z"
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cr4gngd440vlo/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cr4gngd440vlo/trad#1",
       "title": "亞馬遜對決沃爾瑪：一場送貨速度的競賽",
       "meta": "BBC 中文 · 2026/12/20",
       "url": "https://www.bbc.com/zhongwen/articles/cr4gngd440vlo/trad?at_medium=RSS&at_campaign=rss",
@@ -45,13 +52,6 @@
       "meta": "BBC 中文 · 2026/12/19",
       "url": "https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-19T09:25:34.000Z"
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad#1",
-      "title": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
-      "meta": "BBC 中文 · 2026/12/18",
-      "url": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T14:11:09.000Z"
     },
     {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad#1",
@@ -215,6 +215,6 @@
       "publishedAt": "2026-12-05T00:14:03.000Z"
     }
   ],
-  "updatedAt": "2026-12-20T08:10:22.462Z",
+  "updatedAt": "2026-12-20T14:32:46.758Z",
   "provider": "OneBench 公共资讯快照"
 }
