@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T14:32:46.758Z",
-  "expiresAt": "2026-12-20T20:32:46.758Z",
+  "generatedAt": "2026-12-20T20:04:49.015Z",
+  "expiresAt": "2026-12-21T02:04:49.015Z",
   "provider": "OneBench 公共资讯快照",
   "sources": [
     {
@@ -31,6 +31,114 @@
     }
   ],
   "items": [
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-20/10752138.shtml",
+      "title": "甘肃会宁震区搭建完成2200套板房",
+      "category": "综合",
+      "summary": "记者从会宁“12·14”地震抗震救灾前方指挥部了解到，截至20日18时，会宁5.8级地震震区已设置79个集中安置点，搭建完成2200套板房，入住群众2608人。所建板房可以满足紧急转移人员入住。所有安置点水电暖厕到位，管理到位，物资分发到位，干部包点到位。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752138.shtml",
+      "publishedAt": "2026-12-20T15:23:59.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-20/10752135.shtml",
+      "title": "王毅会见吉尔吉斯斯坦外长库鲁巴耶夫",
+      "category": "综合",
+      "summary": "中新社泉州12月20日电 12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的吉尔吉斯斯坦外长库鲁巴耶夫。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752135.shtml",
+      "publishedAt": "2026-12-20T14:59:15.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-20/10752134.shtml",
+      "title": "王毅会见乌兹别克斯坦外长赛义多夫",
+      "category": "综合",
+      "summary": "中新社泉州12月20日电 12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的乌兹别克斯坦外长赛义多夫。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752134.shtml",
+      "publishedAt": "2026-12-20T14:58:57.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-20/10752136.shtml",
+      "title": "王毅会见哈萨克斯坦外长特列乌别尔季",
+      "category": "综合",
+      "summary": "中新社泉州12月20日电 12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的哈萨克斯坦外长特列乌别尔季。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752136.shtml",
+      "publishedAt": "2026-12-20T14:58:33.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/12-20/10752133.shtml",
+      "title": "内地对澳门送电量突破870亿千瓦时",
+      "category": "综合",
+      "summary": "中新社广州12月20日电 (王华 沈甸)中国南方电网广东电网公司20日消息，截至目前，内地对澳门供电量累计超870亿千瓦时，今年送电量较1999年增长约29倍。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752133.shtml",
+      "publishedAt": "2026-12-20T14:55:07.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/12-20/10752132.shtml",
+      "title": "澳门青年范定的甬城“球事”",
+      "category": "综合",
+      "summary": "中新社浙江宁波12月20日电 题：澳门青年范定的甬城“球事”",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752132.shtml",
+      "publishedAt": "2026-12-20T14:54:19.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
     {
       "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-20/10752127.shtml",
       "title": "全球首条搭载无FMM（ViP）技术第8.6代AMOLED生产线点亮",
@@ -454,114 +562,6 @@
       "sourceId": "chinanews-scroll",
       "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752099.shtml",
       "publishedAt": "2026-12-20T12:34:36.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-20/10752093.shtml",
-      "title": "云南“神兽”走下屋脊 500多岁明代瓦猫首次公开展出",
-      "category": "综合",
-      "summary": "中新网昆明12月20日电 (贝文)“云南历代瓦猫藏品与瓦猫美术作品展”近日在昆明市龙泉古镇博物馆群落的瓦猫博物馆开幕，集中展出经典瓦猫藏品50尊、瓦猫主题美术作品30幅，展览将持续至2027年2月20日。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752093.shtml",
-      "publishedAt": "2026-12-20T12:34:20.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-20/10752094.shtml",
-      "title": "热解读 | G20谋发展：中国方案回应全球南方共同关切",
-      "category": "综合",
-      "summary": "丨热解读丨“二十国集团成员都是国际和地区重要力量，应该展现应有担当，为世界经济谋增长，为全球治理谋动力，为各国人民谋福祉。”",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752094.shtml",
-      "publishedAt": "2026-12-20T12:32:24.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/12-20/10752101.shtml",
-      "title": "砺安全本领守青春平安 江苏省第十五届大学生安全知识竞赛决赛在南京举行",
-      "category": "综合",
-      "summary": "12月20日，江苏南京，参赛学生进行应急救护实操比赛。 中新社记者 泱波 摄 12月20日，江苏南京，参赛学生进行安全知识答题比赛。 中新社记者 泱波 摄 12月20日，江苏南京，参赛学生进行应急救护实操比赛。 中新社记者 泱波 摄 12月20日，江苏南京，参赛学生进行应急救护实操比赛。 中新社记者 泱波 摄 12月20日，江苏南京，参赛学生进行安全知识答题",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-20/10752101.shtml",
-      "publishedAt": "2026-12-20T12:30:44.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-20/10752092.shtml",
-      "title": "近镜头｜共商全球治理 共谋发展合作",
-      "category": "综合",
-      "summary": "12月13日至16日，习近平主席应邀赴美国迈阿密出席二十国集团领导人第二十一次峰会。其间，习近平主席密集出席一系列重要多双边活动，把脉世界经济，促进大国互动，共商全球治理，共谋发展合作，充分彰显以人类前途为怀、以人民福祉为念的世界级领袖担当。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752092.shtml",
-      "publishedAt": "2026-12-20T12:29:24.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-20/10752090.shtml",
-      "title": "（走进中国乡村）一颗冰糖橙连山海 湖南永兴拓宽“甜蜜”销路",
-      "category": "综合",
-      "summary": "中新社湖南郴州12月20日电 题：一颗冰糖橙连山海 湖南永兴拓宽“甜蜜”销路",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752090.shtml",
-      "publishedAt": "2026-12-20T12:29:16.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-20/10752091.shtml",
-      "title": "（经济观察）向新而行 中国民营经济打开增长新空间",
-      "category": "综合",
-      "summary": "中新社北京12月20日电 (刘文文 段修健)在“十五五”开局起步的关键阶段，中国民营经济正加速向“新”而行。多位权威人士和专家学者认为，面对产业升级与消费迭代大潮，中国民营企业加速跳出传统舒适区，在科技与产业融合中不断释放创新活力，打开高质量增长的新空间。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752091.shtml",
-      "publishedAt": "2026-12-20T12:18:17.000Z",
       "tags": [
         "国内",
         "社会",
