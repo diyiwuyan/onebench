@@ -5,6 +5,13 @@
   "title": "世界卫生组织",
   "items": [
     {
+      "id": "who-zh-urn:uuid:2c3694f9-0fa8-4517-84df-c306c143be94",
+      "title": "世卫组织总干事重返刚果民主共和国，强调和平对于支持抗击埃博拉疫情至关重要",
+      "meta": "世界卫生组织 · 2026/12/17",
+      "url": "https://www.who.int/zh/news-room/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola",
+      "publishedAt": "2026-12-17T19:21:26.000Z"
+    },
+    {
       "id": "who-zh-urn:uuid:98bfa164-2730-4893-bd2d-c483006ee728",
       "title": "不丹获世卫组织无疟疾认证",
       "meta": "世界卫生组织 · 2026/12/16",
@@ -136,15 +143,8 @@
       "meta": "世界卫生组织 · 2026/11/12",
       "url": "https://www.who.int/zh/news-room/12-11-2026-amid-challenges-countries-increase-domestic-investment-to-protect-progress-against-tuberculosis",
       "publishedAt": "2026-11-12T16:16:10.000Z"
-    },
-    {
-      "id": "who-zh-urn:uuid:720675e3-871a-45d6-a474-c0d1365df30d",
-      "title": "世卫组织发起“携手共促科学与健康”运动，以增强世界各地对科学的信任",
-      "meta": "世界卫生组织 · 2026/11/9",
-      "url": "https://www.who.int/zh/news-room/10-11-2026-who-launches-together-for-science-and-health-movement-to-strengthen-trust-worldwide",
-      "publishedAt": "2026-11-09T18:11:11.000Z"
     }
   ],
-  "updatedAt": "2026-12-21T05:40:34.843Z",
+  "updatedAt": "2026-12-21T15:21:17.002Z",
   "provider": "OneBench 公共资讯快照"
 }
