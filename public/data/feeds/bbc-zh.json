@@ -5,6 +5,20 @@
   "title": "BBC 中文",
   "items": [
     {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad#0",
+      "title": "在人工智能時代，還能公平地評核學生嗎？",
+      "meta": "BBC 中文 · 2026/12/21",
+      "url": "https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T04:49:45.000Z"
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/trad#0",
+      "title": "我讓AI替我打電話，發現了什麼？",
+      "meta": "BBC 中文 · 2026/12/21",
+      "url": "https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T00:20:43.000Z"
+    },
+    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad#0",
       "title": "日本批准大幅增加防衛開支 稱面臨「強烈危機感」",
       "meta": "BBC 中文 · 2026/12/20",
@@ -26,7 +40,7 @@
       "publishedAt": "2026-12-20T06:01:20.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad#1",
       "title": "電影《沙丘3》中國首映禮取消",
       "meta": "BBC 中文 · 2026/12/20",
       "url": "https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad?at_medium=RSS&at_campaign=rss",
@@ -47,7 +61,7 @@
       "publishedAt": "2026-12-20T02:01:47.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad#1",
       "title": "梁傑財紐約舉殯，數百人出席悼念",
       "meta": "BBC 中文 · 2026/12/19",
       "url": "https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad?at_medium=RSS&at_campaign=rss",
@@ -75,7 +89,7 @@
       "publishedAt": "2026-12-18T07:45:32.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cm2kllw0702eo/trad#1",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cm2kllw0702eo/trad#3",
       "title": "美國國會通過法案禁售中國汽車至2042年",
       "meta": "BBC 中文 · 2026/12/18",
       "url": "https://www.bbc.com/zhongwen/articles/cm2kllw0702eo/trad?at_medium=RSS&at_campaign=rss",
@@ -87,13 +101,6 @@
       "meta": "BBC 中文 · 2026/12/18",
       "url": "https://www.bbc.com/zhongwen/articles/c5wy44x4lep0o/trad?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-18T01:21:24.000Z"
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cq8e007z83d8o/trad#1",
-      "title": "各國如何為公共廣播服務籌措經費？",
-      "meta": "BBC 中文 · 2026/12/17",
-      "url": "https://www.bbc.com/zhongwen/articles/cq8e007z83d8o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T14:38:37.000Z"
     },
     {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/ckge3l31rl20o/trad#1",
@@ -152,13 +159,6 @@
       "publishedAt": "2026-12-15T00:00:51.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cjy5xzqy2039o/trad#3",
-      "title": "習近平抵美出席G20：特朗普未親自接機，白宮為何降低「習特會」期待？",
-      "meta": "BBC 中文 · 2026/12/14",
-      "url": "https://www.bbc.com/zhongwen/articles/cjy5xzqy2039o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T07:16:12.000Z"
-    },
-    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad#4",
       "title": "花23萬元能買個「鐵飯碗」？BBC調查中國的招聘陷阱",
       "meta": "BBC 中文 · 2026/12/10",
@@ -215,6 +215,6 @@
       "publishedAt": "2026-12-05T00:14:03.000Z"
     }
   ],
-  "updatedAt": "2026-12-20T23:34:16.773Z",
+  "updatedAt": "2026-12-21T05:40:34.843Z",
   "provider": "OneBench 公共资讯快照"
 }
