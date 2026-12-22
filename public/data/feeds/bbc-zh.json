@@ -5,6 +5,20 @@
   "title": "BBC 中文",
   "items": [
     {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad#0",
+      "title": "BBC數據分析：霍爾木茲海峽船舶襲擊密度再創新高",
+      "meta": "BBC 中文 · 2026/12/22",
+      "url": "https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T13:57:59.000Z"
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/ck1ll4vvdp8mo/trad#1",
+      "title": "日本男子虐殺55隻倉鼠拍攝「粉碎影片」被判監禁",
+      "meta": "BBC 中文 · 2026/12/22",
+      "url": "https://www.bbc.com/zhongwen/articles/ck1ll4vvdp8mo/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T07:36:28.000Z"
+    },
+    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c51kk770k7wlo/trad#0",
       "title": "「我在派對上感到恐慌」：如何應對聖誕節社交焦慮",
       "meta": "BBC 中文 · 2026/12/22",
@@ -26,11 +40,18 @@
       "publishedAt": "2026-12-22T04:23:25.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/ck799wyr2r5qo/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/ck799wyr2r5qo/trad#1",
       "title": "保留標籤、立即轉售：如何靠不想要的聖誕禮物賺錢",
       "meta": "BBC 中文 · 2026/12/22",
       "url": "https://www.bbc.com/zhongwen/articles/ck799wyr2r5qo/trad?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-22T00:25:04.000Z"
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/resources/idt-b3e3a5d1-2aaf-407b-b460-e2619dcdc2f6#0",
+      "title": "「我無法停止吞雲吐霧」：吸一口電子煙如何影響你的身體",
+      "meta": "BBC 中文 · 2026/12/22",
+      "url": "https://www.bbc.com/zhongwen/resources/idt-b3e3a5d1-2aaf-407b-b460-e2619dcdc2f6?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T00:00:00.000Z"
     },
     {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/ck0jjp27wxlpo/trad#1",
@@ -54,18 +75,11 @@
       "publishedAt": "2026-12-21T10:19:01.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/trad#1",
       "title": "中國為大學建立「官方翻牆」通道 允許訪問谷歌等網站",
       "meta": "BBC 中文 · 2026/12/21",
       "url": "https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/trad?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-21T09:53:16.000Z"
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad#1",
-      "title": "在人工智能時代，還能公平地評核學生嗎？",
-      "meta": "BBC 中文 · 2026/12/21",
-      "url": "https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T04:49:45.000Z"
     },
     {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/trad#1",
@@ -80,20 +94,6 @@
       "meta": "BBC 中文 · 2026/12/20",
       "url": "https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-20T08:30:36.000Z"
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad#1",
-      "title": "美國擴大出口管制清單 台灣實體罕見入列",
-      "meta": "BBC 中文 · 2026/12/20",
-      "url": "https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T08:14:52.000Z"
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/trad#1",
-      "title": "以色列反政府示威演變成暴力衝突 數十人受傷",
-      "meta": "BBC 中文 · 2026/12/20",
-      "url": "https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T06:01:20.000Z"
     },
     {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cqkgrrd7lv1po/trad#2",
@@ -215,6 +215,6 @@
       "publishedAt": "2026-12-05T00:14:03.000Z"
     }
   ],
-  "updatedAt": "2026-12-22T06:43:45.058Z",
+  "updatedAt": "2026-12-22T15:52:52.669Z",
   "provider": "OneBench 公共资讯快照"
 }
