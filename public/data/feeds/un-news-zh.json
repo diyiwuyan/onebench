@@ -5,6 +5,20 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143390",
+      "title": "【前方视野】守护蓝色星球：2026年联合国“地球卫士”的故事",
+      "meta": "联合国新闻 · 2026/12/21",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143390",
+      "publishedAt": "2026-12-21T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143397",
+      "title": "人权高专：不能让人工智能决定我们孩子的未来",
+      "meta": "联合国新闻 · 2026/12/21",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143397",
+      "publishedAt": "2026-12-21T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143396",
       "title": "联合国维和事务主管：联黎部队明年逐步撤离 未来多边支持安排尚未确定",
       "meta": "联合国新闻 · 2026/12/21",
@@ -199,22 +213,8 @@
       "meta": "联合国新闻 · 2026/12/15",
       "url": "https://news.un.org/feed/view/zh/story/2026/12/1143363",
       "publishedAt": "2026-12-15T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143365",
-      "title": "38个捐助方承诺为联合国中央应急基金2027年提供2.75亿美元",
-      "meta": "联合国新闻 · 2026/12/15",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143365",
-      "publishedAt": "2026-12-15T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143364",
-      "title": "独立调查委员会：俄罗斯在乌克兰被占领区强行推行俄式教育，构成危害人类罪",
-      "meta": "联合国新闻 · 2026/12/15",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143364",
-      "publishedAt": "2026-12-15T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-21T23:01:00.542Z",
+  "updatedAt": "2026-12-22T06:43:45.058Z",
   "provider": "OneBench 公共资讯快照"
 }
