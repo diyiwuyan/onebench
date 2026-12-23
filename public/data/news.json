@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T11:29:02.286Z",
-  "expiresAt": "2026-12-23T17:29:02.286Z",
+  "generatedAt": "2026-12-23T18:59:24.112Z",
+  "expiresAt": "2026-12-24T00:59:24.112Z",
   "provider": "OneBench 公共资讯快照",
   "sources": [
     {
@@ -23,7 +23,7 @@
       "id": "who-zh",
       "ok": false,
       "itemCount": 0,
-      "error": "no readable entries"
+      "error": "HTTP 404"
     },
     {
       "id": "bbc-zh",
@@ -33,14 +33,14 @@
   ],
   "items": [
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-23/10753671.shtml",
-      "title": "进一步规范网络餐饮服务经营行为 五起“幽灵外卖”典型案例公布",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-24/10753849.shtml",
+      "title": "山西新绛化工厂爆炸 目前已救出9人",
       "category": "综合",
-      "summary": "12月23日，记者从山西省市场监督管理局获悉，为进一步规范网络餐饮服务经营行为，压实平台及入网商户食品安全主体责任，该局公布一批2026年“铁拳”行动暨“幽灵外卖”典型案例。",
+      "summary": "记者从山西省运城市新绛县相关部门了解到，德鑫化工有限公司发生爆炸，工厂当班15人，目前已救出9人。救援正在紧张进行。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753671.shtml",
-      "publishedAt": "2026-12-23T11:22:04.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753849.shtml",
+      "publishedAt": "2026-12-23T18:00:01.000Z",
       "tags": [
         "国内",
         "社会",
@@ -51,14 +51,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-23/10753658.shtml",
-      "title": "青海：数量、质量、生态“三位一体”严守耕地保护红线",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-24/10753848.shtml",
+      "title": "CBA常规赛第17轮：浙江队客场险胜广州队 豪取五连胜",
       "category": "综合",
-      "summary": "中新网西宁12月23日电(李隽)23日，记者从青海省自然资源厅获悉，“十五五”时期，该省将坚持耕地数量、质量、生态“三位一体”保护，牢牢守住838.70万亩耕地保有量、737.11万亩永久基本农田保护面积。",
+      "summary": "中新社广州12月23日电 (记者 张璐)2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第17轮23日晚在广州进行。浙江浙商证券队(简称“浙江队”)客场以105:101战胜广州智都集团队(简称“广州队”)，豪取五连胜。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753658.shtml",
-      "publishedAt": "2026-12-23T11:17:56.000Z",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-24/10753848.shtml",
+      "publishedAt": "2026-12-23T17:07:24.000Z",
       "tags": [
         "国内",
         "社会",
@@ -69,14 +69,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-23/10753654.shtml",
-      "title": "饺子大揭秘：“煎角子”或是煎饺远源",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-24/10753847.shtml",
+      "title": "最新调查显示：柬埔寨全国人口约1780万",
       "category": "综合",
-      "summary": "中新网北京12月23日电(记者 上官云)一碗饺子，对不少人来说都是可口的美食。日前，“凉饺子是零食热饺子是主食”登上“生活榜”热搜，有网友感叹，饺子怎么做都好吃，也有网友表示，自己喜欢煎饺子。",
+      "summary": "中新社金边12月23日电 (张堰林 杨强)柬埔寨当地时间23日发布的《2025—2026年柬埔寨社会经济调查报告》显示，该国人口目前约为1780万。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753654.shtml",
-      "publishedAt": "2026-12-23T11:06:49.000Z",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753847.shtml",
+      "publishedAt": "2026-12-23T17:04:26.000Z",
       "tags": [
         "国内",
         "社会",
@@ -87,14 +87,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-23/10753657.shtml",
-      "title": "上海市交通部门回应近期网约车运营情况 运力已呈现逐步回升态势",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-24/10753844.shtml",
+      "title": "山西运城新绛县一厂区发生爆炸 已致2人死亡",
       "category": "综合",
-      "summary": "记者从12月23日召开的《上海市出租汽车条例》施行初期工作媒体通气会上获悉，自12月20日新《条例》实施以来，运力数据显示， 12月20日、21日、22日三天，上海网约车在线车辆分别为10.2万辆、11.09万辆、11.49万辆，较上周同期分别下降11.1%、14.4%、11.6%，下降主要源于不合规运力有序清退。从近三日数据走势来看，条例实施后，网约车在线",
+      "summary": "12月23日22时10分左右山西运城新绛经济技术开发区新绛德鑫化工有限公司发生爆炸，目前至少造成2人死亡。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753657.shtml",
-      "publishedAt": "2026-12-23T11:03:51.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753844.shtml",
+      "publishedAt": "2026-12-23T16:40:48.000Z",
       "tags": [
         "国内",
         "社会",
@@ -105,14 +105,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-23/10753653.shtml",
-      "title": "作家老藤：创作要扎根生活，富有时代表达",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-24/10753843.shtml",
+      "title": "山西新绛一化工企业发生爆炸 处置正在进行",
       "category": "综合",
-      "summary": "中新网北京12月23日电(记者 上官云)“作家要善于观察生活，要替读者去发现那些他们没有发现的东西，并把所思所想分享给读者。”提及写作，作家老藤如此说道。",
+      "summary": "中新网运城12月24日电 (陆祁国)12月23日22时10分左右，山西新绛县经济技术开发区德鑫化工有限公司发生爆炸。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753653.shtml",
-      "publishedAt": "2026-12-23T11:03:07.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753843.shtml",
+      "publishedAt": "2026-12-23T16:27:29.000Z",
       "tags": [
         "国内",
         "社会",
@@ -123,14 +123,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-23/10753652.shtml",
-      "title": "古人如何赏雪？文人雅士踏雪寻梅、煮雪烹茶",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-23/10753842.shtml",
+      "title": "山西新绛一化工厂发生爆炸 救援正在进行中",
       "category": "综合",
-      "summary": "中新网北京12月23日电(记者 上官云)大雪节气过后，天气变得愈加寒冷。冬天雪花飘落，点缀在枝头，远远望去，如同一幅精致的水墨画。",
+      "summary": "记者从山西省运城市新绛县宣传部了解到，今晚(23日)22时06分许，新绛县德鑫化工有限公司发生爆炸。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753652.shtml",
-      "publishedAt": "2026-12-23T10:58:00.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753842.shtml",
+      "publishedAt": "2026-12-23T15:58:15.000Z",
       "tags": [
         "国内",
         "社会",
@@ -141,14 +141,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-23/10753655.shtml",
-      "title": "2026年最后一场寒潮来了！这里将有-40℃以下极寒天气",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/12-23/10753835.shtml",
+      "title": "李家超为“香港女儿”黎家盈自豪 盼其经历鼓舞青年追梦",
       "category": "综合",
-      "summary": "2026年最后一场寒潮，来了！今天，西北地区、东北地区率先出现4~12℃大降温。中国天气网气象分析师李宁介绍，这一东一西两股降温，都是由高纬度同一个冷高压的不同分支带来的。",
+      "summary": "中新社香港12月23日电 (记者 邱兆翔)国务院新闻办公室23日在北京举行中外记者见面会，包括黎家盈在内的多位航天员和有关航天领域专家代表围绕“同圆飞天梦、携手叩苍穹”与中外记者见面交流。香港各界人士表示，黎家盈身上展现了坚韧不拔的毅力，正是香港人自强不息的拼搏精神的生动写照。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753655.shtml",
-      "publishedAt": "2026-12-23T10:52:52.000Z",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753835.shtml",
+      "publishedAt": "2026-12-23T15:48:17.000Z",
       "tags": [
         "国内",
         "社会",
@@ -159,14 +159,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/edu/2026/12-23/10753650.shtml",
-      "title": "两部门：依法严厉打击以校外培训退费名义实施的电信网络诈骗",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ll/2026/12-23/10753839.shtml",
+      "title": "马上评｜让世界看见“我们的节日”",
       "category": "综合",
-      "summary": "中新网12月23日电 据“全国教育辟谣”微信公众号消息，近期有不法分子通过iMessage发送诈骗短信，冒充商家或行政部门名义发布虚假校外培训“退费公告”，伪造文件和公章，诱导扫码添加“客服”办理退费，实施电信网络诈骗。",
+      "summary": "12月22日，上海正式发布“我们的节日·这里是上海”城市级IP，同步启动2027“在上海定制你的新年”文商旅体展融合项目与跨年迎新季。这座城市把沉淀深厚的传统节俗底蕴，同千万量级的对外开放流量相融，化作千家万户触手可及的民生暖意与人间烟火。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-23/10753650.shtml",
-      "publishedAt": "2026-12-23T10:50:58.000Z",
+      "url": "https://www.chinanews.com.cn/ll/2026/12-23/10753839.shtml",
+      "publishedAt": "2026-12-23T15:42:08.000Z",
       "tags": [
         "国内",
         "社会",
@@ -177,14 +177,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-23/10753651.shtml",
-      "title": "中国数学家王虹再获国际大奖",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/jk/2026/12-23/10753838.shtml",
+      "title": "接得住、管得细、随访实 让优质医疗资源在基层扎下根",
       "category": "综合",
-      "summary": "新华社北京12月23日电 美国数学会近日宣布，将2027年露丝·利特尔·萨特数学奖授予中国数学家王虹，以表彰她在调和分析和几何测度论领域作出的卓越贡献，尤其是她与约书亚·扎尔共同解决了三维空间中的挂谷猜想。",
+      "summary": "光明网讯(记者 丁玉冰)12月23日，国家卫生健康委召开新闻发布会，介绍基层卫生健康综合试验区改革创新经验。这是今年该系列第六场发布会，聚焦河南省郏县、新疆维吾尔自治区新源县的改革创新做法。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753651.shtml",
-      "publishedAt": "2026-12-23T10:45:44.000Z",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-23/10753838.shtml",
+      "publishedAt": "2026-12-23T15:39:04.000Z",
       "tags": [
         "国内",
         "社会",
@@ -195,14 +195,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-23/10753612.shtml",
-      "title": "习近平主席重要讲话凝聚香港各界奋进力量",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-23/10753836.shtml",
+      "title": "一“码”一“单”见证金融高水平开放步伐加快",
       "category": "综合",
-      "summary": "新华社香港12月22日电 题：落实好五年规划 开创高质量发展新局面——习近平主席重要讲话凝聚香港各界奋进力量",
+      "summary": "央视网消息：中央经济工作会议提出，推进百年变局下高水平对外开放，稳步推进人民币国际化。外籍人士来华扫码支付体验改善，首家中资新能源车险落地欧洲，一“码”一“单”，金融高水平开放步伐加快。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753612.shtml",
-      "publishedAt": "2026-12-23T10:40:13.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753836.shtml",
+      "publishedAt": "2026-12-23T15:32:58.000Z",
       "tags": [
         "国内",
         "社会",
@@ -213,14 +213,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-23/10753629.shtml",
-      "title": "《尺牍情深——习近平书信里的故事》第三集：《勇攀高峰》",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-23/10753834.shtml",
+      "title": "山海为证 遗珍归来——“万里同归——新时代文物追索返还成果展”印象",
       "category": "综合",
-      "summary": "“50年前，",
+      "summary": "【带你一起看大展】",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753629.shtml",
-      "publishedAt": "2026-12-23T10:38:33.000Z",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753834.shtml",
+      "publishedAt": "2026-12-23T15:25:01.000Z",
       "tags": [
         "国内",
         "社会",
@@ -231,14 +231,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-23/10753648.shtml",
-      "title": "中国银行西藏区分行原副行长谢尔京被“双开”",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-23/10753833.shtml",
+      "title": "活力、转型、共赢！“数”看前11个月电子商务稳定创新发展",
       "category": "综合",
-      "summary": "中新网12月23日电 据中央纪委国家监委驻中国银行纪检监察组、西藏自治区纪委监委消息：日前，经中央纪委国家监委批准，中央纪委国家监委驻中国银行纪检监察组、西藏自治区监察委员会对中国银行西藏区分行原党委委员、副行长谢尔京严重违纪违法问题进行了立案审查调查。",
+      "summary": "央视网消息：记者从商务部了解到，1—11月，我国电子商务稳定创新发展，线上线下消费融合互促，推动各产业数智化转型升级，助力经济动能向新、结构向优。其中，旅游网上零售额增长24%。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753648.shtml",
-      "publishedAt": "2026-12-23T10:30:31.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753833.shtml",
+      "publishedAt": "2026-12-23T15:20:57.000Z",
       "tags": [
         "国内",
         "社会",
@@ -249,14 +249,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-23/10753631.shtml",
-      "title": "重庆市委原副书记、市政府原市长胡衡华被“双开”",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-23/10753830.shtml",
+      "title": "唱了18年才找到曲作者 律师解读李健翻唱《再别康桥》是否合法",
       "category": "综合",
-      "summary": "中新网12月23日电 据中央纪委国家监委网站消息，经中共中央批准，中央纪委国家监委对第二十届中央委员，重庆市委原副书记、市政府原市长胡衡华严重违纪违法问题进行了立案审查调查。",
+      "summary": "中新网北京12月23日电(王诗尧)近日，歌手李健在宁波演唱会上翻唱歌曲《再别康桥》，并公开表示，自己早在2008年便曾翻唱这首作品，但多年来一直未能联系上曲作者黄山，希望通过此次演出让对方看到，并主动提出支付相应版权费用。这番关于音乐版权的公开表态引发社会关注。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753631.shtml",
-      "publishedAt": "2026-12-23T10:25:40.000Z",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753830.shtml",
+      "publishedAt": "2026-12-23T15:18:57.000Z",
       "tags": [
         "国内",
         "社会",
@@ -267,14 +267,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-23/10753647.shtml",
-      "title": "国务院食安办部署做好元旦、春节期间食品安全工作",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-23/10753832.shtml",
+      "title": "山西运城新绛县一厂区发生爆炸 救援力量赴现场处置",
       "category": "综合",
-      "summary": "中新网12月23日电 据“市说新语”微信公众号消息，近日，国务院食安办印发通知，要求各地食安办切实提高政治站位，进一步加强统筹协调，会同相关部门针对性部署元旦、春节期间食品安全工作，强化全链条监管合力，确保人民群众度过平安祥和的节日。通知要求：",
+      "summary": "记者从山西省运城市相关部门获悉，12月23日22时许，运城市新绛县一厂区发生爆炸，现场伴随较大火势与浓烟，周围多个建筑窗户被震碎，当地消防应急部门调集周边救援力量赶赴现场增援。 #8203;#8203;#8203;",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753647.shtml",
-      "publishedAt": "2026-12-23T10:18:52.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753832.shtml",
+      "publishedAt": "2026-12-23T15:17:09.000Z",
       "tags": [
         "国内",
         "社会",
@@ -285,14 +285,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-23/10753646.shtml",
-      "title": "重庆市委原副书记、市政府原市长胡衡华被“双开”",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-23/10753831.shtml",
+      "title": "赏花、选橘、喝茶 双节临近花市“热”气腾腾",
       "category": "综合",
-      "summary": "经中共中央批准，中央纪委国家监委对第二十届中央委员，重庆市委原副书记、市政府原市长胡衡华严重违纪违法问题进行了立案审查调查。",
+      "summary": "元旦假期临近，节日消费品持续走俏。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753646.shtml",
-      "publishedAt": "2026-12-23T10:02:43.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753831.shtml",
+      "publishedAt": "2026-12-23T15:14:37.000Z",
       "tags": [
         "国内",
         "社会",
@@ -303,14 +303,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/txy/2026/12-23/10753645.shtml",
-      "title": "法治护航团结路 同心共筑共同体 ——康平县举办民族团结进步促进法普法讲堂",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-23/10753829.shtml",
+      "title": "二点六亿里，藏着超大规模市场潜力（经济时评）",
       "category": "综合",
-      "summary": "12月17日，康平县委统战部联合县司法局举办康平县铸牢中华民族共同体意识主题宣讲暨民族团结进步促进法普法讲堂党外代表人士专场。县知联会、新联会、光彩会、侨联、年轻一代民营企业家商会会员代表参加。",
+      "summary": "消费不只是“一买一卖”，提振消费不能简单看供给和需求两侧，要有全链条思维",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753645.shtml",
-      "publishedAt": "2026-12-23T09:54:47.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753829.shtml",
+      "publishedAt": "2026-12-23T15:04:26.000Z",
       "tags": [
         "国内",
         "社会",
@@ -321,14 +321,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/txy/2026/12-23/10753644.shtml",
-      "title": "靖安县委统战部：探索“统战+民宿”融合发展新模式 激活乡村振兴新动能",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-23/10753828.shtml",
+      "title": "热雪新疆e起来·冰雪丝路向未来｜从万年岩画到宝石入画 探访团踏雪探寻“中国雪都”的文脉底蕴",
       "category": "综合",
-      "summary": "日前，走进江西省宜春市靖安县中源乡，山间民宿错落分布，滑雪场里游客往来……靖安县委统战部建立部领导联系指导机制，统筹商会、协会、乡贤等资源向中源乡集聚，立足九岭山生态资源禀赋和民宿产业基础，发挥统一战线联系广泛、资源丰富优势，将统战工作深度融入民宿产业规划、建设、经营、服务和治理全过程，探索“统战+民宿”融合发展新模式，推动民宿产业由分散经营向抱团发展、提质",
+      "summary": "石榴云/新疆日报记者 甘兴华",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753644.shtml",
-      "publishedAt": "2026-12-23T09:50:44.000Z",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753828.shtml",
+      "publishedAt": "2026-12-23T15:00:52.000Z",
       "tags": [
         "国内",
         "社会",
@@ -339,14 +339,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/txy/2026/12-23/10753643.shtml",
-      "title": "同心烹出“靖安官庄味” ——靖安县委统战部以食为媒探索“统战+中餐文化”融合新路",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ll/2026/12-23/10753827.shtml",
+      "title": "认知工作室 | 筑墙设垒阻挡不了中国创新的脚步",
       "category": "综合",
-      "summary": "日前，走进江西省宜春市靖安县官庄镇，山间乡宿炊烟袅袅，灶台上白茶肉丸汤香气四溢……中餐之美，既在盛宴雅席，更藏于乡野灶台。2026年12月，中国申报的“中餐——中国人关于食物烹饪及享用的知识和实践”列入联合国教科文组织人类非物质文化遗产代表作名录。在官庄镇，一席依山取物、顺时而烹的“山水风味”，正是中餐非遗的鲜活注脚。而这一席山味的背后，有一支“同心”力量在",
+      "summary": "美东时间12月21日，美国国会审议通过《2026年出口管制现代化法案》，旨在限制中国和其他“受关切国家”获取技术。12月22日，商务部新闻发言人就此答记者问指出，美方滥施单边霸权，严重阻碍科技普惠发展与良性竞争。全球产业与科技合作是大势所趋、不可阻挡。美方对人工智能等科技产业合作疯狂设限立卡，妄图靠打压遏制构筑恶性竞争，阻遏全球人工智能向善普惠发展，谋求短暂",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753643.shtml",
-      "publishedAt": "2026-12-23T09:48:32.000Z",
+      "url": "https://www.chinanews.com.cn/ll/2026/12-23/10753827.shtml",
+      "publishedAt": "2026-12-23T14:57:56.000Z",
       "tags": [
         "国内",
         "社会",
@@ -357,14 +357,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/txy/2026/12-23/10753642.shtml",
-      "title": "云南：“新阶层·建设力” 何以在边疆基层回响（六）",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-23/10753826.shtml",
+      "title": "“义乌”不扫，何以扫天下？",
       "category": "综合",
-      "summary": "刊首语：独炬燃光，可照山河一隅；众炬成芒，能耀云岭边疆。全省广大新的社会阶层人士立足专业优势、扎根新业态新赛道，持续为云岭大地高质量发展注入澎湃“建设力”。“云岭新阶”微信公众号推出专栏【云南：“新阶层·建设力”何以在边疆基层回响】。专栏走进基层一线，依托新的社会阶层人士统战工作实践创新基地建设成果，聚焦个体出彩与集群共生，以真实案例、鲜活故事，立体展现新的",
+      "summary": "最近，有一个市场热闹得停不下来。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753642.shtml",
-      "publishedAt": "2026-12-23T09:45:38.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753826.shtml",
+      "publishedAt": "2026-12-23T14:50:07.000Z",
       "tags": [
         "国内",
         "社会",
@@ -375,14 +375,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-23/10753641.shtml",
-      "title": "标普上调上海电气发行人评级至A- 展望为稳定",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-23/10753825.shtml",
+      "title": "记者世界·2026丨危险的油门",
       "category": "综合",
-      "summary": "近日，国际权威信用评级机构标普全球宣布，将上海电气控股集团有限公司及其核心子公司上海电气集团股份有限公司的发行人评级由BBB+上调至A-，同步上调基础信用评估，评级展望为稳定。这是继2026年6月穆迪将上海电气发行人评级由Baa1上调至A3之后，又一国际权威评级机构对上海电气发展成效的肯定。",
+      "summary": "编者按：",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753641.shtml",
-      "publishedAt": "2026-12-23T09:42:32.000Z",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753825.shtml",
+      "publishedAt": "2026-12-23T14:40:40.000Z",
       "tags": [
         "国内",
         "社会",
@@ -393,14 +393,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-23/10753633.shtml",
-      "title": "《两京十五日》在台带动“历史热”升温 国台办：体现传统文化吸引力",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/12-23/10753787.shtml",
+      "title": "2025年香港本地创新活动总开支达540.57亿港元 同比上升5%",
       "category": "综合",
-      "summary": "中新社北京12月23日电 (王朝东 徐雪莹)对于大陆电视剧《两京十五日》在台湾再掀追剧热、带动“历史热”升温，国务院台办发言人张晗23日在北京表示，这说明两岸同胞对中华历史文化有着天然的亲近感和认同感，也体现了优秀传统文化强大的生命力和吸引力。",
+      "summary": "中新社香港12月23日电 香港特区政府统计处23日发布《2025年香港创新活动统计》。报告显示，2025年香港的本地创新活动总开支达540.57亿港元，相对本地生产总值的比率为1.62%，较2024年的517.14亿港元增长约5%。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753633.shtml",
-      "publishedAt": "2026-12-23T09:41:22.000Z",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753787.shtml",
+      "publishedAt": "2026-12-23T14:23:01.000Z",
       "tags": [
         "国内",
         "社会",
@@ -411,14 +411,158 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-23/10753635.shtml",
-      "title": "巴基斯坦空袭阿富汗境内“恐怖分子” 阿方称有平民伤亡",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/txy/2026/12-23/10753794.shtml",
+      "title": "黑龙江省光彩事业促进会第五次会员代表大会在哈尔滨召开",
       "category": "综合",
-      "summary": "中新社北京12月23日电 综合消息：巴基斯坦军方当地时间23日对阿富汗境内的“巴基斯坦塔利班”目标发动空袭，巴方称打死19名“恐怖分子”。阿富汗方面表示，此次空袭造成30多名平民伤亡。",
+      "summary": "中新网哈尔滨12月23日电 (韩雪)黑龙江省光彩事业促进会第五次会员代表大会于23日在哈尔滨召开。中央统战部光彩事业指导中心副主任、中国光彩事业基金会秘书长冯克非，黑龙江省委统战部副部长、省工商联党组书记夏天出席会议。黑龙江省工商联党组成员、副主席何天新代表第四届理事会作工作报告，黑龙江省工商联党组成员、副主席乔惠东主持本次大会。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753635.shtml",
-      "publishedAt": "2026-12-23T09:33:27.000Z",
+      "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753794.shtml",
+      "publishedAt": "2026-12-23T14:21:47.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/hr/2026/12-23/10753795.shtml",
+      "title": "侨心聚力兴酒旅 宁夏举杯邀世界",
+      "category": "综合",
+      "summary": "中新网银川12月23日电 题：侨心聚力兴酒旅 宁夏举杯邀世界",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/hr/2026/12-23/10753795.shtml",
+      "publishedAt": "2026-12-23T14:21:35.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-23/10753793.shtml",
+      "title": "中国发起并举办首次余震预测技术国际大赛",
+      "category": "综合",
+      "summary": "中新网北京12月23日电 (记者 孙自法)余震预测是地震科学领域长期以来亟待攻克的科学难题，也是各国震后应急决策高度关注的现实问题。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753793.shtml",
+      "publishedAt": "2026-12-23T14:20:15.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/edu/2026/12-23/10753799.shtml",
+      "title": "中国高等教育学会设计教育专业委员会2026学术年会举办",
+      "category": "综合",
+      "summary": "中新网桂林12月23日电 中国高等教育学会设计教育专业委员会2026学术年会暨委员会会议日前在广西师范大学召开。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-23/10753799.shtml",
+      "publishedAt": "2026-12-23T14:19:57.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-23/10753773.shtml",
+      "title": "包银高铁全线贯通一周年：“草原钢城”与“塞上明珠”牵手成环",
+      "category": "综合",
+      "summary": "中新网银川12月23日电 题：包银高铁全线贯通一周年：“草原钢城”与“塞上明珠”牵手成环",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753773.shtml",
+      "publishedAt": "2026-12-23T14:19:35.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-23/10753798.shtml",
+      "title": "甘肃自然保护地管理全链条闭环",
+      "category": "综合",
+      "summary": "中新网兰州12月23日电 (刘薛梅 缪宇翔)新修订的《甘肃省自然保护区条例》《甘肃祁连山国家级自然保护区管理条例》将于2027年1月1日起正式施行，构建起规划编制、设立审批、分区管控、执法监督全链条闭环管理体系，为自然保护地体系建设筑牢法治根基。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753798.shtml",
+      "publishedAt": "2026-12-23T14:18:55.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-23/10753782.shtml",
+      "title": "沪皖智力联动助力科创和产业创新深度融合",
+      "category": "综合",
+      "summary": "中新网合肥12月23日电 (刘鸿鹤)来自上海市及安徽省内的党外专家一行30余人，22日走进合肥科创企业生产车间和研发一线，开展“美好安徽智汇行”调研活动。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753782.shtml",
+      "publishedAt": "2026-12-23T14:18:47.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-23/10753781.shtml",
+      "title": "云南古宁高速公路先行建设段举行通车仪式 丽江城区外环快速闭环",
+      "category": "综合",
+      "summary": "中新网丽江12月23日电 (朱金磊)由云南省建设投资控股集团有限公司投资建设的云南丽江古城至宁蒗高速公路(下称“古宁高速”)先行建设段23日举行通车仪式。该路段将于24日24时起正式通车，标志着丽江城区外环快速通道顺利闭环成型。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753781.shtml",
+      "publishedAt": "2026-12-23T14:18:45.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/txy/2026/12-23/10753800.shtml",
+      "title": "黑龙江省光彩事业图片展开展 定格光彩事业实践成果",
+      "category": "综合",
+      "summary": "中新网哈尔滨12月23日电 (韩雪)23日，“光彩映龙江”黑龙江省光彩事业图片展展出，以影像梳理黑龙江光彩事业发展历程，集中呈现黑龙江省光彩事业促进会第四届理事会实践成果。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753800.shtml",
+      "publishedAt": "2026-12-23T14:18:43.000Z",
       "tags": [
         "国内",
         "社会",
@@ -447,132 +591,6 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-23/10753634.shtml",
-      "title": "截至今年9月中国网民规模达11.34亿人",
-      "category": "综合",
-      "summary": "中新社北京12月23日电 (记者 刘亮)中国互联网络信息中心23日在北京发布的第58次《中国互联网络发展状况统计报告》显示，截至2026年9月，中国网民规模达11.34亿人，互联网普及率达80.7%；生成式人工智能用户规模达7.11亿人，普及率达50.6%。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753634.shtml",
-      "publishedAt": "2026-12-23T09:30:45.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-23/10753632.shtml",
-      "title": "台艺人主持“双城论坛”遭攻击 国台办回应",
-      "category": "综合",
-      "summary": "中新社北京12月23日电 (记者 徐雪莹 朱贺)对于台湾艺人主持“2026上海台北城市论坛”却遭网络攻击，国务院台办发言人张晗23日指出，从台湾舆论可以看出，绿营网军侧翼动辄以“出征”“猎巫”方式伤害台湾民众，肆意进行人身攻击和霸凌恫吓，民众早已深恶痛绝。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753632.shtml",
-      "publishedAt": "2026-12-23T09:29:49.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-23/10753630.shtml",
-      "title": "广东省广州市人大常委会原副主任彭高峰接受审查调查",
-      "category": "综合",
-      "summary": "中新网12月23日电 据广东省纪委监委消息：广东省广州市人大常委会原副主任彭高峰涉嫌严重违纪违法，主动向组织交代问题，目前正接受广东省纪委监委纪律审查和监察调查。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753630.shtml",
-      "publishedAt": "2026-12-23T09:08:34.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-23/10753628.shtml",
-      "title": "泽连斯基：俄军对乌克兰发动大规模袭击",
-      "category": "综合",
-      "summary": "乌克兰总统泽连斯基12月23日表示，俄罗斯对乌克兰的大规模袭击仍在持续。从22日晚开始，俄军分多个波次发动袭击，基辅市及基辅州、第聂伯罗彼得罗夫斯克州、波尔塔瓦州、切尔卡瑟州等地遭到攻击，已有人员死亡。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753628.shtml",
-      "publishedAt": "2026-12-23T09:02:35.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/hr/2026/12-23/10753625.shtml",
-      "title": "6国华裔青少年“侨”见海南 开启“中国寻根之旅”",
-      "category": "综合",
-      "summary": "中新网海口12月23日电 (记者 符宇群)由中国侨联主办、海南省侨联承办的2026“亲情中华·中国寻根之旅”冬令营海南营，23日在琼台师范学院开营。来自美国、马来西亚、泰国、澳大利亚、新西兰、新加坡6国的82名华裔青少年和领队老师相聚海口，开启为期10天的文化寻根与海南自贸港研学之旅。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/hr/2026/12-23/10753625.shtml",
-      "publishedAt": "2026-12-23T09:02:29.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-23/10753624.shtml",
-      "title": "海南披露商事仲裁与调解阶段性数据",
-      "category": "综合",
-      "summary": "中新网海口12月23日电 (记者 王晓斌)记者从海南省新闻办23日召开的新闻发布会上获悉，2026年以来，海南国际仲裁院受理仲裁案件1842件；截至2026年10月，自2025年6月全省13家商事调解组织成立以来，共受理案件49029件，标的额118亿元。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753624.shtml",
-      "publishedAt": "2026-12-23T09:02:07.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/txy/2026/12-23/10753626.shtml",
-      "title": "大幕落下，种子发芽：昆仑山下的美育留下了什么",
-      "category": "综合",
-      "summary": "中新网新疆墨玉12月23日电 (夏琼 应妮)初冬的墨玉县第一小学，教室里传出稚嫩清亮的合唱声，带队的是今年8月“音韵乐声·墨玉县合唱艺术师资赋能计划”的参训学员、音乐教师徐学炳。播下的种子，已悄然生长。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753626.shtml",
-      "publishedAt": "2026-12-23T09:01:47.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmwyyelg0rgzo/trad#0",
       "title": "克林特·伊斯特伍德：從「無名客」到美國影壇巨擘",
       "category": "国际",
@@ -586,24 +604,6 @@
         "商业",
         "科技",
         "社会"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/edu/2026/12-23/10753622.shtml",
-      "title": "“就在苏州·校企合作”产才对接系列活动在苏州启动",
-      "category": "综合",
-      "summary": "中新网苏州12月23日电(记者 常慕城)“就在苏州·校企合作”产才对接系列活动23日在苏州启动。活动邀请全国34所重点高校毕业生就业工作部门和产业对口院系负责人、苏州相关部门负责人和光子产业重点企业代表参会。现场集中发布光子产业紧缺人才需求、招聘岗位及校企合作引才需求，并成立太湖光子产业招聘服务联盟。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-23/10753622.shtml",
-      "publishedAt": "2026-12-23T09:00:49.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
       ],
       "hot": false
     },
