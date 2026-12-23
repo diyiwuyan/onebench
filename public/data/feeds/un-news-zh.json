@@ -5,6 +5,41 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143403",
+      "title": "凯瑟琳·波拉德：在联合国幕后工作的职业生涯",
+      "meta": "联合国新闻 · 2026/12/22",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143403",
+      "publishedAt": "2026-12-22T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143402",
+      "title": "联合国警告乌克兰平民和儿童面临日益严重的袭击威胁",
+      "meta": "联合国新闻 · 2026/12/22",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143402",
+      "publishedAt": "2026-12-22T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143401",
+      "title": "联合国呼吁筹集46亿美元 向巴勒斯坦被占领土300万人提供援助",
+      "meta": "联合国新闻 · 2026/12/22",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143401",
+      "publishedAt": "2026-12-22T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143400",
+      "title": "强厄尔尼诺现象预计明年1月达到峰值 影响将持续至2027年",
+      "meta": "联合国新闻 · 2026/12/22",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143400",
+      "publishedAt": "2026-12-22T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143399",
+      "title": "联大就秘书长任命程序后续步骤举行非正式会议 呼吁确保领导层平稳过渡",
+      "meta": "联合国新闻 · 2026/12/22",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143399",
+      "publishedAt": "2026-12-22T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143390",
       "title": "【前方视野】守护蓝色星球：2026年联合国“地球卫士”的故事",
       "meta": "联合国新闻 · 2026/12/21",
@@ -178,43 +213,8 @@
       "meta": "联合国新闻 · 2026/12/16",
       "url": "https://news.un.org/feed/view/zh/story/2026/12/1143370",
       "publishedAt": "2026-12-16T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143369",
-      "title": "【专题报道】“安全不能等待”：聚焦人工智能安全 三大科技巨头在联合国发声",
-      "meta": "联合国新闻 · 2026/12/15",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143369",
-      "publishedAt": "2026-12-15T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143368",
-      "title": "联合国：古巴面临数十年来“最艰难的一年”",
-      "meta": "联合国新闻 · 2026/12/15",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143368",
-      "publishedAt": "2026-12-15T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143367",
-      "title": "联合国呼吁加强青年参与和平进程 赋予青年实质性决策权",
-      "meta": "联合国新闻 · 2026/12/15",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143367",
-      "publishedAt": "2026-12-15T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143366",
-      "title": "联大主席呼吁加强人工智能全球治理 确保发展成果惠及所有国家",
-      "meta": "联合国新闻 · 2026/12/15",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143366",
-      "publishedAt": "2026-12-15T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143363",
-      "title": "联合国：利比亚政治僵局持续近五年，亟需推进选举和机构统一",
-      "meta": "联合国新闻 · 2026/12/15",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143363",
-      "publishedAt": "2026-12-15T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-22T21:28:07.287Z",
+  "updatedAt": "2026-12-23T02:20:31.044Z",
   "provider": "OneBench 公共资讯快照"
 }
