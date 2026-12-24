@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T17:15:49.706Z",
-  "expiresAt": "2026-12-24T23:15:49.706Z",
+  "generatedAt": "2026-12-24T22:54:57.075Z",
+  "expiresAt": "2026-12-25T04:54:57.075Z",
   "provider": "OneBench 公共资讯快照",
   "sources": [
     {
@@ -31,6 +31,150 @@
     }
   ],
   "items": [
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/iframe/2026/12-25/10754479.shtml",
+      "title": "12月25日新闻早报",
+      "category": "综合",
+      "summary": "",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/iframe/2026/12-25/10754479.shtml",
+      "publishedAt": "2026-12-24T22:41:53.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/edu/2026/12-25/10754478.shtml",
+      "title": "2026，教育直面重构",
+      "category": "综合",
+      "summary": "编者按",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754478.shtml",
+      "publishedAt": "2026-12-24T22:30:52.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-25/10754477.shtml",
+      "title": "先合规再上路，骑手用车如何兼顾速度与安全？",
+      "category": "综合",
+      "summary": "悬挂专用号牌、正规电摩替代改装车，多地探索外卖用车新规",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754477.shtml",
+      "publishedAt": "2026-12-24T22:25:40.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-25/10754476.shtml",
+      "title": "特朗普称将在几周内决定是否对古巴采取军事行动",
+      "category": "综合",
+      "summary": "当地时间12月24日，美国总统特朗普表示，美国将评估是否对古巴采取军事行动，并将在几周内“作出决定”。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754476.shtml",
+      "publishedAt": "2026-12-24T22:20:58.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-25/10754475.shtml",
+      "title": "秘鲁南部泥石流灾害已致64人死亡 逾万人与外界失联",
+      "category": "综合",
+      "summary": "当地时间12月24日，秘鲁当地政府通报，该国南部普诺省21日晚发生的严重泥石流灾害造成的死亡人数已升至64人，另有61人受伤，约60人失踪。随着搜救工作持续进行，遇难人数仍可能进一步变化。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754475.shtml",
+      "publishedAt": "2026-12-24T22:19:08.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-25/10754474.shtml",
+      "title": "情绪消费如何撬动大市场？记者多地探访",
+      "category": "综合",
+      "summary": "记者在北京、四川、陕西等地探访",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754474.shtml",
+      "publishedAt": "2026-12-24T22:16:03.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-25/10754473.shtml",
+      "title": "美国30年期贷款利率升至7.21%",
+      "category": "综合",
+      "summary": "中新社华盛顿12月24日电 (记者 沙晗汀)美国住房金融机构房地美(Freddie Mac)当地时间24日公布数据显示，美国30年期固定抵押贷款平均利率升至7.21%，该数据已经连续14周维持在7%以上。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754473.shtml",
+      "publishedAt": "2026-12-24T21:56:26.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-25/10754472.shtml",
+      "title": "柬埔寨拓展国际航线推动旅游业复苏",
+      "category": "综合",
+      "summary": "中新社金边12月24日电 (张安琪 杨强)当地时间12月24日，韩国泰瑞航空正式开通首尔仁川至柬埔寨暹粒直飞航线。同日，柬埔寨国家航空开通首条赴俄罗斯定期航线，由金边经中国三亚飞往符拉迪沃斯托克，每周执飞两班。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754472.shtml",
+      "publishedAt": "2026-12-24T21:53:12.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
     {
       "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-25/10754471.shtml",
       "title": "中国成功发射遥感五十一号01-03星",
@@ -418,150 +562,6 @@
       "sourceId": "chinanews-scroll",
       "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754416.shtml",
       "publishedAt": "2026-12-24T14:20:42.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-24/10754393.shtml",
-      "title": "中欧班列牵手保税仓储 沈阳国际陆港保税物流中心（B 型）通过验收",
-      "category": "综合",
-      "summary": "中新网沈阳12月24日电 (记者 赵桂华)智能卡口、隔离围网、监管仓库、查验场地和海关监控指挥中心一应俱全，联合验收组现场逐项核验。12月24日，受海关总署、财政部、国家税务总局、国家外汇管理局授权，联合验收组对沈阳国际陆港保税物流中心(B型)进行全面评审，中心顺利通过验收。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754393.shtml",
-      "publishedAt": "2026-12-24T14:20:00.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-24/10754413.shtml",
-      "title": "“广货”优化升级 瞄准美好生活对接市场需求",
-      "category": "综合",
-      "summary": "中新社广州12月24日电 (记者 程景伟)广东省副省长王胜24日在省政府举行的新闻发布会上称，凡是能够实现和满足人民对美好生活向往的产品和服务永远有市场，“广货”将立足这一目标生产创造出更多产品。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754413.shtml",
-      "publishedAt": "2026-12-24T14:19:58.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-24/10754421.shtml",
-      "title": "四川教育发展“十五五”规划：从“有学上”迈向“上好学”",
-      "category": "综合",
-      "summary": "中新网成都12月24日电 (王利文)顺应群众从“有学上”向“上好学”的期盼，四川未来五年要让好学校越来越多、好教育更多更公平地服务群众。四川省人民政府新闻办公室24日在成都举行“万千气象看四川·起步奋进‘十五五’”系列主题新闻发布会，解读《四川省教育发展“十五五”规划》(下称《规划》)。四川省委教育工委副书记、省教育厅一级巡视员张澜涛从三个方面概括《规划》：",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754421.shtml",
-      "publishedAt": "2026-12-24T14:19:13.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/aseaninfo/2026/12-24/10754420.shtml",
-      "title": "广西财政统筹逾26亿元支持人工智能及新一代信息技术产业发展",
-      "category": "综合",
-      "summary": "中新网南宁12月24日电(韦佳秀)广西壮族自治区财政厅近日发布消息称，今年以来，该厅累计统筹中央和自治区资金超过26亿元(人民币，下同)，支持人工智能及新一代信息技术产业发展，为打造面向东盟的人工智能国际合作高地提供财政支撑。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-24/10754420.shtml",
-      "publishedAt": "2026-12-24T14:19:07.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-24/10754424.shtml",
-      "title": "“中国梦·劳动美”全国职工宣讲团走进自然资源部",
-      "category": "综合",
-      "summary": "中新网北京12月24日电 (记者 余湛奕)为大力弘扬劳模精神、劳动精神、工匠精神，“中国梦·劳动美”全国职工宣讲团24日走进自然资源部，来自能源、地质、林业等战线的7名劳模工匠和一线职工分享奋斗心声。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754424.shtml",
-      "publishedAt": "2026-12-24T14:17:47.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-24/10754443.shtml",
-      "title": "绿色转型“新信号”：中国电碳融合指数项目启动",
-      "category": "综合",
-      "summary": "中新网广州12月24日电 (记者 王坚)“中国电碳融合指数”项目介23日在广州南沙正式启动。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754443.shtml",
-      "publishedAt": "2026-12-24T14:17:43.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-24/10754417.shtml",
-      "title": "重庆巴南21个重点项目集中开竣工 总投资超47亿元",
-      "category": "综合",
-      "summary": "中新网重庆12月24日电 (钟旖 解杨明 谢曦)24日，重庆市巴南区2026年第四季度重点项目集中开工暨完工投产活动举行。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754417.shtml",
-      "publishedAt": "2026-12-24T14:17:29.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-24/10754392.shtml",
-      "title": "宁夏举办先进典型集中学习宣传活动 凡人微光闪耀塞上大地",
-      "category": "综合",
-      "summary": "中新网银川12月24日电 (杨迪 李琪梁)12月24日，“榜样领航奋进宁夏”先进典型集中学习宣传活动在银川市工人文化宫举办。300余名各界代表齐聚现场，活动通过主题短片、情景演绎等方式，讲述宁夏先进典型的真实经历。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754392.shtml",
-      "publishedAt": "2026-12-24T14:17:29.000Z",
       "tags": [
         "国内",
         "社会",
