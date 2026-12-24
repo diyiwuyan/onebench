@@ -5,6 +5,13 @@
   "title": "世界卫生组织",
   "items": [
     {
+      "id": "who-zh-urn:uuid:7be19d97-d4b1-417e-a76d-858290238fa3",
+      "title": "世卫组织总干事结束对刚果民主共和国的访问，紧急呼吁实现和平以遏制埃博拉疫情",
+      "meta": "世界卫生组织 · 2026/12/20",
+      "url": "https://www.who.int/zh/news-room/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
+      "publishedAt": "2026-12-20T14:20:36.000Z"
+    },
+    {
       "id": "who-zh-urn:uuid:2c3694f9-0fa8-4517-84df-c306c143be94",
       "title": "世卫组织总干事重返刚果民主共和国，强调和平对于支持抗击埃博拉疫情至关重要",
       "meta": "世界卫生组织 · 2026/12/17",
@@ -136,15 +143,8 @@
       "meta": "世界卫生组织 · 2026/11/13",
       "url": "https://www.who.int/zh/news-room/13-11-2026-conflict-and-disease-outbreaks-deepen-dr-congo-s-hunger-crisis-as-record-numbers-are-projected-to-face-acute-food-insecurity",
       "publishedAt": "2026-11-13T09:10:19.000Z"
-    },
-    {
-      "id": "who-zh-urn:uuid:699694c3-dd68-48d0-908f-d9ffd7f7b763",
-      "title": "在重重挑战之下，各国仍加大国内投资，以维护结核病防治进展",
-      "meta": "世界卫生组织 · 2026/11/12",
-      "url": "https://www.who.int/zh/news-room/12-11-2026-amid-challenges-countries-increase-domestic-investment-to-protect-progress-against-tuberculosis",
-      "publishedAt": "2026-11-12T16:16:10.000Z"
     }
   ],
-  "updatedAt": "2026-12-24T00:21:39.695Z",
+  "updatedAt": "2026-12-24T08:51:42.929Z",
   "provider": "OneBench 公共资讯快照"
 }

@@ -5,6 +5,41 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143408",
+      "title": "世卫组织盘点2026年全球卫生领域12项积极进展",
+      "meta": "联合国新闻 · 2026/12/23",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143408",
+      "publishedAt": "2026-12-23T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143407",
+      "title": "联合国调查团：伊朗镇压抗议活动持续升级",
+      "meta": "联合国新闻 · 2026/12/23",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143407",
+      "publishedAt": "2026-12-23T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143406",
+      "title": "肯尼亚连续42天无新增埃博拉病例 达到疫情结束标准",
+      "meta": "联合国新闻 · 2026/12/23",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143406",
+      "publishedAt": "2026-12-23T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143405",
+      "title": "联合国大会任命凯瑟琳·波拉德为代理秘书长",
+      "meta": "联合国新闻 · 2026/12/23",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143405",
+      "publishedAt": "2026-12-23T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143404",
+      "title": "古特雷斯呼吁冲突各方选择和平，确保人道主义援助通道畅通",
+      "meta": "联合国新闻 · 2026/12/23",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143404",
+      "publishedAt": "2026-12-23T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143403",
       "title": "凯瑟琳·波拉德：在联合国幕后工作的职业生涯",
       "meta": "联合国新闻 · 2026/12/22",
@@ -178,43 +213,8 @@
       "meta": "联合国新闻 · 2026/12/17",
       "url": "https://news.un.org/feed/view/zh/story/2026/12/1143375",
       "publishedAt": "2026-12-17T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143374",
-      "title": "蒂尔克敦促加纳总统不要签署反同性恋等性少数群体法案",
-      "meta": "联合国新闻 · 2026/12/16",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143374",
-      "publishedAt": "2026-12-16T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143373",
-      "title": "以色列军方袭击戈兰高地联合国阵地，两名尼泊尔维和人员遇难",
-      "meta": "联合国新闻 · 2026/12/16",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143373",
-      "publishedAt": "2026-12-16T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143372",
-      "title": "人权高专：必须加强人工智能监管 确保人权和人类控制",
-      "meta": "联合国新闻 · 2026/12/16",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143372",
-      "publishedAt": "2026-12-16T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143371",
-      "title": "联合国：持久和平需要政治领导、全社会参与和国际合作",
-      "meta": "联合国新闻 · 2026/12/16",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143371",
-      "publishedAt": "2026-12-16T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143370",
-      "title": "卸任记者会古特雷斯强调：战争不能成为常态，《联合国宪章》永不过期",
-      "meta": "联合国新闻 · 2026/12/16",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143370",
-      "publishedAt": "2026-12-16T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-24T00:21:39.695Z",
+  "updatedAt": "2026-12-24T08:51:42.929Z",
   "provider": "OneBench 公共资讯快照"
 }
