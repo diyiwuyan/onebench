@@ -5,6 +5,13 @@
   "title": "BBC 中文",
   "items": [
     {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c5vgg77rj4lxo/trad#0",
+      "title": "英王聖誕文告談 AI：科技絕不能掩蓋人性光輝",
+      "meta": "BBC 中文 · 2026/12/25",
+      "url": "https://www.bbc.com/zhongwen/articles/c5vgg77rj4lxo/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T17:09:33.000Z"
+    },
+    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cw1mml1m0yedo/trad#1",
       "title": "「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕",
       "meta": "BBC 中文 · 2026/12/25",
@@ -33,7 +40,7 @@
       "publishedAt": "2026-12-25T08:59:09.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cx7vv32vpv0yo/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cx7vv32vpv0yo/trad#1",
       "title": "既非白金漢宮也非溫莎堡 英王聖誕文告為何移師海格羅夫莊園？",
       "meta": "BBC 中文 · 2026/12/25",
       "url": "https://www.bbc.com/zhongwen/articles/cx7vv32vpv0yo/trad?at_medium=RSS&at_campaign=rss",
@@ -117,7 +124,7 @@
       "publishedAt": "2026-12-24T00:19:24.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cq5yy36x4gr0o/trad#1",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cq5yy36x4gr0o/trad#5",
       "title": "中國官員「臥底」當外賣騎手：親身體驗能否揭開平台勞工困境？",
       "meta": "BBC 中文 · 2026/12/24",
       "url": "https://www.bbc.com/zhongwen/articles/cq5yy36x4gr0o/trad?at_medium=RSS&at_campaign=rss",
@@ -206,15 +213,8 @@
       "meta": "BBC 中文 · 2026/12/8",
       "url": "https://www.bbc.com/zhongwen/articles/c98r747662jgo/trad?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-08T06:22:00.000Z"
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad#5",
-      "title": "調查：越來越多非洲年輕人欲赴中國留學就業",
-      "meta": "BBC 中文 · 2026/12/5",
-      "url": "https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T00:14:03.000Z"
     }
   ],
-  "updatedAt": "2026-12-25T13:47:04.036Z",
+  "updatedAt": "2026-12-25T19:50:09.453Z",
   "provider": "OneBench 公共资讯快照"
 }

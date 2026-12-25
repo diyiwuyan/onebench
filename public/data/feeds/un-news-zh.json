@@ -5,6 +5,13 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143416",
+      "title": "【世界进行时】2026年12月25日",
+      "meta": "联合国新闻 · 2026/12/25",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143416",
+      "publishedAt": "2026-12-25T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143414",
       "title": "【子午播报】2026年12月25日",
       "meta": "联合国新闻 · 2026/12/25",
@@ -206,15 +213,8 @@
       "meta": "联合国新闻 · 2026/12/18",
       "url": "https://news.un.org/feed/view/zh/story/2026/12/1143384",
       "publishedAt": "2026-12-18T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143383",
-      "title": "古特雷斯提交“联合国80周年”倡议最终报告 呼吁继续推进联合国改革",
-      "meta": "联合国新闻 · 2026/12/18",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143383",
-      "publishedAt": "2026-12-18T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-25T13:47:04.036Z",
+  "updatedAt": "2026-12-25T19:50:09.453Z",
   "provider": "OneBench 公共资讯快照"
 }
