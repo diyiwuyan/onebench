@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T19:50:09.453Z",
-  "expiresAt": "2026-12-26T01:50:09.453Z",
+  "generatedAt": "2026-12-25T23:59:17.702Z",
+  "expiresAt": "2026-12-26T05:59:17.702Z",
   "provider": "OneBench 公共资讯快照",
   "sources": [
     {
@@ -31,6 +31,186 @@
     }
   ],
   "items": [
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755118.shtml",
+      "title": "山西新绛化工厂爆炸后续处置推进 人员安置、房屋排查同步开展",
+      "category": "综合",
+      "summary": "12月23日22时10分左右，山西省新绛经济技术开发区德鑫化工有限公司发生爆炸，造成5名工人失联、1名工人轻伤。受爆炸波及，周边村镇出现了不同程度的玻璃震碎、天花板、墙体开裂等现象，部分村庄的供暖供电暂时还没有恢复。附近村民的转移安置情况如何？",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755118.shtml",
+      "publishedAt": "2026-12-25T23:29:17.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/iframe/2026/12-26/10755117.shtml",
+      "title": "12月26日新闻早报",
+      "category": "综合",
+      "summary": "",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/iframe/2026/12-26/10755117.shtml",
+      "publishedAt": "2026-12-25T22:47:23.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-26/10755116.shtml",
+      "title": "中国人民银行：推动货币政策操作框架改革完善",
+      "category": "综合",
+      "summary": "中国人民银行12月25日发布消息称，要继续实施适度宽松的货币政策，加强宏观政策统筹协调，提高政策效能。推动货币政策操作框架改革完善。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755116.shtml",
+      "publishedAt": "2026-12-25T22:38:16.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-26/10755115.shtml",
+      "title": "各地陆续推出跨年迎新消费季活动 年终购物车有啥新变化",
+      "category": "综合",
+      "summary": "各地陆续推出跨年迎新消费季活动——",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755115.shtml",
+      "publishedAt": "2026-12-25T22:26:29.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755114.shtml",
+      "title": "“AI数学家”袭来，人类数学家何为",
+      "category": "综合",
+      "summary": "辅助推进黎曼猜想证明、批量发布论文手稿……AI给数学带来的连续冲击引发关注",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755114.shtml",
+      "publishedAt": "2026-12-25T22:22:41.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755113.shtml",
+      "title": "一票难求！APEC盛会主会场开放预约",
+      "category": "综合",
+      "summary": "深圳国际交流中心是亚太经合组织第三十三次领导人非正式会议的主会场，近期正式开启个人预约参观，迅速成为市民打卡新地标。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755113.shtml",
+      "publishedAt": "2026-12-25T22:17:55.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-26/10755112.shtml",
+      "title": "金价今年跌超16% 明年或将怎么走？",
+      "category": "综合",
+      "summary": "今年以来国际金价累计下跌超过16%。如果这一跌势延续，金价今年可能创下2013年以来最大年度跌幅。今年地缘冲突持续发酵，全球通胀维持高位。黄金通常被视作避险、抗通胀资产，按常理金价应当获得支撑，但金价却反而大幅走弱，背后原因是什么？",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755112.shtml",
+      "publishedAt": "2026-12-25T22:07:40.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-26/10755111.shtml",
+      "title": "普京签署总统令征召28.6万人入伍",
+      "category": "综合",
+      "summary": "中新社莫斯科12月25日电 俄罗斯总统普京25日签署总统令，规定2027年将征召28.6万名俄罗斯公民入伍服义务兵役。俄法律信息网站当天已公布相应文件。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755111.shtml",
+      "publishedAt": "2026-12-25T22:05:00.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-26/10755110.shtml",
+      "title": "中国男子冰球职业联赛（沈阳站）收官 北京京狮队高居榜首",
+      "category": "综合",
+      "summary": "中新社沈阳12月26日电 (记者 李晛)2026—2027赛季中国男子冰球职业联赛(沈阳站)25日晚收官。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755110.shtml",
+      "publishedAt": "2026-12-25T22:03:38.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/iframe/2026/12-26/10755109.shtml",
+      "title": "直播：连接燕郊、平谷 记者体验北京地铁22号线",
+      "category": "综合",
+      "summary": "",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/iframe/2026/12-26/10755109.shtml",
+      "publishedAt": "2026-12-25T21:31:28.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
     {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c5vgg77rj4lxo/trad#0",
       "title": "英王聖誕文告談 AI：科技絕不能掩蓋人性光輝",
@@ -399,186 +579,6 @@
       "sourceId": "chinanews-scroll",
       "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-25/10755014.shtml",
       "publishedAt": "2026-12-25T14:28:45.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-25/10754999.shtml",
-      "title": "西藏军区总医院：聚焦使命任务 真情服务官兵",
-      "category": "综合",
-      "summary": "中新网拉萨12月25日(西培多杰 周驿盟 张君)近日，西藏军区总医院抽组骨科、普通外科、心血管科、中医科、心理科、眼科、医学影像科等科室15名专家，其中包含多名解放军总医院代职专家，组成多学科医疗队，奔赴那曲市高原基层点位，开展为期5天巡回诊疗，把优质医疗服务送到一线战位。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754999.shtml",
-      "publishedAt": "2026-12-25T14:27:15.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-25/10754991.shtml",
-      "title": "官方：今冬明春广州“菜篮子”量足价稳",
-      "category": "综合",
-      "summary": "中新网广州12月25日电 (记者 程景伟)来自广州市农业农村局25日的消息，广州今冬明春的“菜篮子”量足、样多、价稳，市民可以放心消费、安心过节。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754991.shtml",
-      "publishedAt": "2026-12-25T14:26:57.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-25/10755084.shtml",
-      "title": "铜韵伴渔歌 云南江川第十九届开渔系列活动启幕",
-      "category": "综合",
-      "summary": "中新网云南玉溪12月25日电 (记者 韩帅南)25日，云南省玉溪市江川区望海码头人声喧腾，一声鸣枪，40艘渔船划破星云湖碧波，第十九届开渔系列活动暨高原湖泊水产品交易会正式启幕。生态捕捞、鲜鱼交易、铜器展览、文艺展演等活动接连登场，湖鲜与铜韵交融。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755084.shtml",
-      "publishedAt": "2026-12-25T14:25:41.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-25/10754989.shtml",
-      "title": "“童伴妈妈”惠及95万余名乡村儿童 专家建言推动多方共创共建",
-      "category": "综合",
-      "summary": "中新网北京12月25日电 (记者 张素)记者从中国乡村发展基金会获悉，截至目前，“童伴妈妈”项目已覆盖四川、贵州、云南等14省(市)156县(市、区)1987村，惠及95万余名乡村儿童。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754989.shtml",
-      "publishedAt": "2026-12-25T14:25:37.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-25/10754990.shtml",
-      "title": "探访“天山”发动机研制团队：多专业多学科多地域人才集结攻坚",
-      "category": "综合",
-      "summary": "中新网北京12月25日电 (记者 孙自法)在12月上中旬举办的第十六届中国国际航空航天博览会(中国航展)上，中国自主研制的新一代大推力军用涡扇发动机“天山”首次公开亮相，备受瞩目。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754990.shtml",
-      "publishedAt": "2026-12-25T14:24:47.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-25/10754988.shtml",
-      "title": "中国国际友好城市联合会第六届理事会第二次会议在长沙召开",
-      "category": "综合",
-      "summary": "中新网长沙12月25日电(付敬懿)中国国际友好城市联合会第六届理事会第二次会议25日在湖南长沙召开，会议总结了中国国际友好城市联合会2026年工作，对2027年重点工作作出安排部署。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754988.shtml",
-      "publishedAt": "2026-12-25T14:23:53.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/edu/2026/12-25/10754987.shtml",
-      "title": "天津外国语大学成立国际数智会展产业学院 探索“语言+产业+技术”育人模式",
-      "category": "综合",
-      "summary": "中新网天津12月25日电 (记者 江莹)24日，天津外国语大学国际数智会展产业学院成立大会暨“语见会展·数智未来”产教融合论坛在该校举办。据悉，该学院由天津外国语大学联合政府相关部门、会展场馆、行业协会、龙头企业及国际合作伙伴共同建设，旨在搭建深化产教融合、数智赋能、多元协同育人新平台。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754987.shtml",
-      "publishedAt": "2026-12-25T14:22:09.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/txy/2026/12-25/10754986.shtml",
-      "title": "统战文化，何以沉浸？——第三届福建统战文化周开幕侧记",
-      "category": "综合",
-      "summary": "中新网漳州12月25日电 (记者 刘军)第三届福建统战文化周暨漳州统战文化展示月23日在漳州古城开幕。漳州，台胞主要祖籍地之一、知名侨乡，统战文化资源丰富而独特。如何让这些资源从展馆走向街头巷尾，让统战故事融入烟火日常？漳州的破题之道是“沉浸式体验”。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/txy/2026/12-25/10754986.shtml",
-      "publishedAt": "2026-12-25T14:21:31.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-25/10754983.shtml",
-      "title": "受寒潮大风影响 上海洋山港海域7条客运航线暂停运营",
-      "category": "综合",
-      "summary": "中新网上海12月25日电 (杨硕)12月25日至26日，上海洋山港海域受寒潮大风影响，最大风力可达9至10级。截至发稿，辖区7条客运航线暂停运营，200余艘涉水工程船舶前往安全水域避风。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754983.shtml",
-      "publishedAt": "2026-12-25T14:20:31.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-25/10754981.shtml",
-      "title": "冷空气袭粤 广东迎大范围5℃以下低温天气",
-      "category": "综合",
-      "summary": "中新网广州12月25日电 (记者 王坚)冷空气正在影响华南沿海，广东大部25日气温出现明显下降，当日早晨全省最低气温仅4.9℃。广东省气象部门表示，预计在冷空气影响下，25日至27日，全省日平均气温将下降6℃至8℃，中北部将出现霜(冰)冻，粤北气温将降到0℃以下。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754981.shtml",
-      "publishedAt": "2026-12-25T14:19:59.000Z",
       "tags": [
         "国内",
         "社会",
