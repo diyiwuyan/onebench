@@ -5,6 +5,20 @@
   "title": "BBC 中文",
   "items": [
     {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmdxxzr6z56yo/trad#0",
+      "title": "特朗普擬簽署晶片出口管制法案，中國警告將引發全球經濟混亂",
+      "meta": "BBC 中文 · 2026/12/26",
+      "url": "https://www.bbc.com/zhongwen/articles/cmdxxzr6z56yo/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T05:51:10.000Z"
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/trad#0",
+      "title": "從叫聲獨特的企鵝，到「像泰勒絲」的昆蟲：認識2026年前不為人知的物種",
+      "meta": "BBC 中文 · 2026/12/26",
+      "url": "https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T05:21:50.000Z"
+    },
+    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c5vgg77rj4lxo/trad#0",
       "title": "英王聖誕文告談 AI：科技絕不能掩蓋人性光輝",
       "meta": "BBC 中文 · 2026/12/25",
@@ -54,7 +68,7 @@
       "publishedAt": "2026-12-25T07:43:37.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad#1",
       "title": "中國追查富豪離岸信託：錢轉到海外，還安全嗎？",
       "meta": "BBC 中文 · 2026/12/25",
       "url": "https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad?at_medium=RSS&at_campaign=rss",
@@ -68,7 +82,7 @@
       "publishedAt": "2026-12-25T04:22:15.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad#1",
       "title": "上海取締無牌網約車：整治行動下誰得益？誰承擔變革成本？",
       "meta": "BBC 中文 · 2026/12/25",
       "url": "https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad?at_medium=RSS&at_campaign=rss",
@@ -87,20 +101,6 @@
       "meta": "BBC 中文 · 2026/12/25",
       "url": "https://www.bbc.com/zhongwen/articles/c62ee7ppk04ko/trad?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-25T00:22:44.000Z"
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cm5yy5p1ry5eo/trad#1",
-      "title": "中國「想你」路牌遭官媒批評 網紅打卡能否真正帶動旅遊？",
-      "meta": "BBC 中文 · 2026/12/24",
-      "url": "https://www.bbc.com/zhongwen/articles/cm5yy5p1ry5eo/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T11:11:04.000Z"
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmwyyx38r314o/trad#1",
-      "title": "新加坡快速公路爆追截 警察擊斃巴士司機",
-      "meta": "BBC 中文 · 2026/12/24",
-      "url": "https://www.bbc.com/zhongwen/articles/cmwyyx38r314o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T06:00:28.000Z"
     },
     {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cq999rnd4j7eo/trad#3",
@@ -215,6 +215,6 @@
       "publishedAt": "2026-12-08T06:22:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-25T23:59:17.702Z",
+  "updatedAt": "2026-12-26T05:53:17.129Z",
   "provider": "OneBench 公共资讯快照"
 }

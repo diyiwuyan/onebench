@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T23:59:17.702Z",
-  "expiresAt": "2026-12-26T05:59:17.702Z",
+  "generatedAt": "2026-12-26T05:53:17.129Z",
+  "expiresAt": "2026-12-26T11:53:17.129Z",
   "provider": "OneBench 公共资讯快照",
   "sources": [
     {
@@ -32,14 +32,31 @@
   ],
   "items": [
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755118.shtml",
-      "title": "山西新绛化工厂爆炸后续处置推进 人员安置、房屋排查同步开展",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmdxxzr6z56yo/trad#0",
+      "title": "特朗普擬簽署晶片出口管制法案，中國警告將引發全球經濟混亂",
+      "category": "国际",
+      "summary": "特朗普承認，有關法案「很可能引發大規模貿易戰，甚至帶來更嚴重的後果」。",
+      "source": "BBC 中文",
+      "sourceId": "bbc-zh",
+      "url": "https://www.bbc.com/zhongwen/articles/cmdxxzr6z56yo/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T05:51:10.000Z",
+      "tags": [
+        "国际",
+        "商业",
+        "科技",
+        "社会"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755203.shtml",
+      "title": "多地出台办法 违规徒步者遇险须承担社会救援费用",
       "category": "综合",
-      "summary": "12月23日22时10分左右，山西省新绛经济技术开发区德鑫化工有限公司发生爆炸，造成5名工人失联、1名工人轻伤。受爆炸波及，周边村镇出现了不同程度的玻璃震碎、天花板、墙体开裂等现象，部分村庄的供暖供电暂时还没有恢复。附近村民的转移安置情况如何？",
+      "summary": "随着户外徒步的流行，擅自进入未开发、未开放区域的现象时有发生。前不久，就有两名徒步爱好者因擅自进入四川贡嘎山的未开发区域被追缴救援费并处以罚金。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755118.shtml",
-      "publishedAt": "2026-12-25T23:29:17.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755203.shtml",
+      "publishedAt": "2026-12-26T05:47:07.000Z",
       "tags": [
         "国内",
         "社会",
@@ -50,14 +67,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/iframe/2026/12-26/10755117.shtml",
-      "title": "12月26日新闻早报",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755200.shtml",
+      "title": "全国化工领域首个育人共同体在京成立",
       "category": "综合",
-      "summary": "",
+      "summary": "中新网北京12月26日电 (记者 曾玥)“化工报国”育人共同体成立大会近日在北京化工大学举行。这是全国化工领域首个育人共同体，由北京化工大学联合全国150余家高等院校、行业企业、科研院所、行业组织、政府部门、中小学和化工园区共同发起。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/iframe/2026/12-26/10755117.shtml",
-      "publishedAt": "2026-12-25T22:47:23.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755200.shtml",
+      "publishedAt": "2026-12-26T05:43:43.000Z",
       "tags": [
         "国内",
         "社会",
@@ -68,14 +85,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-26/10755116.shtml",
-      "title": "中国人民银行：推动货币政策操作框架改革完善",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-26/10755201.shtml",
+      "title": "中西器乐“对话”荒野影像：《听见万物》走进星海音乐厅",
       "category": "综合",
-      "summary": "中国人民银行12月25日发布消息称，要继续实施适度宽松的货币政策，加强宏观政策统筹协调，提高政策效能。推动货币政策操作框架改革完善。",
+      "summary": "中新网广州12月26日电 (记者 程景伟)《听见万物》广州场活动25日至27日在星海音乐厅举行，以“自然影像展×跨界室内乐×沙龙”的复合形态，打造一场听得见、看得见的艺术之约。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755116.shtml",
-      "publishedAt": "2026-12-25T22:38:16.000Z",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-26/10755201.shtml",
+      "publishedAt": "2026-12-26T05:43:09.000Z",
       "tags": [
         "国内",
         "社会",
@@ -86,14 +103,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-26/10755115.shtml",
-      "title": "各地陆续推出跨年迎新消费季活动 年终购物车有啥新变化",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-26/10755202.shtml",
+      "title": "2026年我国人形机器人出货量占全球九成以上",
       "category": "综合",
-      "summary": "各地陆续推出跨年迎新消费季活动——",
+      "summary": "记者从中国电子信息产业发展研究院了解到，2026年我国人形机器人产量再创新高，出货量占到全球九成以上。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755115.shtml",
-      "publishedAt": "2026-12-25T22:26:29.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755202.shtml",
+      "publishedAt": "2026-12-26T05:42:07.000Z",
       "tags": [
         "国内",
         "社会",
@@ -104,14 +121,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755114.shtml",
-      "title": "“AI数学家”袭来，人类数学家何为",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-26/10755190.shtml",
+      "title": "理响中国·党校微讲堂（第四季） | 第十一讲：脱贫之后怎样确保不发生规模性返贫？",
       "category": "综合",
-      "summary": "辅助推进黎曼猜想证明、批量发布论文手稿……AI给数学带来的连续冲击引发关注",
+      "summary": "第十一讲",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755114.shtml",
-      "publishedAt": "2026-12-25T22:22:41.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755190.shtml",
+      "publishedAt": "2026-12-26T05:29:52.000Z",
       "tags": [
         "国内",
         "社会",
@@ -122,14 +139,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755113.shtml",
-      "title": "一票难求！APEC盛会主会场开放预约",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755191.shtml",
+      "title": "青春华章•青春问答 | 韩璧丞：从微弱脑信号到“读懂”人心",
       "category": "综合",
-      "summary": "深圳国际交流中心是亚太经合组织第三十三次领导人非正式会议的主会场，近期正式开启个人预约参观，迅速成为市民打卡新地标。",
+      "summary": "大脑信号微弱到几乎听不见，脑机接口却要从中辨认出“你想做什么”。从无人问津到能回应真实痛苦，这项技术已经帮残障人士重新写字、弹琴、拥抱家人。未来，脑机设备会像手机一样成为生活必需品吗？本期节目，跟随脑机接口研究者韩璧丞，聊聊前沿科技走进普通人生活的无限可能，看中国科技创新如何让美好生活触手可及。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755113.shtml",
-      "publishedAt": "2026-12-25T22:17:55.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755191.shtml",
+      "publishedAt": "2026-12-26T05:29:06.000Z",
       "tags": [
         "国内",
         "社会",
@@ -140,14 +157,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-26/10755112.shtml",
-      "title": "金价今年跌超16% 明年或将怎么走？",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755193.shtml",
+      "title": "重庆举行2026中外友好交流活动 各国青年山城迎新",
       "category": "综合",
-      "summary": "今年以来国际金价累计下跌超过16%。如果这一跌势延续，金价今年可能创下2013年以来最大年度跌幅。今年地缘冲突持续发酵，全球通胀维持高位。黄金通常被视作避险、抗通胀资产，按常理金价应当获得支撑，但金价却反而大幅走弱，背后原因是什么？",
+      "summary": "中新网重庆12月26日电 (梁钦卿)2026中外友好交流活动25日晚在重庆举行。活动以“中外同欢迎新岁·美美与共话友谊”为主题，重庆欧美同学会会员、在渝工作的外籍人士、外国留学生和本地青年等100余人欢聚一堂，交流文化、分享生活，共同迎接新年的到来。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755112.shtml",
-      "publishedAt": "2026-12-25T22:07:40.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755193.shtml",
+      "publishedAt": "2026-12-26T05:25:52.000Z",
       "tags": [
         "国内",
         "社会",
@@ -158,14 +175,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-26/10755111.shtml",
-      "title": "普京签署总统令征召28.6万人入伍",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755194.shtml",
+      "title": "世遗泉州·海丝同韵——中国当代艺术家世遗泉州写生作品展启幕",
       "category": "综合",
-      "summary": "中新社莫斯科12月25日电 俄罗斯总统普京25日签署总统令，规定2027年将征召28.6万名俄罗斯公民入伍服义务兵役。俄法律信息网站当天已公布相应文件。",
+      "summary": "中新网泉州12月26日电 由泉州市文化广电和旅游局主办、泉州海外交通史博物馆承办的“世遗泉州·海丝同韵——中国当代艺术家世遗泉州写生作品展”日前在泉州海外交通史博物馆开幕。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755111.shtml",
-      "publishedAt": "2026-12-25T22:05:00.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755194.shtml",
+      "publishedAt": "2026-12-26T05:25:22.000Z",
       "tags": [
         "国内",
         "社会",
@@ -176,14 +193,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-26/10755110.shtml",
-      "title": "中国男子冰球职业联赛（沈阳站）收官 北京京狮队高居榜首",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755198.shtml",
+      "title": "（走进中国乡村）零下44℃ “神州北极”把“最北”做成热产业",
       "category": "综合",
-      "summary": "中新社沈阳12月26日电 (记者 李晛)2026—2027赛季中国男子冰球职业联赛(沈阳站)25日晚收官。",
+      "summary": "中新社大兴安岭12月26日电 题：零下44℃ “神州北极”把“最北”做成热产业",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755110.shtml",
-      "publishedAt": "2026-12-25T22:03:38.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755198.shtml",
+      "publishedAt": "2026-12-26T05:25:16.000Z",
       "tags": [
         "国内",
         "社会",
@@ -194,20 +211,415 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/iframe/2026/12-26/10755109.shtml",
-      "title": "直播：连接燕郊、平谷 记者体验北京地铁22号线",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-26/10755195.shtml",
+      "title": "北京今年第二次配置油车指标 近六成被“无车家庭”摇中",
       "category": "综合",
-      "summary": "",
+      "summary": "中新社北京12月26日电 (记者 吕少威)北京今年第二期普通小客车(油车)指标申请配置工作26日进行。从摇号现场结果看，本期9600个家庭和个人普通小客车指标中，近六成被“无车家庭”摇中，家庭中签概率高于个人。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/iframe/2026/12-26/10755109.shtml",
-      "publishedAt": "2026-12-25T21:31:28.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755195.shtml",
+      "publishedAt": "2026-12-26T05:25:04.000Z",
       "tags": [
         "国内",
         "社会",
         "财经",
         "教育",
         "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755197.shtml",
+      "title": "（走进中国乡村）山东巨野工笔牡丹“画”向世界",
+      "category": "综合",
+      "summary": "中新社山东巨野12月26日电 题：山东巨野工笔牡丹“画”向世界",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755197.shtml",
+      "publishedAt": "2026-12-26T05:24:08.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-26/10755196.shtml",
+      "title": "胡塞武装旗下媒体称也门两港口遭沙特空袭",
+      "category": "综合",
+      "summary": "中新社北京12月26日电 据胡塞武装控制的马西拉电视台报道，当地时间26日凌晨，也门西部荷台达省拉斯伊萨港和萨利夫港遭沙特阿拉伯空袭。此前一天，一艘试图在拉斯伊萨港卸载燃料的船只遇袭致2人死亡。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755196.shtml",
+      "publishedAt": "2026-12-26T05:22:44.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/trad#0",
+      "title": "從叫聲獨特的企鵝，到「像泰勒絲」的昆蟲：認識2026年前不為人知的物種",
+      "category": "国际",
+      "summary": "每年，全球各地的科學家都會發現新的物種。這些動物都是新演化出來的生命形式嗎？科學家又是透過什麼程序，來確認這些動物界新成員的身分呢？",
+      "source": "BBC 中文",
+      "sourceId": "bbc-zh",
+      "url": "https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T05:21:50.000Z",
+      "tags": [
+        "国际",
+        "商业",
+        "科技",
+        "社会"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/life/2026/12-26/10755199.shtml",
+      "title": "“提笔不忘字”挑战走红 熟悉的字为何一提笔，大脑就像断了网？",
+      "category": "综合",
+      "summary": "你有没有这样的感觉，有些字看着眼熟，真要提笔，却未必能写对。比如手边有笔的朋友，可以试着写一写璀璨、干瘪、嶙峋，你能准确写出来吗？有没有哪个字，明明认识，一提笔却卡住了？",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/life/2026/12-26/10755199.shtml",
+      "publishedAt": "2026-12-26T05:20:07.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-26/10755167.shtml",
+      "title": "泰国沙功那空府举行圣诞星灯巡游吸引各国游客",
+      "category": "综合",
+      "summary": "中新网曼谷12月26日电 (赵婧楠 李映民)18日至25日，泰国东北部沙功那空府举行一年一度的圣诞星灯巡游系列庆祝活动。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755167.shtml",
+      "publishedAt": "2026-12-26T05:15:43.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/aseaninfo/2026/12-26/10755189.shtml",
+      "title": "广西东盟天然药物研究院揭牌成立",
+      "category": "综合",
+      "summary": "中新网南宁12月26日电(记者 杨陈)广西壮族自治区科学技术厅26日介绍，广西东盟天然药物研究院(以下简称“研究院”)揭牌仪式日前在南宁举行。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-26/10755189.shtml",
+      "publishedAt": "2026-12-26T05:06:07.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755188.shtml",
+      "title": "广州白云边检何懿华：方寸之间守国门 把证件鉴别“找茬”做成学问",
+      "category": "综合",
+      "summary": "中新网广州12月26日电 (方伟彬林圣敏)近日，2026年广东省五一劳动奖章评选结果揭晓，广州白云出入境边防检查站执勤三队警务技术三级主任何懿华光荣获评。22年来，她扎根证件研究室，潜心钻研证件鉴别，成为全国移民管理系统证件研究专家，也是同事口中的“最后把关人”。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755188.shtml",
+      "publishedAt": "2026-12-26T05:06:03.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-26/10755185.shtml",
+      "title": "数智化改造持续推进 AI如何赋能物业行业转型升级",
+      "category": "综合",
+      "summary": "中新网北京12月26日电 随着国家深入实施“人工智能+”行动，推动人工智能与生活服务等领域深度融合，商业设施数智化改造持续推进。与此同时，传统物业巡检在点位覆盖、异常发现时效等方面仍面临挑战。如何借助人工智能技术提升巡检效率、强化风险预警、优化管理资源配置，正成为物业行业探索转型升级的重要方向。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755185.shtml",
+      "publishedAt": "2026-12-26T05:04:40.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-26/10755192.shtml",
+      "title": "央广财评丨百万亿央企“含科量” 从“量大”向“质优”华丽转身",
+      "category": "综合",
+      "summary": "随着中央企业负责人会议落下帷幕，一组标志性数据引发广泛关注：中央企业资产总额首次突破百万亿元大关。这份不断增厚的家底，既是国资央企改革发展成果的直观体现，更是我国国有经济实力持续壮大的重要里程碑。更值得关注的是，百万亿量级跨越的背后，比规模增长更重要的，是发展质量的稳步提升。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755192.shtml",
+      "publishedAt": "2026-12-26T05:01:30.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755187.shtml",
+      "title": "托木尔峰下的“护绿人”",
+      "category": "综合",
+      "summary": "石榴云/新疆日报记者 曹华",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755187.shtml",
+      "publishedAt": "2026-12-26T04:50:20.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755186.shtml",
+      "title": "热雪新疆e起来·冰雪丝路向未来丨从功勋矿坑到粉雪赛道——探访团探寻可可托海的传承与新生",
+      "category": "综合",
+      "summary": "石榴云/新疆日报记者 甘兴华",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755186.shtml",
+      "publishedAt": "2026-12-26T04:48:15.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755184.shtml",
+      "title": "安徽铜陵一企业发生火灾致4人死亡",
+      "category": "综合",
+      "summary": "12月25日下午，安徽省铜陵市旋力特殊钢有限公司发生火灾，致4人死亡。目前，现场明火已扑灭，原因调查及善后处置正在进行。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755184.shtml",
+      "publishedAt": "2026-12-26T04:45:05.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-26/10755183.shtml",
+      "title": "日本防卫预算连续第15年创新高 暴露“再军事化”野心",
+      "category": "综合",
+      "summary": "12月25日，日本政府在内阁会议上通过2027财年预算案，其中防卫费达到13.3891万亿日元，约合人民币5530亿元，连续第15年创新高，是去年同期公布的2026财年防卫预算的约1.5倍。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755183.shtml",
+      "publishedAt": "2026-12-26T04:44:09.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-26/10755181.shtml",
+      "title": "第七届“武藏野和平与战争展”举行 日本民间呼吁正视历史",
+      "category": "综合",
+      "summary": "第七届“武藏野和平与战争展”12月25日在日本东京都武藏野市举行。展览通过展示日本侵华战争期间日军使用化学武器的历史，以及日本战败后遗弃在中国的化学武器造成的持续危害，呼吁日本社会正视历史，反思战争遗留问题。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755181.shtml",
+      "publishedAt": "2026-12-26T04:41:31.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-26/10755178.shtml",
+      "title": "专访丨军备扩张只会让日本更不安全——访日本上智大学教授中野晃一",
+      "category": "综合",
+      "summary": "新华社东京12月25日电 专访｜军备扩张只会让日本更不安全——访日本上智大学教授中野晃一",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755178.shtml",
+      "publishedAt": "2026-12-26T04:37:59.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-26/10755176.shtml",
+      "title": "新华述评｜为世界经济谋增长，中国方案如何作答",
+      "category": "综合",
+      "summary": "单边主义和保护主义持续蔓延，地缘冲突外溢效应不断显现，主权债务高企和金融脆弱性相互交织……世界经济面临诸多挑战之际，国际社会迫切期待听到中国声音，看到中国方案。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755176.shtml",
+      "publishedAt": "2026-12-26T04:30:48.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-26/10755177.shtml",
+      "title": "国际锐评丨所谓“贸易失衡”怪不到中国头上",
+      "category": "综合",
+      "summary": "最近，一些外媒炒作所谓“全球贸易失衡中国责任论”，声称中国出口多挤压了其他国家贸易空间，导致全球贸易失衡。事实究竟是什么？不妨从多个维度来厘清。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755177.shtml",
+      "publishedAt": "2026-12-26T04:30:46.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-http://www.chinanews.com.cn/tp/hd2011/2026/12-26/1214900.shtml",
+      "title": "京冀首条跨省域城市轨道交通22号线开通试运营",
+      "category": "综合",
+      "summary": "12月26日，河北省三河市，在地铁燕郊站内，乘客扫码进站乘坐地铁22号线。当日，轨道交通22号线(红庙—平谷)及14号线红庙站开通试运营。作为京冀首条跨省域城市轨道交通线路，22号线开通后，河北燕郊至北京城市副中心约11分钟，至北京朝阳CBD核心区红庙站约37分钟，北三县、平谷区正式迈入首都“1小时交通圈”。中新社记者 韩冰 摄 12月26日，河北省三河市，",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-26/1214900.shtml",
+      "publishedAt": "2026-12-26T04:23:50.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-26/10755173.shtml",
+      "title": "习言道｜习近平：共产党就是为老百姓服务的",
+      "category": "综合",
+      "summary": "中新网12月26日电 题：(中国共产党的KPI)习近平：共产党就是为老百姓服务的",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755173.shtml",
+      "publishedAt": "2026-12-26T04:19:32.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-26/10755169.shtml",
+      "title": "新编京剧《江州行》在重庆首演 创新呈现“湖广填四川”移民史",
+      "category": "综合",
+      "summary": "中新网重庆12月26日电 (记者 钟旖)一纸填川诏，千里江州行。25日晚，重庆京剧院新编京剧《江州行》迎来首演。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-26/10755169.shtml",
+      "publishedAt": "2026-12-26T04:09:07.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755168.shtml",
+      "title": "甘肃会宁地震志愿者马永宏的三个不眠之夜",
+      "category": "综合",
+      "summary": "中新网西安12月26日电 题：甘肃会宁地震志愿者马永宏的三个不眠之夜",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755168.shtml",
+      "publishedAt": "2026-12-26T04:08:59.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "sspai-https://sspai.com/post/121563",
+      "title": "99 元，给新的一年留一点惊喜",
+      "category": "科技",
+      "summary": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。 查看全文",
+      "source": "少数派",
+      "sourceId": "sspai",
+      "url": "https://sspai.com/post/121563",
+      "publishedAt": "2026-12-26T04:01:08.000Z",
+      "tags": [
+        "科技",
+        "效率",
+        "工具",
+        "职场",
+        "创作"
       ],
       "hot": false
     },
@@ -225,366 +637,6 @@
         "商业",
         "科技",
         "社会"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-26/10755106.shtml",
-      "title": "CBA常规赛第18轮：辽宁队主场战胜天津队 哈德森球衣退役",
-      "category": "综合",
-      "summary": "中新社沈阳12月25日电 (记者 韩宏)2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第18轮，辽宁队25日晚主场迎战天津队，最终以109比103战胜天津队，迎来两连胜。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755106.shtml",
-      "publishedAt": "2026-12-25T16:22:34.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/fz/2026/12-25/10755105.shtml",
-      "title": "一图读懂·公益诉讼检察工作情况",
-      "category": "综合",
-      "summary": "文案：罗丽丽 袁瑜晨",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-25/10755105.shtml",
-      "publishedAt": "2026-12-25T15:45:58.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-25/10755104.shtml",
-      "title": "尺素金声｜超2.6亿款消费品，积蓄超大规模市场势能",
-      "category": "综合",
-      "summary": "市场监管总局日前发布数据，截至2026年12月15日，我国消费品品种总量超2.6亿。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755104.shtml",
-      "publishedAt": "2026-12-25T15:38:02.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/jk/2026/12-25/10755103.shtml",
-      "title": "目录“上新”，用药选择更多负担更轻",
-      "category": "综合",
-      "summary": "目录“上新”，用药选择更多负担更轻(权威发布)",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/jk/2026/12-25/10755103.shtml",
-      "publishedAt": "2026-12-25T15:32:09.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-25/10755102.shtml",
-      "title": "财经老王丨明年，国家的钱要怎么花？",
-      "category": "综合",
-      "summary": "全国财政工作会议今天闭幕，2027年，我国将实施更加积极有效的财政政策。老王在会上注意到，明年国家的钱怎么花，一头连着大家挣钱的机会，一头连着家庭的生活开支。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755102.shtml",
-      "publishedAt": "2026-12-25T15:28:31.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-25/10755101.shtml",
-      "title": "灯会将启、鲜花上市、牡蛎采收 元旦消费市场暖意浓",
-      "category": "综合",
-      "summary": "元旦临近，各地节庆消费、鲜花市场和海鲜供应持续升温。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755101.shtml",
-      "publishedAt": "2026-12-25T15:18:56.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-25/10755100.shtml",
-      "title": "“此行让我看到了一座伟大城市独特的一面！” 北京凭什么吸引着世界各地的年轻人",
-      "category": "综合",
-      "summary": "“原来北京不只有故宫和长城，还有如此强烈的未来感。此行让我看到了一座伟大城市独特的一面！”结束北京之行后，英国网红博主迈克尔#12539;霍拉斯克发出了这样的感慨。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755100.shtml",
-      "publishedAt": "2026-12-25T15:03:53.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-25/10755099.shtml",
-      "title": "台青知世派｜台商二代：大陆是台胞安心发展的沃土",
-      "category": "综合",
-      "summary": "编者按：深化两岸融合发展、促进两岸青年交流互鉴，是落实新时代对台工作大政方针、夯实两岸同胞血脉亲情与民意根基的重要举措。近年来，在国台办系列惠台政策加持与大陆各省市全方位落地推进下，两岸经济文化交流持续走深走实，为广大台湾青年跨越海峡、登陆发展、逐梦前行搭建了广阔舞台、提供了坚实保障。为生动展现两岸青年深度交融、携手奋进的时代风貌，环球网特推出“台青知世派·",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-25/10755099.shtml",
-      "publishedAt": "2026-12-25T14:58:17.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gsztc/2026/12-25/10755098.shtml",
-      "title": "衡水产品吸引中外人士关注",
-      "category": "综合",
-      "summary": "“四海相约·臻品共鉴——中外特色优品推介活动”11月27日在北京举办，乌拉圭、古巴、芬兰等国特色商品与我国国内优质好物同台展出。河北衡水携本土优质产业产品亮相，吸引中外人士关注。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10755098.shtml",
-      "publishedAt": "2026-12-25T14:57:45.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gsztc/2026/12-25/10755097.shtml",
-      "title": "在河北李家庄感受家国情怀的传承与回响",
-      "category": "综合",
-      "summary": "在河北李家庄感受家国情怀的传承与回响 “新中国统一战线从这里走来”各民主党派河北省委会将初心转化为行动 服务发展大局",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10755097.shtml",
-      "publishedAt": "2026-12-25T14:56:41.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gsztc/2026/12-25/10755096.shtml",
-      "title": "河北景县深耕“活”字文章",
-      "category": "综合",
-      "summary": "闲置小学变身绿色生态高新农业实训基地，积压已久的住房难题最终寻得答案。近年来，河北省衡水市景县聚焦民众急难愁盼，创新思路、精准发力，一手唤醒沉睡闲置资产，一手攻坚历史遗留纠纷，以务实举措写好民生“活”字文章。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10755096.shtml",
-      "publishedAt": "2026-12-25T14:56:19.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-25/10755095.shtml",
-      "title": "【国际3分钟】名为“安保”，实为扩军：日本新版“安保三文件”扯下了谁的遮羞布？",
-      "category": "综合",
-      "summary": "近期，日本政府召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”。新版“安保三文件”名为“安保”实为扩军，扯下日本自我标榜的“和平国家”、“被动防卫”、“安全红利”三层遮羞布，暴露出高市内阁突破“专守防卫”、加速再军事化、冲击地区稳定的危险行径。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755095.shtml",
-      "publishedAt": "2026-12-25T14:53:49.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-25/10755094.shtml",
-      "title": "从旅行计划到合作清单 外媒关键词里的2027：中国经济向新向优 世界共享发展机遇",
-      "category": "综合",
-      "summary": "国际在线专稿：2026年，中国经济稳健前行，动能向新、结构向优的态势更趋明显，实现“十五五”良好开局。岁末，翻阅海外媒体的报道不难发现，从新一年的旅行计划到跨国企业未来数年的发展布局，国际舆论场上关于民生、经济、文旅的篇章，章章都有中国的身影。透过“外媒关键词”展望2027，中国经济增长的新动能从何而来？又将为世界带来哪些崭新机遇？",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755094.shtml",
-      "publishedAt": "2026-12-25T14:48:52.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-25/10755088.shtml",
-      "title": "“经”彩新图景丨“持续筑牢”：一图读懂乡村振兴的坚实底气！",
-      "category": "综合",
-      "summary": "中央农村工作会议提出“持续筑牢农业农村发展基础，扎实推进乡村全面振兴”。基础牢不牢，既要看粮食能否稳产，也要看农民能否增收、乡村生活能否改善、基层治理能否有效。一图读懂，带你从中央农村工作会议看乡村全面振兴的持续推进！",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755088.shtml",
-      "publishedAt": "2026-12-25T14:40:20.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-25/10755086.shtml",
-      "title": "定调！2027，云南经济工作这么干！",
-      "category": "综合",
-      "summary": "中新网昆明12月25日电 (刘丽慧)“全力推进实干兴滇、富民强省，以实际行动迎接党的二十一大胜利召开。”",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755086.shtml",
-      "publishedAt": "2026-12-25T14:38:44.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ll/2026/12-25/10755087.shtml",
-      "title": "人民论坛实评 | 遇事不慌、谋事有方、干事有效",
-      "category": "综合",
-      "summary": "“堂堂高材生，怎么五谷都分不清？”“想打听点情况，你怎么都不了解？”一些年轻干部刚到村里，可能有过这样手足无措的窘迫。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ll/2026/12-25/10755087.shtml",
-      "publishedAt": "2026-12-25T14:37:30.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/txy/2026/12-25/10754984.shtml",
-      "title": "民革十四届五中全会在北京召开",
-      "category": "综合",
-      "summary": "中新网北京12月25日电 (金志成)中国国民党革命委员会第十四届中央委员会第五次全体会议于12月24日至25日在北京召开。会议的主要议题是：学习贯彻中共二十届五中全会和中央经济工作会议精神，听取和审议民革第十四届中央常务委员会工作报告、中央内部监督委员会工作报告等。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/txy/2026/12-25/10754984.shtml",
-      "publishedAt": "2026-12-25T14:31:15.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-25/10754996.shtml",
-      "title": "吉林集中发布33本冰雪新书 为长春大冬会添书香",
-      "category": "综合",
-      "summary": "中新网长春12月25日电 (记者 吕盛楠)世界哪个纬度盛产天然粉雪？世界大学生冬季运动会的冰上项目都有哪些？25日，在吉林外国语大学举行的“阅吉林 悦大冬”冰雪主题新书发布会上，现场大学生对相关冰雪知识应答自如。会上推出的33本冰雪主题图书，引发学生浓厚兴趣。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-25/10754996.shtml",
-      "publishedAt": "2026-12-25T14:28:53.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-25/10754992.shtml",
-      "title": "黑龙江发布新一轮妇女儿童发展规划 多项指标设置优于国家纲要目标",
-      "category": "综合",
-      "summary": "中新网哈尔滨12月25日电 (韩雪)25日，黑龙江省召开新闻发布会，介绍2026—2030年新一轮妇女、儿童发展规划相关情况。规划对接国家妇女儿童发展纲要，立足省情增设本土指标，聚焦托育、教育公平、女性权益、基层参与等民生重点。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754992.shtml",
-      "publishedAt": "2026-12-25T14:28:49.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/aseaninfo/2026/12-25/10755014.shtml",
-      "title": "广西自贸试验区以制度创新赋能中国—东盟自贸区3.0版建设",
-      "category": "综合",
-      "summary": "中新网南宁12月25日电 (林浩)广西壮族自治区商务厅25日介绍，今年以来，中国(广西)自由贸易试验区持续发挥沿边临港、面向东盟的区位优势，以首创性、集成式改革破解开放发展中的堵点，形成第八批自治区级制度创新成果，推动中国—东盟自贸区3.0版便利化措施落地实施。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-25/10755014.shtml",
-      "publishedAt": "2026-12-25T14:28:45.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
       ],
       "hot": false
     },
@@ -745,7 +797,7 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad#1",
       "title": "中國追查富豪離岸信託：錢轉到海外，還安全嗎？",
       "category": "国际",
       "summary": "中國加強追查富豪離岸信託稅款，背後動因及資產外流影響引關注。",
@@ -797,7 +849,7 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad#1",
       "title": "上海取締無牌網約車：整治行動下誰得益？誰承擔變革成本？",
       "category": "国际",
       "summary": "中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為，觸發社會兩極意見，當中有人關注被清退的網約車司機生計。",
@@ -974,23 +1026,6 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cm5yy5p1ry5eo/trad#1",
-      "title": "中國「想你」路牌遭官媒批評 網紅打卡能否真正帶動旅遊？",
-      "category": "国际",
-      "summary": "有旅遊學者及業界人士向BBC中文分析，這類文宣雖然受到質疑，但因容易吸引遊客打卡、製作成本低，仍有一定吸引力。不過，能否將短暫的網絡熱度轉化為長遠的旅遊收益，關鍵仍在於當地能否提供獨特的旅遊體驗。",
-      "source": "BBC 中文",
-      "sourceId": "bbc-zh",
-      "url": "https://www.bbc.com/zhongwen/articles/cm5yy5p1ry5eo/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T11:11:04.000Z",
-      "tags": [
-        "国际",
-        "商业",
-        "科技",
-        "社会"
-      ],
-      "hot": false
-    },
-    {
       "id": "sspai-https://sspai.com/post/121231",
       "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
       "category": "科技",
@@ -1023,23 +1058,6 @@
         "工具",
         "职场",
         "创作"
-      ],
-      "hot": false
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmwyyx38r314o/trad#1",
-      "title": "新加坡快速公路爆追截 警察擊斃巴士司機",
-      "category": "国际",
-      "summary": "新加坡警察表示，事件中有45輛車受損，21人受傷送院治療，沒有生命危險。",
-      "source": "BBC 中文",
-      "sourceId": "bbc-zh",
-      "url": "https://www.bbc.com/zhongwen/articles/cmwyyx38r314o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T06:00:28.000Z",
-      "tags": [
-        "国际",
-        "商业",
-        "科技",
-        "社会"
       ],
       "hot": false
     },
@@ -1246,24 +1264,6 @@
       "sourceId": "sspai",
       "url": "https://sspai.com/post/120381",
       "publishedAt": "2026-12-23T09:31:30.000Z",
-      "tags": [
-        "科技",
-        "效率",
-        "工具",
-        "职场",
-        "创作"
-      ],
-      "hot": false
-    },
-    {
-      "id": "sspai-https://sspai.com/post/119597",
-      "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
-      "category": "科技",
-      "summary": "从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。 查看全文",
-      "source": "少数派",
-      "sourceId": "sspai",
-      "url": "https://sspai.com/post/119597",
-      "publishedAt": "2026-12-23T06:49:49.000Z",
       "tags": [
         "科技",
         "效率",
