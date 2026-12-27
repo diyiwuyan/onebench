@@ -5,6 +5,13 @@
   "title": "BBC 中文",
   "items": [
     {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cv6224y7dg21o/trad#0",
+      "title": "日本溫泉：走進「地獄」，體驗延續數百年的養生傳統",
+      "meta": "BBC 中文 · 2026/12/27",
+      "url": "https://www.bbc.com/zhongwen/articles/cv6224y7dg21o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T06:15:03.000Z"
+    },
+    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cwj33034r0epo/trad#0",
       "title": "韓國料理風靡全球，為何本土餐廳卻難以為繼？",
       "meta": "BBC 中文 · 2026/12/27",
@@ -26,7 +33,7 @@
       "publishedAt": "2026-12-27T02:05:49.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmq55l04xzzxo/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmq55l04xzzxo/trad#1",
       "title": "《哈利波特》電視劇首播：比電影更忠於原著，卻少了魔力？",
       "meta": "BBC 中文 · 2026/12/26",
       "url": "https://www.bbc.com/zhongwen/articles/cmq55l04xzzxo/trad?at_medium=RSS&at_campaign=rss",
@@ -68,7 +75,7 @@
       "publishedAt": "2026-12-25T10:08:52.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c64ggpg427nro/trad#1",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c64ggpg427nro/trad#4",
       "title": "荷蘭法院宣布禁售Meta智慧眼鏡",
       "meta": "BBC 中文 · 2026/12/25",
       "url": "https://www.bbc.com/zhongwen/articles/c64ggpg427nro/trad?at_medium=RSS&at_campaign=rss",
@@ -173,13 +180,6 @@
       "publishedAt": "2026-12-18T07:24:24.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c5wy44x4lep0o/trad#4",
-      "title": "中國企業為何聘請非洲年輕人打電子遊戲「代跑刀」？",
-      "meta": "BBC 中文 · 2026/12/18",
-      "url": "https://www.bbc.com/zhongwen/articles/c5wy44x4lep0o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T01:21:24.000Z"
-    },
-    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cm0ev0gz9vvdo/trad#3",
       "title": "Nvidia醜聞會否讓競爭對手得利？",
       "meta": "BBC 中文 · 2026/12/16",
@@ -215,6 +215,6 @@
       "publishedAt": "2026-12-08T06:22:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-27T05:45:06.511Z",
+  "updatedAt": "2026-12-27T13:16:55.822Z",
   "provider": "OneBench 公共资讯快照"
 }
