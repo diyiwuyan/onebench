@@ -5,6 +5,13 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143421",
+      "title": "世卫组织警告东地中海区域卫生资金短缺威胁民众生命",
+      "meta": "联合国新闻 · 2026/12/28",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143421",
+      "publishedAt": "2026-12-28T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143420",
       "title": "古特雷斯对苏丹与埃塞俄比亚边境紧张局势升级表示关切",
       "meta": "联合国新闻 · 2026/12/28",
@@ -206,15 +213,8 @@
       "meta": "联合国新闻 · 2026/12/21",
       "url": "https://news.un.org/feed/view/zh/story/2026/12/1143391",
       "publishedAt": "2026-12-21T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143388",
-      "title": "【世界进行时】2026年12月18日",
-      "meta": "联合国新闻 · 2026/12/18",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143388",
-      "publishedAt": "2026-12-18T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-28T19:01:07.965Z",
+  "updatedAt": "2026-12-29T02:57:34.551Z",
   "provider": "OneBench 公共资讯快照"
 }

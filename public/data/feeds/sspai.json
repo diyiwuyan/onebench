@@ -5,6 +5,13 @@
   "title": "少数派",
   "items": [
     {
+      "id": "sspai-https://sspai.com/post/121835",
+      "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+      "meta": "少数派 · 2026/12/29",
+      "url": "https://sspai.com/post/121835",
+      "publishedAt": "2026-12-29T00:26:12.000Z"
+    },
+    {
       "id": "sspai-https://sspai.com/post/121804",
       "title": "派评 | 近期值得关注的 App",
       "meta": "少数派 · 2026/12/28",
@@ -66,15 +73,8 @@
       "meta": "少数派 · 2026/12/25",
       "url": "https://sspai.com/post/119962",
       "publishedAt": "2026-12-25T02:24:53.000Z"
-    },
-    {
-      "id": "sspai-https://sspai.com/post/121513",
-      "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
-      "meta": "少数派 · 2026/12/25",
-      "url": "https://sspai.com/post/121513",
-      "publishedAt": "2026-12-25T00:49:03.000Z"
     }
   ],
-  "updatedAt": "2026-12-28T19:01:07.965Z",
+  "updatedAt": "2026-12-29T02:57:34.551Z",
   "provider": "OneBench 公共资讯快照"
 }
