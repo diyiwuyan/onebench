@@ -5,6 +5,20 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143424",
+      "title": "全球林产品贸易结束下滑，市场逐步回稳",
+      "meta": "联合国新闻 · 2026/12/29",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143424",
+      "publishedAt": "2026-12-29T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143423",
+      "title": "安理会紧急审议美对古巴发动军事打击 古特雷斯谴责美方行动呼吁缓和局势",
+      "meta": "联合国新闻 · 2026/12/29",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143423",
+      "publishedAt": "2026-12-29T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143421",
       "title": "世卫组织警告东地中海区域卫生资金短缺威胁民众生命",
       "meta": "联合国新闻 · 2026/12/28",
@@ -199,22 +213,8 @@
       "meta": "联合国新闻 · 2026/12/21",
       "url": "https://news.un.org/feed/view/zh/story/2026/12/1143393",
       "publishedAt": "2026-12-21T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143392",
-      "title": "谭德塞呼吁刚果（金）东部停火遏制埃博拉疫情",
-      "meta": "联合国新闻 · 2026/12/21",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143392",
-      "publishedAt": "2026-12-21T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143391",
-      "title": "安理会审议苏丹局势 联合国警告战事升级和人道主义危机加深",
-      "meta": "联合国新闻 · 2026/12/21",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143391",
-      "publishedAt": "2026-12-21T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-29T12:33:11.726Z",
+  "updatedAt": "2026-12-29T21:12:17.293Z",
   "provider": "OneBench 公共资讯快照"
 }
