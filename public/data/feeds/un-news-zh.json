@@ -5,6 +5,13 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143425",
+      "title": "古特雷斯呼吁立即无条件释放被胡塞武装任意拘留的联合国人员",
+      "meta": "联合国新闻 · 2026/12/30",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143425",
+      "publishedAt": "2026-12-30T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143424",
       "title": "全球林产品贸易结束下滑，市场逐步回稳",
       "meta": "联合国新闻 · 2026/12/29",
@@ -206,15 +213,8 @@
       "meta": "联合国新闻 · 2026/12/21",
       "url": "https://news.un.org/feed/view/zh/story/2026/12/1143394",
       "publishedAt": "2026-12-21T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143393",
-      "title": "国际海事组织谴责针对商船袭击 推进无人船舶安全规则制定",
-      "meta": "联合国新闻 · 2026/12/21",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143393",
-      "publishedAt": "2026-12-21T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-30T11:53:03.290Z",
+  "updatedAt": "2026-12-30T19:31:30.013Z",
   "provider": "OneBench 公共资讯快照"
 }
