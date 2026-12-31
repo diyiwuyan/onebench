@@ -5,6 +5,20 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143432",
+      "title": "【子午播报】2026年12月31日",
+      "meta": "联合国新闻 · 2026/12/31",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143432",
+      "publishedAt": "2026-12-31T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143433",
+      "title": "【现场直击】再见，古特雷斯秘书长！",
+      "meta": "联合国新闻 · 2026/12/30",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143433",
+      "publishedAt": "2026-12-30T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143431",
       "title": "古特雷斯呼吁全面执行安理会决议 停止敌对行动并维护黎巴嫩主权",
       "meta": "联合国新闻 · 2026/12/30",
@@ -199,22 +213,8 @@
       "meta": "联合国新闻 · 2026/12/22",
       "url": "https://news.un.org/feed/view/zh/story/2026/12/1143402",
       "publishedAt": "2026-12-22T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143401",
-      "title": "联合国呼吁筹集46亿美元 向巴勒斯坦被占领土300万人提供援助",
-      "meta": "联合国新闻 · 2026/12/22",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143401",
-      "publishedAt": "2026-12-22T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143400",
-      "title": "强厄尔尼诺现象预计明年1月达到峰值 影响将持续至2027年",
-      "meta": "联合国新闻 · 2026/12/22",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143400",
-      "publishedAt": "2026-12-22T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-31T01:02:33.508Z",
+  "updatedAt": "2026-12-31T09:26:02.884Z",
   "provider": "OneBench 公共资讯快照"
 }
