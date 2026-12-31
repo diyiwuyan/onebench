@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T17:54:25.998Z",
-  "expiresAt": "2026-12-31T23:54:25.998Z",
+  "generatedAt": "2026-12-31T23:37:05.939Z",
+  "expiresAt": "2027-01-01T05:37:05.939Z",
   "provider": "OneBench 公共资讯快照",
   "sources": [
     {
@@ -31,6 +31,114 @@
     }
   ],
   "items": [
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/iframe/2027/01-01/10758294.shtml",
+      "title": "1月1日新闻早报",
+      "category": "综合",
+      "summary": "",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/iframe/2027/01-01/10758294.shtml",
+      "publishedAt": "2026-12-31T22:58:53.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/jk/2027/01-01/10758293.shtml",
+      "title": "5个健康提醒转给家人 出现这些症状需警惕",
+      "category": "综合",
+      "summary": "冬春季是流感等急性呼吸道传染病、诺如病毒胃肠炎、食源性疾病、一氧化碳中毒及低温相关健康风险的高发期。以下从五方面提示主要表现和防护建议。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/jk/2027/01-01/10758293.shtml",
+      "publishedAt": "2026-12-31T21:30:38.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2027/01-01/10758291.shtml",
+      "title": "美国30年期贷款利率升至7.25% 创6周来最高值",
+      "category": "综合",
+      "summary": "中新社华盛顿12月31日电 (记者 沙晗汀)美国住房金融机构房地美(Freddie Mac)当地时间12月31日公布数据显示，美国30年期固定抵押贷款平均利率升至7.25%，是自11月19日以来的最高值。该数据已经连续15周维持在7%以上。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758291.shtml",
+      "publishedAt": "2026-12-31T21:19:47.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2027/01-01/10758290.shtml",
+      "title": "特写：璀璨烟花映维港 香港跨年启新章",
+      "category": "综合",
+      "summary": "中新社香港1月1日电 题：璀璨烟花映维港 香港跨年启新章",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/dwq/2027/01-01/10758290.shtml",
+      "publishedAt": "2026-12-31T21:19:01.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2027/01-01/10758289.shtml",
+      "title": "德总理默茨呼吁民众以信心和耐心迎接2027年",
+      "category": "综合",
+      "summary": "中新社柏林12月31日电 (记者 马秀秀)德国总理默茨12月31日晚发表新年致辞表示，当前世界形势充满挑战，德国国内情况也尚未达到人们所期望的状态。他呼吁民众保持信心，并对政府多一些耐心和信任。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758289.shtml",
+      "publishedAt": "2026-12-31T21:18:01.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2027/01-01/10758292.shtml",
+      "title": "博物馆也这么“卷”！72个跨年特展抢客，快来长三角享受文化盛宴",
+      "category": "综合",
+      "summary": "上海博物馆“大音希声：八大山人诞辰四百周年书画艺术大展”爆了！开展三天，展览日均参观者超过1.5万人次。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758292.shtml",
+      "publishedAt": "2026-12-31T21:13:05.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
     {
       "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2027/01-01/10758288.shtml",
       "title": "2027年的第一篇推文，写给你",
@@ -471,114 +579,6 @@
       "sourceId": "chinanews-scroll",
       "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758263.shtml",
       "publishedAt": "2026-12-31T14:49:51.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-31/10758253.shtml",
-      "title": "南非兰特汇率跌破18关口 创2021年以来最大年度跌幅",
-      "category": "综合",
-      "summary": "中新社约翰内斯堡12月31日电 (记者 孙翔)2026年最后一个交易日，南非兰特兑美元汇率首次跌破18关口，最低下探至18.0685，全年兑美元贬值约9%，创2021年以来最大年度跌幅。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758253.shtml",
-      "publishedAt": "2026-12-31T14:36:14.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-31/10758218.shtml",
-      "title": "习近平：让我们带着热爱和期许，一起奔赴2027",
-      "category": "综合",
-      "summary": "新年前夕，国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。他指出——",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758218.shtml",
-      "publishedAt": "2026-12-31T14:31:14.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-31/10758250.shtml",
-      "title": "中柬合作共赢 湄公河流域茶胶省“借水而兴”",
-      "category": "综合",
-      "summary": "中新网柬埔寨茶胶12月31日电 题：中柬合作共赢 湄公河流域茶胶省“借水而兴”",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758250.shtml",
-      "publishedAt": "2026-12-31T14:31:12.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-31/10758219.shtml",
-      "title": "习言道｜中华儿女无论身在何方，血脉始终相连",
-      "category": "综合",
-      "summary": "新年前夕，国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758219.shtml",
-      "publishedAt": "2026-12-31T14:21:29.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-31/10758256.shtml",
-      "title": "“暖冰热雪 嗨游辽宁——相约十五冬”2026—2027冬游辽宁消费季在沈阳启幕",
-      "category": "综合",
-      "summary": "中新网沈阳12月31日电 (王涵 韩浩天)“暖冰热雪 嗨游辽宁——相约十五冬”2026—2027冬游辽宁消费季主场活动暨沈阳冰雪梦工场开幕仪式，2026年12月31日晚在沈阳棋盘山举行。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758256.shtml",
-      "publishedAt": "2026-12-31T14:21:09.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-31/10758217.shtml",
-      "title": "习言道｜老百姓关切的事，总书记一直惦念着",
-      "category": "综合",
-      "summary": "新年前夕，国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758217.shtml",
-      "publishedAt": "2026-12-31T14:20:51.000Z",
       "tags": [
         "国内",
         "社会",
