@@ -5,6 +5,13 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143441",
+      "title": "【世界进行时】2026年12月31日",
+      "meta": "联合国新闻 · 2026/12/31",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143441",
+      "publishedAt": "2026-12-31T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143438",
       "title": "联合国人权高专敦促俄乌双方全面遵守新年停火协议",
       "meta": "联合国新闻 · 2026/12/31",
@@ -206,15 +213,8 @@
       "meta": "联合国新闻 · 2026/12/23",
       "url": "https://news.un.org/feed/view/zh/story/2026/12/1143408",
       "publishedAt": "2026-12-23T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143407",
-      "title": "联合国调查团：伊朗镇压抗议活动持续升级",
-      "meta": "联合国新闻 · 2026/12/23",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143407",
-      "publishedAt": "2026-12-23T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-31T23:37:05.939Z",
+  "updatedAt": "2027-01-01T06:54:59.031Z",
   "provider": "OneBench 公共资讯快照"
 }
