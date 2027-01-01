@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:41:47.256Z",
-  "expiresAt": "2027-01-01T22:41:47.256Z",
+  "generatedAt": "2027-01-01T23:38:10.555Z",
+  "expiresAt": "2027-01-02T05:38:10.555Z",
   "provider": "OneBench 公共资讯快照",
   "sources": [
     {
@@ -31,6 +31,294 @@
     }
   ],
   "items": [
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2027/01-02/10758809.shtml",
+      "title": "特朗普证实对伊朗发动新一轮军事打击",
+      "category": "综合",
+      "summary": "当地时间1月1日，美国总统特朗普在其社交媒体平台“真实社交”上发表声明，称当天晚间，美国动用导弹、航空力量和无人机对伊朗发动军事打击。(央视记者 许弢)",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758809.shtml",
+      "publishedAt": "2027-01-01T23:30:26.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2027/01-02/10758808.shtml",
+      "title": "消息称以色列试图刺杀伊朗最高领袖",
+      "category": "综合",
+      "summary": "当地时间2日凌晨，据以色列12频道援引消息人士报道，以色列试图刺杀伊朗最高领袖穆杰塔巴·哈梅内伊。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758808.shtml",
+      "publishedAt": "2027-01-01T23:26:12.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2027/01-02/10758807.shtml",
+      "title": "伊朗武装部队已向敌方目标发射导弹",
+      "category": "综合",
+      "summary": "当地时间1月2日，伊朗国家电视台称伊朗武装部队已向敌方目标发射导弹。(总台记者 李健南)",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758807.shtml",
+      "publishedAt": "2027-01-01T23:15:01.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/iframe/2027/01-02/10758806.shtml",
+      "title": "1月2日新闻早报",
+      "category": "综合",
+      "summary": "",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/iframe/2027/01-02/10758806.shtml",
+      "publishedAt": "2027-01-01T23:13:21.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2027/01-02/10758805.shtml",
+      "title": "“百万抗癌针”有了医保报销 患者能省多少钱？哪些人能用上？",
+      "category": "综合",
+      "summary": "作为新版医保目录最受关注的创新疗法之一——CAR#8209;T，也就是嵌合抗原受体T细胞治疗药品也首次被纳入国家基本医保。昨天，多名接受治疗的患者拿到了CAR-T医保治疗“账单”，曾经百万元级的“天价抗癌药”实现临床可及。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758805.shtml",
+      "publishedAt": "2027-01-01T23:09:43.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2027/01-02/10758804.shtml",
+      "title": "耶路撒冷响起防空警报",
+      "category": "综合",
+      "summary": "新华社快讯：耶路撒冷2日凌晨响起防空警报。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758804.shtml",
+      "publishedAt": "2027-01-01T23:05:59.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2027/01-02/10758797.shtml",
+      "title": "美国纽约曼哈顿一货车爆炸致8人受伤",
+      "category": "综合",
+      "summary": "中新社纽约1月1日电 美国纽约曼哈顿当地时间1月1日发生一起货车爆炸事件，造成8人受伤。警方在现场发现一台便携式丙烷炉具，并已拘留使用该炉具的人员。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758797.shtml",
+      "publishedAt": "2027-01-01T23:01:04.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2027/01-02/10758795.shtml",
+      "title": "法国遭遇冬季风暴袭击 导致交通受阻40万户家庭停电",
+      "category": "综合",
+      "summary": "中新社巴黎1月1日电 (记者 李洋)冬季风暴“埃里克”当地时间1日袭击法国，导致多个地区交通受阻，民众的元旦假期出行受到干扰。风暴还造成全法40万户家庭停电。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758795.shtml",
+      "publishedAt": "2027-01-01T22:59:54.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2027/01-02/10758794.shtml",
+      "title": "印尼中苏拉威西省洪灾致5人遇难 约12人失踪",
+      "category": "综合",
+      "summary": "中新社雅加达1月1日电 (记者 李志全)印度尼西亚中苏拉威西省帕里吉莫乌通县发生洪灾。截至1月1日，灾害已造成5人遇难，约12人失踪。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758794.shtml",
+      "publishedAt": "2027-01-01T22:59:28.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2027/01-02/10758796.shtml",
+      "title": "2027伦敦元旦大巡游举行 华社方阵展亮眼风景",
+      "category": "综合",
+      "summary": "中新社伦敦1月1日电 (记者 欧阳开宇)2027年元旦，伦敦市中心锣鼓喧天，一年一度的伦敦元旦大巡游热闹上演，以多彩演出共迎新年。伦敦华埠商会组织的华人方阵亮相巡游队伍，这也是商会连续第十年参与这项城市盛事。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758796.shtml",
+      "publishedAt": "2027-01-01T22:58:56.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2027/01-02/10758803.shtml",
+      "title": "美媒称美以对伊朗境内多个目标发动了袭击",
+      "category": "综合",
+      "summary": "新华社快讯：据美国阿克西奥斯新闻网站1月1日报道，美国和以色列官员称，美以军队当天对伊朗境内多个目标发动了袭击。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758803.shtml",
+      "publishedAt": "2027-01-01T22:57:28.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2027/01-02/10758802.shtml",
+      "title": "伊朗首都德黑兰传出爆炸声",
+      "category": "综合",
+      "summary": "新华社快讯：新华社记者2日凌晨在伊朗首都德黑兰听见爆炸声。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758802.shtml",
+      "publishedAt": "2027-01-01T22:55:04.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2027/01-02/10758801.shtml",
+      "title": "消息人士称特朗普下令对伊朗发动新一轮大规模空袭",
+      "category": "综合",
+      "summary": "央视记者当地时间1月1日获悉，美国总统特朗普已下令对伊朗发动新一轮大规模空袭。一名了解此次军事行动的消息人士透露，美国国会议员已接到相关通知，军事打击已经展开。(央视记者 许弢)",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758801.shtml",
+      "publishedAt": "2027-01-01T22:50:42.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2027/01-02/10758800.shtml",
+      "title": "“忽悠人”的医疗保健品广告真假难辨 律师建议：用AI等技术加强监测",
+      "category": "综合",
+      "summary": "伪造权威认证、谎称拥有专利、宣称10W+人已购买",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758800.shtml",
+      "publishedAt": "2027-01-01T22:41:45.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2027/01-02/10758799.shtml",
+      "title": "“沉浸式访古”“考据式旅游”成为出游新选项 为何年轻人热衷与古人“对话”？",
+      "category": "综合",
+      "summary": "前不久，在浙江湖州的赵孟頫墓前，访古爱好者孙骏从包里拿出一枚自己根据《我侬词》设计的书法书签，拍照定格下一场跨越时空的相逢。孙骏是“访古游”的常客，上大学以来的6年间，她已经到访过90多座城市的古迹。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758799.shtml",
+      "publishedAt": "2027-01-01T22:32:51.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/jk/2027/01-02/10758798.shtml",
+      "title": "这些常见药千万别随便乱吃！严重时可能危及生命",
+      "category": "综合",
+      "summary": "“抗菌药物=消炎药”吗？",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/jk/2027/01-02/10758798.shtml",
+      "publishedAt": "2027-01-01T22:30:02.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
     {
       "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2027/01-01/10758793.shtml",
       "title": "长安一杆启新岁 斯诺克赛事东风渐盛",
@@ -284,168 +572,6 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ydyl/2027/01-01/10758776.shtml",
-      "title": "中欧班列（合肥）累计开行超6600列",
-      "category": "综合",
-      "summary": "中新社合肥1月1日电 (记者 赵强)合肥国际内陆港发展有限公司2027年1月1日发布消息称，截至当日，中欧班列(合肥)累计开行超6600列(自然列，即实际发车趟数)，通达23个国家的192个国际站点；货源结构持续向高附加值产品优化。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ydyl/2027/01-01/10758776.shtml",
-      "publishedAt": "2027-01-01T13:56:06.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2027/01-01/10758769.shtml",
-      "title": "福州：百年银杏披金甲吸引民众",
-      "category": "综合",
-      "summary": "1月1日，位于福州烟台山历史风貌区的石厝教堂外，百年银杏树披上华丽的盛装，吸引不少市民和游客前来观赏拍照。石厝教堂始建于1856年，是一座由青石砌成、哥特式复兴风格的建筑。教堂前的银杏树至今有超过百年的历史，为一级古树名木。中新社记者 张斌 摄 1月1日，位于福州烟台山历史风貌区的石厝教堂外，百年银杏树披上华丽的盛装，吸引不少市民和游客前来观赏拍照。石厝教堂",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758769.shtml",
-      "publishedAt": "2027-01-01T13:53:14.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2027/01-01/10758768.shtml",
-      "title": "冷空气袭粤 深圳市民添衣出行",
-      "category": "综合",
-      "summary": "1月1日，受冷空气影响，广东深圳出现明显降温，市民戴围巾保暖。广东省气象局表示，元旦假期广东省气温逐日下降，粤北市县有5℃以下低温天气，高寒山区局地有冰（霜）冻，要注意做好防寒保暖工作。中新社记者 陈楚红 摄 1月1日，受冷空气影响，广东深圳出现明显降温，市民游客户外观看表演时添衣保暖。广东省气象局表示，元旦假期广东省气温逐日下降，粤北市县有5℃以下低温天气",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758768.shtml",
-      "publishedAt": "2027-01-01T13:53:04.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2027/01-01/10758765.shtml",
-      "title": "上海：游客在黄浦江畔体验冰雪乐趣",
-      "category": "综合",
-      "summary": "2027年1月1日，游客在北外滩国客中心江上冰场溜冰，感受户外冰雪乐趣。据悉，这块场地是上海唯一一处建在黄浦江驳船上的400平方米真冰场。中新社记者 殷立勤 摄 2027年1月1日，游客在北外滩国客中心江上冰场溜冰，感受户外冰雪乐趣。据悉，这块场地是上海唯一一处建在黄浦江驳船上的400平方米真冰场。中新社记者 殷立勤 摄 2027年1月1日，游客在北外滩国客",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758765.shtml",
-      "publishedAt": "2027-01-01T13:52:00.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2027/01-01/10758764.shtml",
-      "title": "厦金“小三通”客运航线2026年客流量超217万人次 创25年来单年最高纪录",
-      "category": "综合",
-      "summary": "资料图为2026年6月11日，搭乘厦金“小三通”前往金门的旅客在厦门五通客运码头办理相关手续。中新社记者 张斌 摄 图为2026年6月11日，厦门五通客运码头搭乘“小三通”前往金门的旅客排队等候登船。中新社记者 张斌 摄",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758764.shtml",
-      "publishedAt": "2027-01-01T13:51:10.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2027/01-01/10758760.shtml",
-      "title": "四川乐山市博物馆焕新开馆 长城文化主题展开展",
-      "category": "综合",
-      "summary": "1月1日，成都大学世界文化遗产研究院向乐山大佛文物保护管理委员会赠送艺术作品。中新社记者 刘忠俊 摄 1月1日，游客在乐山市博物馆参观长城文化主题展。中新社记者 刘忠俊 摄 1月1日，乐山市博物馆焕新开馆活动现场。中新社记者 刘忠俊 摄 1月1日，成都大学世界文化遗产研究院院长、教授赵琛向参观者们介绍长城文化主题展。中新社记者 刘忠俊 摄 1月1日，乐山市博",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758760.shtml",
-      "publishedAt": "2027-01-01T13:50:28.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2027/01-01/10758759.shtml",
-      "title": "四川乐山：大佛景区婚姻登记处启用 11对新人集体领证",
-      "category": "综合",
-      "summary": "1月1日，11对新人来到四川省乐山市市中区嘉定坊，在乐山大佛景区婚姻登记处集体领取结婚证。当天，该登记处正式对外开放。图为工作人员正在为一对新人办理婚姻登记。中新社记者 刘忠俊 摄 1月1日，11对新人来到四川省乐山市市中区嘉定坊，在乐山大佛景区婚姻登记处集体领取结婚证。当天，该登记处正式对外开放。图为工作人员将结婚证颁发给新人。中新社记者 刘忠俊 摄 1月",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758759.shtml",
-      "publishedAt": "2027-01-01T13:48:19.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2027/01-01/10758755.shtml",
-      "title": "浙江乌镇：游客乐享江南水乡冬日慢生活",
-      "category": "综合",
-      "summary": "1月1日，亲子家庭在乌镇体验磨豆浆。近日，浙江嘉兴乌镇景区推出冬季主题活动，串联跨年迎新、暖锅夜酒、贪杯者零拷、灵水有戏、水上年市五大板块，从元旦延伸至元宵，让游客感受江南水乡冬日慢生活。中新社记者 林波 摄 1月1日，游客在乌镇拍照留念。近日，浙江嘉兴乌镇景区推出冬季主题活动，串联跨年迎新、暖锅夜酒、贪杯者零拷、灵水有戏、水上年市五大板块，从元旦延伸至元宵",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758755.shtml",
-      "publishedAt": "2027-01-01T13:46:49.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2027/01-01/10758753.shtml",
-      "title": "纪录片《同心而行｜青春与梦想》",
-      "category": "综合",
-      "summary": "去探索，去打破",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758753.shtml",
-      "publishedAt": "2027-01-01T13:45:45.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/trad#0",
       "title": "賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼",
       "category": "国际",
@@ -459,132 +585,6 @@
         "商业",
         "科技",
         "社会"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2027/01-01/10758744.shtml",
-      "title": "浙江杭州：羊年主题新春狂欢吸引游人",
-      "category": "综合",
-      "summary": "1月1日，众多羊偶集结。当日，浙江杭州宋城开启羊年主题新春狂欢，造型各异的羊偶在人群中巡游、表演，并和游人互动，年味浓郁、趣味十足的羊年新春盛会吸引游人。中新社记者 王刚 摄 1月1日，游人和羊偶击掌互动。当日，浙江杭州宋城开启羊年主题新春狂欢，造型各异的羊偶在人群中巡游、表演，并和游人互动，年味浓郁、趣味十足的羊年新春盛会吸引游人。中新社记者 王刚 摄 1",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758744.shtml",
-      "publishedAt": "2027-01-01T13:44:03.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2027/01-01/10758751.shtml",
-      "title": "浙江东阳横店影视城元旦假期人气高涨",
-      "category": "综合",
-      "summary": "1月1日，NPC和游客互动。元旦假期首日，浙江东阳横店影视城人流如织。近年来，横店影视城不断丰富文旅体验场景，将影视拍摄与互动演艺、沉浸式体验相结合，吸引游客走进影视场景，感受影视文化魅力。中新社记者 刘子琳 摄 1月1日，古装短剧拍摄体验项目吸引游客。元旦假期首日，浙江东阳横店影视城人流如织。近年来，横店影视城不断丰富文旅体验场景，将影视拍摄与互动演艺、沉",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758751.shtml",
-      "publishedAt": "2027-01-01T13:41:53.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2027/01-01/10758749.shtml",
-      "title": "上海新能源车牌新政落地 个人免费申领专用牌照延续至2027年底",
-      "category": "综合",
-      "summary": "2027年1月1日，在上海荟聚中心，市民与新能源车销售人员交流。 中新社记者 殷立勤 摄 2027年1月1日，市民在上海荟聚中心了解新能源车相关信息。中新社记者 殷立勤 摄 2027年1月1日，市民在上海荟聚中心了解新能源车相关信息。中新社记者 殷立勤 摄 2027年1月1日，市民在上海荟聚中心了解新能源车相关信息。 中新社记者 殷立勤 摄 2027年1月1",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758749.shtml",
-      "publishedAt": "2027-01-01T13:39:11.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2027/01-01/10758772.shtml",
-      "title": "福建平潭税收新政实施 首票入区退税货物、保税进口货物通关",
-      "category": "综合",
-      "summary": "中新社平潭1月1日电 (记者 闫旭)2027年1月1日起，平潭主岛实施货物“一线”放开、“二线”管住的税收政策。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758772.shtml",
-      "publishedAt": "2027-01-01T13:31:38.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2027/01-01/10758773.shtml",
-      "title": "五中全会精神在基层丨集市“摆摊”听民声 合力化解心头难",
-      "category": "综合",
-      "summary": "新华社贵阳12月31日电 题：集市“摆摊”听民声 合力化解心头难",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758773.shtml",
-      "publishedAt": "2027-01-01T13:29:56.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/jk/2027/01-01/10758767.shtml",
-      "title": "浙江医疗观察：优质资源如何在基层扎根",
-      "category": "综合",
-      "summary": "中新网宁波1月1日电 (钱晨菲)十年前，浙江宁波慈溪市龙山医院由社区卫生服务中心和卫生院整合组建，基础薄弱、服务能力有限。如今，这家医院已成长为二级甲等综合医院，越来越多患者能够在当地得到及时救治。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/jk/2027/01-01/10758767.shtml",
-      "publishedAt": "2027-01-01T13:28:28.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2027/01-01/10758766.shtml",
-      "title": "云南算力聚合平台上线 助力AI产业发展",
-      "category": "综合",
-      "summary": "中新网昆明1月1日电 (李茜茜 姚鸿杰)云南省昆明市五华区委宣传部1日消息，“算聚五华·词联万千”云枢算力聚合平台暨词元超市上线仪式于2026年12月31日在云南五华跨境数字产业园举行。该平台的正式投用，标志着五华区集约算力供给体系建设取得阶段性成果，也意味着云南省面向南亚东南亚的算力服务、词元交易与创新应用示范建设迈入落地实施阶段。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758766.shtml",
-      "publishedAt": "2027-01-01T13:28:02.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
       ],
       "hot": false
     },
